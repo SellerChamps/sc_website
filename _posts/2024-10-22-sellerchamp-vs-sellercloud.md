@@ -61,7 +61,7 @@ reskin: true
 <h3>6. Insights & Reports
 </h3>
 
-<p>SellerChamp provides real-time sales and inventory reports across all channels, allowing businesses to optimize their <b>sales strategy by tracking key metrics </b> such as orders, returns, and profits. <b>You Might Like: </b><a href="/blog/how-to-promote-ebay-listing-to-get-more-views/"><b>How to Promote eBay Listing to Get More Views </b></a></p>
+<p>SellerChamp provides real-time sales and inventory reports across all channels, allowing businesses to optimize their <b>sales strategy by tracking key metrics </b> such as orders, returns, and profits. <b>You Might Like: </b><a href="/blog/how-to-promote-ebay-listing-to-get-more-views-2/"><b>How to Promote eBay Listing to Get More Views </b></a></p>
 
 <h2>SellerCloud Overview
 </h2>

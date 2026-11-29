@@ -61,7 +61,7 @@ reskin: true
 <p>With automation, you can find winning products and quickly get them online before your competitors.
 </p>
 
-<p><strong>Check out:</strong><a href="/blog/how-to-promote-ebay-listing-to-get-more-views/"><b>4 Easy Ways to Promote Your eBay Listings </b></a>
+<p><strong>Check out:</strong><a href="/blog/how-to-promote-ebay-listing-to-get-more-views-2/"><b>4 Easy Ways to Promote Your eBay Listings </b></a>
 </p>
 
 <ol><li>
@@ -85,7 +85,7 @@ reskin: true
 <p>With automated dropshipping, orders are forwarded to suppliers as soon as they’re placed. This speeds up deliveries and ensures high customer satisfaction.
 </p>
 
-<p><strong>Check out:</strong><a href="/solutions/drop-shipper/"><b>Tools to Automate Your Dropshipping Today!</b></a>
+<p><strong>Check out:</strong><a href="/solutions/dropshipping-automation-software/"><b>Tools to Automate Your Dropshipping Today!</b></a>
 </p>
 
 <h2>How To Automate Dropshipping?

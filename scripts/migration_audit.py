@@ -44,8 +44,8 @@ def scan_site() -> tuple[set[str], dict[str, str]]:
     built: set[str] = set()
     redirects: dict[str, str] = {}
 
-    for html in ROOT.rglob("*.html"):
-        if any(part in SKIP_PARTS for part in html.parts) or "_posts" in html.parts:
+    for html in [*ROOT.rglob("*.html"), *ROOT.rglob("*.md")]:
+        if any(part in SKIP_PARTS for part in html.parts):
             continue
         text = html.read_text(encoding="utf-8", errors="replace")
         if not text.startswith("---"):

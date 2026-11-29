@@ -89,7 +89,7 @@ reskin: true
 <p>You will be saved from inputting stock data every time you get an order because a high-functioning system will make sure that every sale updates your stock in real time, thus saving you from the risk of overselling and cutting down on human error.
 </p>
 
-<p>In fact, many modern systems allow for one-click integrations, meaning procuring good add-ons to your system will make your life a lot easier and help <a href="/blog/how-to-attract-online-customers-13-tried-and-tested-tips/">attract online customers</a>.
+<p>In fact, many modern systems allow for one-click integrations, meaning procuring good add-ons to your system will make your life a lot easier and help <a href="/blog/how-to-attract-online-customers/">attract online customers</a>.
 </p>
 
 <p>

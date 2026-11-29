@@ -65,7 +65,7 @@ reskin: true
 <p>After you confirm, Amazon processes your cancellation and <b>sends an email confirmation.</b> Keep this email for your records to ensure everything is properly documented.
 </p>
 
-<p>Check Out:<a href="/blog/how-to-attract-online-customers-13-tried-and-tested-tips/"> How To Attract Online Customers? 13 Tried and Tested Tips</a>
+<p>Check Out:<a href="/blog/how-to-attract-online-customers/"> How To Attract Online Customers? 13 Tried and Tested Tips</a>
 </p>
 
 <p><b>Check out how e-commerce sellers can avoid customer returns. </b>

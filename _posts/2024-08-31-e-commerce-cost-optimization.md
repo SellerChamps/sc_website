@@ -64,7 +64,7 @@ reskin: true
 <p><b>Example:</b> Implement responsive design to make sure your website looks great on any device, and regularly test it on different mobile platforms to catch any potential issues.
 </p>
 
-<p>You Might Like: <a href="/blog/tag/7-strategy-to-make-money-on-amazon/"><b>7 strategy to Make Money on Amazon</b></a>
+<p>You Might Like: <a href="/blog/how-to-make-money-on-amazon-7-strategies-to-ace-the-game/"><b>7 strategy to Make Money on Amazon</b></a>
 </p>
 
 <h2>4. The Power of Pricing with 9

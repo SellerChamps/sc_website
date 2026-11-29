@@ -73,7 +73,7 @@ reskin: true
 <h3>3. Share Your Listings Regularly
 </h3>
 
-<p>Poshmark is a social platform, so it’s important to stay active. Sharing your listings is one of the best ways to increase their visibility. Aim to <i>share your items at least once or twice a day. </i>When you share your listings, they appear in front of more buyers, which helps drive more sales. <b>You Might Like: </b><a href="/blog/how-to-promote-ebay-listing-to-get-more-views/"><b>How to Promote eBay Listing to Get More Views</b></a></p>
+<p>Poshmark is a social platform, so it’s important to stay active. Sharing your listings is one of the best ways to increase their visibility. Aim to <i>share your items at least once or twice a day. </i>When you share your listings, they appear in front of more buyers, which helps drive more sales. <b>You Might Like: </b><a href="/blog/how-to-promote-ebay-listing-to-get-more-views-2/"><b>How to Promote eBay Listing to Get More Views</b></a></p>
 
 <iframe width="888" height="268" src="https://www.youtube.com/embed/4ZiD2n3gGb0" title="How to Upload, Delist and Relist Products Fast" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

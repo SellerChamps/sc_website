@@ -124,7 +124,7 @@ reskin: true
 <p>Sellbrite offers a simple solution to<a href="/blog/automated-inventory-management/"> inventory management</a> problems with its easy-to-use, centralized approach. You can use inventory sync features to <b> view and manage </b> your entire stock no matter how many warehouses you have.
 </p>
 
-<p>With regular and consistent updates, you won’t ever run out of stock. Sellbrite is specialized for <a href="/solutions/amazon-fba-seller/"><b>FBA sellers</b></a><b> and inventory management</b> and maintains updates between you, Amazon, and itself.
+<p>With regular and consistent updates, you won’t ever run out of stock. Sellbrite is specialized for <a href="/solutions/amazon-seller-software-for-fba/"><b>FBA sellers</b></a><b> and inventory management</b> and maintains updates between you, Amazon, and itself.
 </p></td><td style="width: 52.5736%; height: 24px; border-color: #000000; vertical-align: top;">
 
 <ul><li><b>Centralized Management: </b> 4/5</li><li><b>Reliability: </b> 4/5</li><li><b>Multi-channel Support: </b> 4.5/5</li><li><b>Scalability: </b> 4.5/5. Suitable for SMBs (small and medium-sized businesses) and large enterprises.</li>

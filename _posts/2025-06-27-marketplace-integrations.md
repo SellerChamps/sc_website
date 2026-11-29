@@ -52,7 +52,7 @@ reskin: true
 <li><b>Scalable stock control:</b> With integrations, scaling from 10 to 10,000 SKUs is automatic and doesn’t increase the workload.</li>
 </ul>
 
-<p><strong>Read more:</strong><a href="/blog/multi-channel-inventory-management-solution-integration-steps-2/"><b> Multi-Channel Inventory Management Solution: Steps to Integrate Inventory Across Channels </b></a>
+<p><strong>Read more:</strong><a href="/blog/multi-channel-inventory-management-solution-integration-steps/"><b> Multi-Channel Inventory Management Solution: Steps to Integrate Inventory Across Channels </b></a>
 </p>
 
 <h2>2. List Products Faster Across All Channels

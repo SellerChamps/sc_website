@@ -72,7 +72,7 @@ reskin: true
 
 <p>If you need to change your listings, such as <b> adjusting prices or adding promotional offers, </b> eBay’s bulk editing feature can save you hours of manual work. You can apply changes across multiple listings at once, set up volume pricing, or update item specifics, all from within the <b>Seller Hub</b> ​.</p>
 
-<p><strong>Check out:</strong><a href="/blog/how-to-promote-ebay-listing-to-get-more-views/"><b> How to Promote eBay Listing to Get More Views </b></a>
+<p><strong>Check out:</strong><a href="/blog/how-to-promote-ebay-listing-to-get-more-views-2/"><b> How to Promote eBay Listing to Get More Views </b></a>
 
 <h2>Best Third-Party Tools for Bulk Listing for eCommerce Professionals
 </h2>

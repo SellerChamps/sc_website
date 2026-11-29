@@ -1,12 +1,12 @@
 # Pricing: SellerChamp
 
-Last updated: 2026-11-17
+Last updated: 2026-11-29
 
-SellerChamp uses custom quotes for the full Platform based on catalog size, monthly order volume, connected channels, and required modules. Most Platform customers land between **$399 and $999 USD per month**. Quotes are sent within about 24 hours after a demo.
+SellerChamp uses custom quotes for the full Platform based on catalog size, monthly order volume, connected channels, and required modules. Most Platform customers land between **$199 and $499 USD per month**. Quotes are sent within about 24 hours after a demo.
 
 ## Platform (custom quote)
 
-- **Price:** $399+/month starting; **$399-$999/month typical** for high-SKU multichannel ops; Enterprise custom above that
+- **Price:** $199+/month starting; **$199-$499/month typical** for high-SKU multichannel ops; Enterprise custom above that
 - **Billing:** Month-to-month by default; **20% discount** if paid annually
 - **GMV fees:** None
 - **Per-channel fees:** None advertised on standard quotes
@@ -15,12 +15,12 @@ SellerChamp uses custom quotes for the full Platform based on catalog size, mont
 
 ### Growth (reference tier on marketing site)
 
-- **From:** $399/month
+- **From:** $199/month
 - **Includes:** Multichannel listing, inventory sync, core order management, standard channel mix, email and chat support
 
 ### Scale (reference tier on marketing site)
 
-- **Typical:** $399-$999/month
+- **Typical:** $199-$499/month
 - **Includes:** Growth features plus repricer, forecasting, vendor feeds, multi-warehouse / FBA workflows, priority onboarding
 
 ### Enterprise (reference tier on marketing site)

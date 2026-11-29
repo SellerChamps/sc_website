@@ -146,7 +146,7 @@ reskin: true
 <p>This tool also provides full-support for syncing variations, bundles and kits across all channels.
 </p>
 
-<p><b style="font-family: var( --e-global-typography-text-font-family ), Sans-serif; text-align: var(--text-align); font-size: var(--body_typography-font-size); font-style: var(--body_typography-font-style,normal); letter-spacing: var(--body_typography-letter-spacing);"><i>Read More: </i></b><a style="font-family: var( --e-global-typography-text-font-family ), Sans-serif; font-weight: var( --e-global-typography-text-font-weight ); text-align: var(--text-align); font-size: var(--body_typography-font-size); font-style: var(--body_typography-font-style,normal); letter-spacing: var(--body_typography-letter-spacing);" href="/blog/how-to-promote-ebay-listing-to-get-more-views-test/"><b><i>How to Promote eBay Listing to Get More Views</i></b></a>
+<p><b style="font-family: var( --e-global-typography-text-font-family ), Sans-serif; text-align: var(--text-align); font-size: var(--body_typography-font-size); font-style: var(--body_typography-font-style,normal); letter-spacing: var(--body_typography-letter-spacing);"><i>Read More: </i></b><a style="font-family: var( --e-global-typography-text-font-family ), Sans-serif; font-weight: var( --e-global-typography-text-font-weight ); text-align: var(--text-align); font-size: var(--body_typography-font-size); font-style: var(--body_typography-font-style,normal); letter-spacing: var(--body_typography-letter-spacing);" href="/blog/how-to-promote-ebay-listing-to-get-more-views-2/"><b><i>How to Promote eBay Listing to Get More Views</i></b></a>
 </p>
 
 <h2>How to Use SellerChamp as Your eBay Inventory Management Tool?i

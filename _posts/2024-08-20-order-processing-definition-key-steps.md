@@ -29,7 +29,7 @@ reskin: true
 <p>Additionally, it also involves the coordination between various departments, such as sales, inventory management, and logistics, making it an integral part of a company’s supply chain management.
 </p>
 
-<p><strong>Check out:</strong><a href="/solutions/reseller/"><b>Automated Order Processing Solution! </b></a>
+<p><strong>Check out:</strong><a href="/solutions/ecommerce-reseller/"><b>Automated Order Processing Solution! </b></a>
 </p>
 
 <h2>6 Key Steps in Order Processing

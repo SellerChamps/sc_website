@@ -11,7 +11,7 @@ reskin: true
 <p>With advanced <b>order fulfillment software</b>, processing orders has become much simpler and less of a headache. These programs help streamline the process, saving time and allowing business owners to focus on other tasks.
 </p>
 
-<p>Small businesses looking to expand can leverage these solutions to enhance their <a href="/solutions/retailer-solution/">e-commerce</a> or <a href="/solutions/drop-shipper/">dropshipping</a> ventures.
+<p>Small businesses looking to expand can leverage these solutions to enhance their <a href="/solutions/retail-ecommerce-solution/">e-commerce</a> or <a href="/solutions/dropshipping-automation-software/">dropshipping</a> ventures.
 </p>
 
 <p><b><i>Do You Know: About </i></b><a href="https://wifitalents.com/statistic/ecommerce-fulfillment/#sources:~:text=%2243%25%20of%20ecommerce%20merchants%20stated%20that%20logistics%20and%20delivery%20were%20their%20biggest%20operational%20challenges.%22"><b><i>43%</i></b></a><b><i> of e-commerce owners revealed that logistics and delivery are the biggest challenges when fulfilling orders?</i></b>
@@ -34,7 +34,7 @@ reskin: true
 <p>With SellerChamp, you can streamline orders and reduce manual tasks while enabling <a href="/integrations/">integrations</a> across various systems. It has incredible features, including a dynamic RePricer, Bulk Lister, and many other technical tools required to manage inventory.
 </p>
 
-<p>Whether you are a brand owner or, let’s say, an <a href="/solutions/amazon-fba-seller/">Amazon FBA seller</a>, SellerChamp offers features to optimize your multi-channel listings and analyze inventory simultaneously.
+<p>Whether you are a brand owner or, let’s say, an <a href="/solutions/amazon-seller-software-for-fba/">Amazon FBA seller</a>, SellerChamp offers features to optimize your multi-channel listings and analyze inventory simultaneously.
 </p>
 
 <p><i>Learn More (Video): </i><a href="https://youtu.be/UrAXHS2A4s8?si=BMqDJaBitc9-cDyQ"><i>How to Analyze Inventory Data Using SellerChamp</i></a><i>.</i>

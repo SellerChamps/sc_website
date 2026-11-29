@@ -3,6 +3,7 @@ title: Pricing (FullSuite v2) | SellerChamp
 canonical: https://sellerchamp.com/pricing/
 permalink: /pricing-fullsuite-v2/
 robots: noindex
+sitemap: false
 description: FullSuite v2 pricing for SellerChamp. See current plans and get a custom quote.
 ---
 <!DOCTYPE html>

@@ -25,9 +25,9 @@ SellerChamp is B2B SaaS for high-SKU, multichannel sellers. Typical customers ru
 - [Guide: multichannel listing software](https://sellerchamp.com/guides/multichannel-listing-software/)
 - [Guide: inventory sync software](https://sellerchamp.com/guides/inventory-sync-software/)
 
-## Product facts (verify on site; updated 2026-11-17; compare + repricer AEO refresh)
+## Product facts (verify on site; updated 2026-11-29; pricing range)
 
-- Custom Platform pricing: most quotes fall between $399 and $999 per month based on SKUs, orders, and channels.
+- Custom Platform pricing: most quotes fall between $199 and $499 per month based on SKUs, orders, and channels.
 - Self-serve lister trials: Starter, Growth, Pro tiers (see app signup flows).
 - 1,000+ sellers; 4.5/5 on Capterra (marketing site claim).
 - Free onboarding and migration for Platform customers; typical go-live 2 to 5 business days.

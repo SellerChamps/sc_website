@@ -146,7 +146,7 @@ reskin: true
 <p>Collaborate with influencers who align with your brand values. Encourage customers to share their experiences and track the performance of your UGC campaigns using tools like Social Blade and Influencer.co.
 </p>
 
-<p><b>You May Also Like:</b><a href="/blog/tag/7-strategy-to-make-money-on-amazon/"><b> 7 strategy to Make Money on Amazon</b></a>
+<p><b>You May Also Like:</b><a href="/blog/how-to-make-money-on-amazon-7-strategies-to-ace-the-game/"><b> 7 strategy to Make Money on Amazon</b></a>
 </p>
 
 <h2>Strategy 7. Don’t Forget To Reward Loyal Customers
