@@ -1,8 +1,9 @@
 ---
 title: "Where to Buy Amazon Liquidation Pallets: A Complete 2026 Guide"
+search_title: "Amazon Liquidation Pallets for Sale: Where to Buy in 2026"
 date: 2026-07-18 12:00:00 +0000
 permalink: /blog/where-to-buy-amazon-liquidation-pallets/
-description: "Where to buy Amazon liquidation and return pallets in 2026 — 5 vetted sources compared, plus condition grades, real costs and first-pallet mistakes to avoid."
+description: "Where to buy Amazon liquidation and return pallets in 2026: 5 vetted sources compared, plus condition grades, real costs and first-pallet mistakes to avoid."
 reskin: true
 ---
 
