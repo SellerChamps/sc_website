@@ -19,6 +19,16 @@ Org-wide skill index and ground rules: read `~/Documents/automations/sellerchamp
 
 Before marketing or landing work, read `.agents/product-marketing.md` (shared with the SellerChamp automations repo).
 
+## Product updates section
+
+When a new monthly product-update blog post is published (`_posts/*-product-updates.md` or similar), also update the homepage `#product-updates` section in `_includes/homepage-seo-pack-bottom.html`:
+
+- Show the three newest product-update posts, newest first.
+- Move the `Latest` badge to the newest card.
+- Use 3 to 4 short bullets per card, taken from the post's spotlight and section headings.
+
+The blog index at `/blog/product-updates/` updates on its own from `_data/blog_sections.yml`.
+
 ## Voice
 
 Apply global **`simple-english`**: `~/.cursor/skills/simple-english/SKILL.md`. **The Reply** for chat; **The Document** for landing copy, docs, and long copy.
