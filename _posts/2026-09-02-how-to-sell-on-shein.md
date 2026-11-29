@@ -122,7 +122,7 @@ We cover details from who qualifies, <b>how the application process works</b>, a
 
 <li>Stay in <b>Shein’s natural price band</b>. Most winning listings sit in the <b>$</b>
 
-<b>5–$</b>
+<b>5: $</b>
 
 <b>25</b> range.</li>
 

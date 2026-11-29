@@ -32,7 +32,7 @@ reskin: true
 <p>Adwords can be published on the web in as little as 15 minutes, so you have a quicker source of income on your website.
 </p>
 
-<p>You can reach potential customers at the best point in the funnel—when they’re actively looking for an answer to their question. This makes them likelier to make a purchase.
+<p>You can reach potential customers at the best point in the funnel. When they’re actively looking for an answer to their question. This makes them likelier to make a purchase.
 </p>
 
 <h2>Tip 2. Partner with Creators and Influencers

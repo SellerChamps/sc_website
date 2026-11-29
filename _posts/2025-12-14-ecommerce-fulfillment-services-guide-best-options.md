@@ -22,13 +22,13 @@ reskin: true
 <p>Most people think fulfillment is just packing and shipping, but it’s much bigger. E-commerce fulfillment services manage <b>your products after a sale</b>, making sure everything arrives on time and in perfect condition. Many categories now require fields such as Brand,<a href="https://www.zikanalytics.com/blog/ebay-mpn/"> MPN</a>, Color, Size, Material, and UPC. Skipping them limits visibility instantly. Even optional specifics matter because they improve ranking and filter placement. Here’s what it covers:</p>
 
 <ol>
-<li><b>Receiving inventory</b> – Counting and checking products when they arrive. </li>
-<li><b>Smart storage</b> – Organized shelves and bins make picking fast and reduce errors. </li>
-<li><b>Picking orders</b> – Workers or robots pick items using lists or barcodes. </li>
-<li><b>Packing</b> – Products are packed safely, sometimes with branded packaging. </li>
-<li><b>Shipping</b> – Carriers are chosen for speed, cost, and reliability. </li>
-<li><b>Tracking & customer updates</b> – Keeps customers informed in real time. </li>
-<li><b>Returns management</b> – Smooth reverse logistics improves trust and repeat business.</li>
+<li><b>Receiving inventory</b>: Counting and checking products when they arrive. </li>
+<li><b>Smart storage</b>: Organized shelves and bins make picking fast and reduce errors. </li>
+<li><b>Picking orders</b>: Workers or robots pick items using lists or barcodes. </li>
+<li><b>Packing</b>: Products are packed safely, sometimes with branded packaging. </li>
+<li><b>Shipping</b>: Carriers are chosen for speed, cost, and reliability. </li>
+<li><b>Tracking & customer updates</b>: Keeps customers informed in real time. </li>
+<li><b>Returns management</b>: Smooth reverse logistics improves trust and repeat business.</li>
 </ol>
 
 <p><b>Why this matters:</b>
@@ -48,16 +48,16 @@ reskin: true
 </thead>
 <tbody>
 <tr class="row-2">
-<td class="column-1">In-House</td><td class="column-2">Small stores</td><td class="column-3">Full control over packing & branding</td><td class="column-4">Labor-intensive, slow to scale</td><td class="column-5">0–300</td>
+<td class="column-1">In-House</td><td class="column-2">Small stores</td><td class="column-3">Full control over packing & branding</td><td class="column-4">Labor-intensive, slow to scale</td><td class="column-5">0-300</td>
 </tr>
 <tr class="row-3">
-<td class="column-1">3PL (Third Party)</td><td class="column-2">Growing stores</td><td class="column-3">Faster shipping, cheaper with volume</td><td class="column-4">Less control over process</td><td class="column-5">300–10,000</td>
+<td class="column-1">3PL (Third Party)</td><td class="column-2">Growing stores</td><td class="column-3">Faster shipping, cheaper with volume</td><td class="column-4">Less control over process</td><td class="column-5">300-10,000</td>
 </tr>
 <tr class="row-4">
-<td class="column-1">Dropshipping</td><td class="column-2">Beginners, low budget</td><td class="column-3">No inventory needed</td><td class="column-4">Slow delivery, thin margins</td><td class="column-5">0–2,000</td>
+<td class="column-1">Dropshipping</td><td class="column-2">Beginners, low budget</td><td class="column-3">No inventory needed</td><td class="column-4">Slow delivery, thin margins</td><td class="column-5">0-2,000</td>
 </tr>
 <tr class="row-5">
-<td class="column-1">Hybrid</td><td class="column-2">Scaling brands</td><td class="column-3">Flexibility, can mix in-house + 3PL</td><td class="column-4">More complex management</td><td class="column-5">1,000–20,000</td>
+<td class="column-1">Hybrid</td><td class="column-2">Scaling brands</td><td class="column-3">Flexibility, can mix in-house + 3PL</td><td class="column-4">More complex management</td><td class="column-5">1,000-20,000</td>
 </tr>
 </tbody>
 </table>
@@ -135,10 +135,10 @@ reskin: true
 
 <ul>
 <li><b>Order Accuracy Rate:</b> Measures how often orders are picked and packed correctly. Aim for <b>99% or higher</b> to avoid mistakes and unhappy customers.</li>
-<li><b>Shipping Speed:</b> Tracks how quickly orders reach your customers. A good target is <b>2–3 days</b> in your main market.</li>
+<li><b>Shipping Speed:</b> Tracks how quickly orders reach your customers. A good target is <b>2-3 days</b> in your main market.</li>
 <li><b>Inventory Turnover:</b> Shows how fast your stock sells and gets replaced. <a href="https://www.investopedia.com/terms/i/inventoryturnover.asp">High turnover means popular products </a>are always available.</li>
 <li><b>Return Rate:</b> The percentage of orders returned. Keep this low to save money and improve customer satisfaction.</li>
-<li><b>Fulfillment Cost per Order:</b> The average cost to pick, pack, and ship items. Typically <b>$3–$8</b> for standard products.</li>
+<li><b>Fulfillment Cost per Order:</b> The average cost to pick, pack, and ship items. Typically <b>$3-$8</b> for standard products.</li>
 </ul>
 
 <p>Monitoring these metrics gives a clear view of your fulfillment performance and shows exactly where improvements are needed.</p>
@@ -213,7 +213,7 @@ reskin: true
 <h3>Q: How quickly can I start using a new fulfillment partner?
 </h3>
 
-<p>Typically, onboarding takes 1–4 weeks, including account setup, inventory intake, system integration, and initial order processing, depending on the complexity and order volume of your store.
+<p>Typically, onboarding takes 1-4 weeks, including account setup, inventory intake, system integration, and initial order processing, depending on the complexity and order volume of your store.
 </p>
 
 <h3>Q: Do fulfillment services support subscription-based businesses?

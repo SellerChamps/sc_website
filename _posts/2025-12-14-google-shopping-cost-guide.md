@@ -84,7 +84,7 @@ reskin: true
 </thead>
 <tbody>
 <tr class="row-2">
-<td class="column-1">Average CPC (cost per click)</td><td class="column-2">~$0.11 – $1.00 for many industries</td><td class="column-3">Can be higher in competitive niches</td>
+<td class="column-1">Average CPC (cost per click)</td><td class="column-2">~$0.11-$1.00 for many industries</td><td class="column-3">Can be higher in competitive niches</td>
 </tr>
 <tr class="row-3">
 <td class="column-1">Average CTR (click‑through rate)</td><td class="column-2">~0.86%</td><td class="column-3">Shopping ads tend to perform slightly better than text ads</td>
@@ -169,11 +169,11 @@ reskin: true
 <p>Here are actionable tips to lower your Google Shopping cost while increasing impact:</p>
 
 <ul>
-<li><b>Optimize Product Titles and Descriptions</b> – Make your listings more relevant. </li>
-<li><b>Use Precise Bidding</b> – Focus on high‑performing products. </li>
-<li><b>Negative Keywords</b> – Prevent irrelevant clicks. </li>
-<li><b>Segment Campaigns</b> – Separate best‑selling items for stronger budgets. </li>
-<li><b>Improve Conversion Rates</b> – Better landing pages mean better ROI.</li>
+<li><b>Optimize Product Titles and Descriptions</b>: Make your listings more relevant. </li>
+<li><b>Use Precise Bidding</b>: Focus on high‑performing products. </li>
+<li><b>Negative Keywords</b>: Prevent irrelevant clicks. </li>
+<li><b>Segment Campaigns</b>: Separate best‑selling items for stronger budgets. </li>
+<li><b>Improve Conversion Rates</b>: Better landing pages mean better ROI.</li>
 </ul>
 
 <p>These simple improvements help Google deliver your ads to better‑matched audiences, lowering waste.</p>

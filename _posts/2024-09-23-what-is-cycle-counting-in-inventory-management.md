@@ -20,7 +20,7 @@ You might also like: [13 practical strategies to sell on multiple marketplaces](
 
 Many businesses still pause operations for a full physical inventory. That works, but it is slow and disruptive.
 
-Cycle counting means **auditing part of your stock on a rolling basis**—same goal (accurate quantities), less downtime. You verify a subset of SKUs, fix discrepancies, then move on to the next batch while orders keep flowing.
+Cycle counting means **auditing part of your stock on a rolling basis**: same goal (accurate quantities), less downtime. You verify a subset of SKUs, fix discrepancies, then move on to the next batch while orders keep flowing.
 
 ## Why cycle counting matters
 
@@ -49,7 +49,7 @@ Batch the work. Count high-velocity SKUs more often; let slow movers wait. Sales
 
 ### 3. Orders ship with fewer surprises
 
-Accurate bins and digital records mean fewer pick errors and faster fulfillment—better reviews and fewer “where is my order?” tickets.
+Accurate bins and digital records mean fewer pick errors and faster fulfillment, better reviews and fewer “where is my order?” tickets.
 
 ### 4. Less shrink and write-off
 
@@ -80,7 +80,7 @@ Rank SKUs by value and how fast they move ([ABC analysis](https://en.wikipedia.o
 ### The count loop
 
 1. Pick a class and SKU (or location) for this cycle.
-2. Review system history—receipts, transfers, recent sales.
+2. Review system history, receipts, transfers, recent sales.
 3. Physically count what is on the shelf (all bins for that SKU).
 4. Compare to the system; investigate mismatches; recount if needed.
 5. Post adjustments so digital quantity matches the floor.

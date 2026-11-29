@@ -12,7 +12,7 @@ reskin: true
 <p>If you’ve read that article, then you’re probably already aware of the incredible value that Liquidation Inventory brings to the table. Chances are, you’re tempted by the promise of huge returns and are thinking about launching your own digital storefront, filling it with items that have either been liquidated by retailers or returned by customers.
 </p>
 
-<p>However, dealing with Liquidation Inventory requires a ton of research – the platforms that you’ll be taking advantage of and how their payment schemes work are all things that you should already know even before making your first purchase. Keep in mind that going about this haphazardly or by using trial-and-error will land you nowhere, with an unsuccessful online store and unnecessary expenses.
+<p>However, dealing with Liquidation Inventory requires a ton of research. The platforms that you’ll be taking advantage of and how their payment schemes work are all things that you should already know even before making your first purchase. Keep in mind that going about this haphazardly or by using trial-and-error will land you nowhere, with an unsuccessful online store and unnecessary expenses.
 </p>
 
 <p>

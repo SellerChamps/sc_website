@@ -86,7 +86,7 @@ reskin: true
 
 <p>ZonGuru is only for <a href="/blog/amazon-fba-vs-dropshipping/"><b>Amazon</b></a>, and thus, not ideal for multi-channel retailers. However, even for <a href="/blog/how-to-perform-amazon-automation/">Amazon automation</a>, it’s best to use it with other tools for good coverage.</p>
 
-<p><strong>Check out:</strong><a href="/blog/boosting-sales-on-amazon-10-tips-to-skyrocket-your-profits/"><b>Boosting sales on Amazon – 10 tips to skyrocket your profits </b></a>
+<p><strong>Check out:</strong><a href="/blog/boosting-sales-on-amazon-10-tips-to-skyrocket-your-profits/"><b>Boosting sales on Amazon: 10 tips to skyrocket your profits </b></a>
 </p>
 
 <h3>4. Extensiv Order Manager
@@ -100,7 +100,7 @@ reskin: true
 <li><b>Analytics for Cost Optimization: </b> Real-time analytics show you where to<a href="/blog/e-commerce-cost-optimization/"> cut costs.</a></li>
 </ol>
 
-<p>While it centralizes inventory, orders, and fulfillment, Extensiv is also complex and costly. For growing businesses, it might be an <b>overkill</b> —especially when there are other tools like SellerChamp offering similar features at a <b>fraction of the price.</b> Furthermore, Extensiv Order Manager is still undergoing transitional changes after its rebranding and <b>acquisition of Skubana</b>. Thus, it is a new tool with limited understanding of working and benefits.</p>
+<p>While it centralizes inventory, orders, and fulfillment, Extensiv is also complex and costly. For growing businesses, it might be an <b>overkill</b>: especially when there are other tools like SellerChamp offering similar features at a <b>fraction of the price.</b> Furthermore, Extensiv Order Manager is still undergoing transitional changes after its rebranding and <b>acquisition of Skubana</b>. Thus, it is a new tool with limited understanding of working and benefits.</p>
 
 <p><strong>Check out:</strong><a href="/blog/ecommerce-growth-hacks/"><b>33 Proven eCommerce Growth Hacks for Long-Term </b></a>
 </p>
@@ -165,7 +165,7 @@ reskin: true
 <li><b>Serious automation</b> → SellerChamp outperforms them all. </li>
 </ul>
 
-<h2>SellerChamp automates faster, smarter, and across more platforms. Join top sellers in scaling effortlessly—book your demo now.
+<h2>SellerChamp automates faster, smarter, and across more platforms. Join top sellers in scaling effortlessly: book your demo now.
 </h2>
 
 <h5>Request a SellerChamp Demo!

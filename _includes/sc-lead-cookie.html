@@ -1,3 +1,26 @@
+{% comment %}
+  First-touch lead cookie (sc_lead). Saved once, never overwritten.
+  Stores landing_page plus utm_source and utm_campaign:
+    - Real utm_* params in the URL win (ads, email, HeyCatch links).
+    - Otherwise utm_source is the site section (first part of the URL) and
+      utm_campaign is the page landed on (last part of the URL).
+    - Standalone pages (pricing, landing pages) use utm_source "website".
+    - The home page is "website" / "home".
+{% endcomment %}
+{% assign lc_path = page.url | remove: '.html' | remove_first: '/' | split: '/' %}
+{% assign lc_source = 'website' %}
+{% assign lc_campaign = 'home' %}
+{% if lc_path.size >= 2 %}
+  {% assign lc_source = lc_path[0] %}
+  {% assign lc_campaign = lc_path.last %}
+{% elsif lc_path.size == 1 %}
+  {% assign lc_campaign = lc_path[0] %}
+  {% assign lc_prefix = '/' | append: lc_path[0] | append: '/' %}
+  {% assign lc_children = site.pages | where_exp: 'p', 'p.url != page.url' | where_exp: 'p', 'p.url contains lc_prefix' %}
+  {% if lc_children.size > 0 %}
+    {% assign lc_source = lc_path[0] %}
+  {% endif %}
+{% endif %}
 <script>
 (function () {
   var COOKIE = "sc_lead";
@@ -29,10 +52,53 @@
 
   var expires = new Date();
   expires.setTime(expires.getTime() + 30 * 864e5);
-  var value = encodeURIComponent(JSON.stringify({ landing_page: window.location.href }))
+
+  var loc = window.location;
+  var utmKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"];
+  // Ad click IDs are kept on landing_page so ad platforms can be matched later.
+  var clickIdKeys = ["gclid", "gbraid", "wbraid", "fbclid", "msclkid"];
+  var landing = loc.href.split("#")[0].split("?")[0];
+  var keptPairs = [];
+  var hasUrlUtm = false;
+  var urlUtm = {};
+
+  if (window.URLSearchParams) {
+    var params = new window.URLSearchParams(loc.search);
+    utmKeys.forEach(function (key) {
+      var v = params.get(key);
+      if (v) {
+        v = v.slice(0, 200);
+        urlUtm[key] = v;
+        keptPairs.push(key + "=" + encodeURIComponent(v));
+        if (key === "utm_source" || key === "utm_campaign") hasUrlUtm = true;
+      }
+    });
+    clickIdKeys.forEach(function (key) {
+      var v = params.get(key);
+      if (v) keptPairs.push(key + "=" + encodeURIComponent(v.slice(0, 200)));
+    });
+  }
+
+  // Keep landing_page short: path plus UTM and click ID params only (drops _gl and other tracking noise).
+  var payload = {
+    landing_page: (landing + (keptPairs.length ? "?" + keptPairs.join("&") : "")).slice(0, 1000)
+  };
+  utmKeys.forEach(function (key) {
+    if (urlUtm[key]) payload[key] = urlUtm[key];
+  });
+  if (!hasUrlUtm) {
+    payload.utm_source = {{ lc_source | jsonify }};
+    payload.utm_campaign = {{ lc_campaign | jsonify }};
+  }
+
+  var value = encodeURIComponent(JSON.stringify(payload))
     .replace(/%(23|24|26|2B|3A|3C|3E|3D|2F|3F|40|5B|5D|5E|60|7B|7D|7C)/g, decodeURIComponent);
 
+  // Share the cookie across sellerchamp.com subdomains. On localhost or other hosts,
+  // a domain attribute makes the browser reject the cookie, so leave it out there.
+  var domainAttr = /(^|\.)sellerchamp\.com$/i.test(loc.hostname) ? "; domain=.sellerchamp.com" : "";
+
   document.cookie = COOKIE + "=" + value +
-    "; path=/; domain=.sellerchamp.com; expires=" + expires.toUTCString();
+    "; path=/" + domainAttr + "; expires=" + expires.toUTCString();
 })();
 </script>

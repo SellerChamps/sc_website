@@ -21,7 +21,7 @@ reskin: true
 
 <p>The Amazon Buy Box is the highly visible <b>“Add to Cart” and “Buy Now”</b> button on a product page. It allows one seller to become the default option for customers looking to purchase that product. Winning this spot is crucial for capturing more sales. Amazon selects the seller for the Buy Box based on specific criteria like <i>pricing, performance, and inventory levels.</i> If multiple sellers offer the same product, only the one who meets Amazon’s requirements will win the Buy Box.</p>
 
-<p><b>Did You Know? </b><i>In 2023, US-based sellers sold more than </i><a href="https://www.aboutamazon.com/news/small-business/amazon-2023-small-business-empowerment-report?initialSessionID=140-6315939-0536424&ld=ELUSSOA-chatgpt.com"><i>4.5 billion items</i></a><i>—an average of 8,600 items every minute.</i>
+<p><b>Did You Know? </b><i>In 2023, US-based sellers sold more than </i><a href="https://www.aboutamazon.com/news/small-business/amazon-2023-small-business-empowerment-report?initialSessionID=140-6315939-0536424&ld=ELUSSOA-chatgpt.com"><i>4.5 billion items</i></a><i>. An average of 8,600 items every minute.</i>
 </p>
 
 <h2>Why is the Buy Box Critical for Sellers?
@@ -52,7 +52,7 @@ reskin: true
 <p>Amazon favors sellers who price their products competitively. This includes<i> not just the product cost but also shipping fees.</i> However, being the cheapest isn’t always the answer. The pricing must be balanced with performance metrics, ensuring profitability while maintaining eligibility.</p>
 
 <p><b><i>Did You Know? </i></b><i>More than </i><a href="https://www.aboutamazon.com/news/small-business/amazon-2023-small-business-empowerment-report?initialSessionID=140-6315939-0536424&ld=ELUSSOA-chatgpt.com"><i>60% of sales</i></a>
-<i>in the Amazon store come from independent sellers—most of which are small and medium-sized businesses.</i>
+<i>in the Amazon store come from independent sellers. Most of which are small and medium-sized businesses.</i>
 </p>
 
 <h3>2. Fulfillment Method

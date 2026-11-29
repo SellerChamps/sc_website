@@ -26,7 +26,7 @@ reskin: true
 <p>Using simple IDs for your products can make your life so much easier.
 </p>
 
-<p>Think of it as organizing a filing cabinet—assigning easy-to-understand IDs to <b> each item helps you keep track of everything</b> without getting lost in a sea of complex codes.
+<p>Think of it as organizing a filing cabinet, assigning easy-to-understand IDs to <b> each item helps you keep track of everything</b> without getting lost in a sea of complex codes.
 </p>
 
 <p>Whether you’re managing hundreds or thousands of items, <b>simple IDs streamline the process, </b> making it a breeze to track stock levels and manage listings.
@@ -47,7 +47,7 @@ reskin: true
 <h2>Tip 3: Utilize a Labeling System
 </h2>
 
-<p>Imagine walking into a library where books are randomly placed on shelves—it’s chaos.
+<p>Imagine walking into a library where books are randomly placed on shelves. It’s chaos.
 </p>
 
 <p>The same applies to your inventory. Implementing a <b> clear labeling system </b> can keep your stock organized and it is an essential eBay inventory management tip.

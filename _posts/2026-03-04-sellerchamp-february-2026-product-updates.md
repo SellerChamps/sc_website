@@ -129,7 +129,7 @@ reskin: true
 
 <p>This means you can expand into new marketplaces without switching systems. Manage listings, inventory, and orders for all these marketplaces from one centralized platform.
 </p> February focused on refinement and smarter automation. Less manual work. More operational clarity. Stronger marketplace syncing. More updates are coming soon. Stay tuned. <br>
-<b>—SellerChamp Product Team </b>
+<b>. SellerChamp Product Team </b>
 
 
 <div class="post-demo-banner-slot">

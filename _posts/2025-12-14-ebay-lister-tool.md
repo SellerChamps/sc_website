@@ -46,12 +46,12 @@ reskin: true
 <p>These features are built to help you create, manage, and optimize your eBay listings faster, smarter, and with fewer mistakes.</p>
 
 <ul>
-<li><b>Bulk listing creation and publishing</b> – upload single listings or hundreds at once, saving hours of manual work every week. </li>
-<li><b>Reusable listing templates for consistency</b> – keep your titles, descriptions, pricing, and shipping accurate across every listing. </li>
-<li><b>Centralized listing and inventory management</b> – control all your listings and inventory from one easy-to-use dashboard. </li>
-<li><b>Real-time syncing with eBay</b> – every update goes live instantly, so your store always stays accurate and reliable. </li>
-<li><b>Fewer listing errors and rejections</b> – built-in checks and templates help prevent mistakes that can slow down your business. </li>
-<li><b>Built for growing and high-volume sellers</b> – handle large catalogs and multiple marketplaces without extra complexity.</li>
+<li><b>Bulk listing creation and publishing</b>: upload single listings or hundreds at once, saving hours of manual work every week. </li>
+<li><b>Reusable listing templates for consistency</b>: keep your titles, descriptions, pricing, and shipping accurate across every listing. </li>
+<li><b>Centralized listing and inventory management</b>: control all your listings and inventory from one easy-to-use dashboard. </li>
+<li><b>Real-time syncing with eBay</b>: every update goes live instantly, so your store always stays accurate and reliable. </li>
+<li><b>Fewer listing errors and rejections</b>: built-in checks and templates help prevent mistakes that can slow down your business. </li>
+<li><b>Built for growing and high-volume sellers</b>: handle large catalogs and multiple marketplaces without extra complexity.</li>
 </ul>
 
 <p>These features make running your eBay store faster, simpler, and more reliable, so you can focus on growing sales.</p>
@@ -77,11 +77,11 @@ reskin: true
 <p>Sellers choose<a href="/solutions/"> SellerChamp</a> because it removes the hassle from everyday selling and helps grow their business without adding extra work. With SellerChamp, you can:</p>
 
 <ul>
-<li><b>Create listings faster without confusion </b> – save hours every week by uploading single or bulk listings easily. </li>
-<li><b>Reduce errors and maintain cleaner eBay listings </b> – real-time syncing and templates help prevent common mistakes. </li>
-<li><b>Centralize control across multiple marketplaces </b> – manage eBay, Amazon, Walmart, and more from one dashboard. </li>
-<li><b>Optimize listings and improve sales performance </b> – built-in tools help adjust pricing and track performance. </li>
-<li><b>Scale your business without added complexity </b> – designed for sellers with growing catalogs and high-volume operations.</li>
+<li><b>Create listings faster without confusion </b>: save hours every week by uploading single or bulk listings easily. </li>
+<li><b>Reduce errors and maintain cleaner eBay listings </b>: real-time syncing and templates help prevent common mistakes. </li>
+<li><b>Centralize control across multiple marketplaces </b>: manage eBay, Amazon, Walmart, and more from one dashboard. </li>
+<li><b>Optimize listings and improve sales performance </b>: built-in tools help adjust pricing and track performance. </li>
+<li><b>Scale your business without added complexity </b>: designed for sellers with growing catalogs and high-volume operations.</li>
 </ul>
 
 <p>SellerChamp gives sellers speed, accuracy, and confidence, so managing listings becomes simple, efficient, and reliable every day.</p>

@@ -128,13 +128,13 @@ reskin: true
 <li><b>Product_type</b> (your category structure).</li>
 </ul>
 
-<p>Adding these isn’t just about compliance—it’s about getting found by the right shopper. For example, “Women’s Blue Running Shoes Size 8” is far more likely to convert than just “Running Shoes.”
+<p>Adding these isn’t just about compliance. It’s about getting found by the right shopper. For example, “Women’s Blue Running Shoes Size 8” is far more likely to convert than just “Running Shoes.”
 </p>
 
 <h2>Image & Feed Specifications
 </h2>
 
-<p>Google is picky about images—and for good reason. Shoppers decide in seconds based on visuals.
+<p>Google is picky about images, and for good reason. Shoppers decide in seconds based on visuals.
 </p>
 
 <ul>
@@ -192,7 +192,7 @@ reskin: true
 <li><b>Use rules and supplemental feeds</b> to enrich your main feed (e.g., add missing GTINs).
 
 <p></li>
-<li><b>Optimize product titles.</b> Example: “Samsung Galaxy S24 – 128GB – Phantom Black” performs better than just “Samsung Galaxy Phone.”
+<li><b>Optimize product titles.</b> Example: “Samsung Galaxy S24, 128GB, Phantom Black” performs better than just “Samsung Galaxy Phone.”
 
 <p></li>
 <li><b>Troubleshoot errors quickly.</b> Common issues include mismatched pricing, missing identifiers, or broken image links.</li>
@@ -237,7 +237,7 @@ reskin: true
 </p>
 
 <ol>
-<li>Keep prices and stock accurate—no one likes clicking on an “in stock” item that’s sold out.
+<li>Keep prices and stock accurate. No one likes clicking on an “in stock” item that’s sold out.
 
 <p></li>
 <li>Use <b>high-quality images</b> with clear backgrounds.

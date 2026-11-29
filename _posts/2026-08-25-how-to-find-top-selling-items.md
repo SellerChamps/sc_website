@@ -233,7 +233,7 @@ The <b>top-selling items on Shein</b> consistently feature <b>affordable womenâ€
 
 <a href="https://docs.google.com/document/d/1cCUrD5cs_wWcUtpECtEgSrxd-szK7qSBV3UVWqUR-iI/edit?tab=t.0#heading=h.akz83j8ho4zm">
 
-<b>SC: How to Sell on Shein: Expert Guide for E-Commerce Businesses â€“ Google Docs</b>
+<b>SC: How to Sell on Shein: Expert Guide for E-Commerce Businesses: Google Docs</b>
 
 </a>
 
@@ -241,7 +241,7 @@ The <b>top-selling items on Shein</b> consistently feature <b>affordable womenâ€
 
 </b>
 
-<b>â€“<a href="https://docs.google.com/document/d/1cCUrD5cs_wWcUtpECtEgSrxd-szK7qSBV3UVWqUR-iI/edit?tab=t.0#heading=h.akz83j8ho4zm">After publishing</a>
+<b>: <a href="https://docs.google.com/document/d/1cCUrD5cs_wWcUtpECtEgSrxd-szK7qSBV3UVWqUR-iI/edit?tab=t.0#heading=h.akz83j8ho4zm">After publishing</a>
 
 </b>
 

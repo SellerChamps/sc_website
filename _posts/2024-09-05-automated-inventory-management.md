@@ -119,7 +119,7 @@ reskin: true
 <p>Think of it, the holiday season is almost upon us.
 </p>
 
-<p>This year, rather than making an estimate of how much stock you’re going to need, you can examine what happened last year – you can look at the actual sales – and you can look at current market trends and put together a system to estimate how much stock you’re going to need.
+<p>This year, rather than making an estimate of how much stock you’re going to need, you can examine what happened last year. You can look at the actual sales: and you can look at current market trends and put together a system to estimate how much stock you’re going to need.
 </p>
 
 <p>It won’t overestimate, it won’t underestimate; it will forecast exactly what you need.
@@ -143,10 +143,10 @@ reskin: true
 <h3>6. Keep an Eye on Dead Stock
 </h3>
 
-<p>Dead stock pokes fun at you by not moving. Yes, it is one of the silent killers of the coveted profitability – capital is tied up in unwanted merchandise taking up storage.
+<p>Dead stock pokes fun at you by not moving. Yes, it is one of the silent killers of the coveted profitability: capital is tied up in unwanted merchandise taking up storage.
 </p>
 
-<p>A computerized inventory system will make it easy to recognize slow-movers. Run reports to see what isn’t selling through, and make intelligent decisions — discount, bundle or remove — so that money doesn’t sit idle on a shelf.
+<p>A computerized inventory system will make it easy to recognize slow-movers. Run reports to see what isn’t selling through, and make intelligent decisions, discount, bundle or remove, so that money doesn’t sit idle on a shelf.
 </p>
 
 <h3>7. Track Multiple Locations
@@ -164,10 +164,10 @@ reskin: true
 <h3>8. Monitor Supplier Performance
 </h3>
 
-<p>Your business is only as good as the suppliers you’re working with. An automatic system allows you to track the performance metrics – lead time, fill rate, delivery accuracy – of your suppliers.
+<p>Your business is only as good as the suppliers you’re working with. An automatic system allows you to track the performance metrics: lead time, fill rate, delivery accuracy: of your suppliers.
 </p>
 
-<p>Poor performance on the part of one of your suppliers means poor inventory levels for you – and poor customer service.
+<p>Poor performance on the part of one of your suppliers means poor inventory levels for you: and poor customer service.
 </p>
 
 <h3>9. Embrace Continuous Improvement

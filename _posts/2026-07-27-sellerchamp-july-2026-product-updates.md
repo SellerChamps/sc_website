@@ -456,7 +456,7 @@ Whether you’re expanding to SHEIN, optimizing purchasing with smarter inventor
 
 Thanks for your continued feedback and support.
 
-<b>—Team SellerChamp</b>
+<b>. Team SellerChamp</b>
 
 <div class="post-demo-banner-slot">
 {% capture demo_href %}{{ site.app.leads }}?utm_source=blog&utm_campaign=sellerchamp-july-2026-product-updates{% endcapture %}

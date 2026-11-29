@@ -4,7 +4,7 @@
 
 - id: product-updates
   title: Product Updates
-  blurb: What’s new in SellerChamp — releases, improvements, and platform changes.
+  blurb: "What’s new in SellerChamp: releases, improvements, and platform changes."
   limit: 6
   match:
     - product update

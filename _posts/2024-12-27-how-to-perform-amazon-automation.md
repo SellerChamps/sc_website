@@ -85,7 +85,7 @@ reskin: true
 <h2>Tips for Effective Amazon Automation
 </h2>
 
-<p>Applying these tested tips will create a more efficient, profitable Amazon store. Automation becomes a tool to grow your business—not just to save time.</p>
+<p>Applying these tested tips will create a more efficient, profitable Amazon store. Automation becomes a tool to grow your business, not just to save time.</p>
 
 <h3>1. Start Small and Test Gradually
 </h3>

@@ -328,7 +328,7 @@ reskin: true
 <h2>Final Thoughts
 </h2>
 
-<p>This month’s updates focus on making inventory, purchasing, fulfillment, and marketplace management more connected and efficient. From built-in purchase orders to stronger marketplace integrations and smarter fulfillment workflows, every improvement is designed to help you save time and scale operations more smoothly. Thanks for your continued feedback and support. <b>—Team SellerChamp</b></p>
+<p>This month’s updates focus on making inventory, purchasing, fulfillment, and marketplace management more connected and efficient. From built-in purchase orders to stronger marketplace integrations and smarter fulfillment workflows, every improvement is designed to help you save time and scale operations more smoothly. Thanks for your continued feedback and support. <b>. Team SellerChamp</b></p>
 
 
 <div class="post-demo-banner-slot">

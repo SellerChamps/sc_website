@@ -1,5 +1,5 @@
 ---
-title: Etsy marketing done right – The comprehensive guide for more sales
+title: Etsy marketing done right. The comprehensive guide for more sales
 date: 2023-06-12 12:00:00 +0000
 permalink: /blog/etsy-marketing-done-right-the-comprehensive-guide-for-more-sales/
 description: "Looking to sell more on Etsy? Read more about how to make your Etsy marketing more effective and efficient to earn more!"
@@ -10,19 +10,19 @@ reskin: true
 
 ## 1. Optimize for Etsy Search First
 
-Etsy's search algorithm weighs titles, tags and categories heavily. Use all 13 tags available, front-load your title with the terms buyers actually search, and keep your category and attributes accurate — this drives more free traffic than any paid tactic.
+Etsy's search algorithm weighs titles, tags and categories heavily. Use all 13 tags available, front-load your title with the terms buyers actually search, and keep your category and attributes accurate. This drives more free traffic than any paid tactic.
 
 ## 2. Build Out Your Shop Branding
 
-A cohesive shop banner, profile photo and "About" story builds buyer trust fast — Etsy shoppers browse shops, not just individual listings, especially for repeat purchases.
+A cohesive shop banner, profile photo and "About" story builds buyer trust fast. Etsy shoppers browse shops, not just individual listings, especially for repeat purchases.
 
 ## 3. Use Etsy Ads Strategically
 
-Start with a small daily budget on your best-converting listings rather than spreading thin across your whole catalog — let data tell you which listings deserve more ad spend before scaling up.
+Start with a small daily budget on your best-converting listings rather than spreading thin across your whole catalog, let data tell you which listings deserve more ad spend before scaling up.
 
 ## 4. Leverage Social Proof
 
-Encourage reviews actively (a polite follow-up message after delivery works well) and feature your best photos of real customer use when allowed — social proof is one of the strongest Etsy conversion levers.
+Encourage reviews actively (a polite follow-up message after delivery works well) and feature your best photos of real customer use when allowed, social proof is one of the strongest Etsy conversion levers.
 
 ## 5. Promote Off-Etsy Too
 
@@ -30,7 +30,7 @@ Pinterest in particular drives strong traffic to Etsy shops given the visual, se
 
 ## 6. Run Seasonal and Sale Campaigns
 
-Etsy shoppers respond well to holiday and seasonal promotions — plan your sales calendar around major gifting periods (holidays, Mother's Day, back-to-school) rather than running discounts at random.
+Etsy shoppers respond well to holiday and seasonal promotions, plan your sales calendar around major gifting periods (holidays, Mother's Day, back-to-school) rather than running discounts at random.
 
 ## 7. Track What's Actually Working
 

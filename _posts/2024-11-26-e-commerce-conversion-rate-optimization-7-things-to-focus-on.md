@@ -18,7 +18,7 @@ reskin: true
 
 <p>Checkout is the moment of truth. Many customers abandon their carts because checkout takes too long or introduces unexpected costs. Keep the process short and clear. Use a single-page format that shows progress. Eliminate unnecessary form fields. Provide guest checkout to avoid forced account creation. Display shipping and tax costs before payment. Studies from<a href="https://www.bigcommerce.com/articles/ecommerce/checkout-optimization"> BigCommerce</a> reveal that simplified checkouts significantly reduce abandonment rates and raise conversions. Every click you remove from checkout gives your customer one less chance to leave.</p>
 
-<p><b>Did You Know? </b> With an average <a href="https://baymard.com/lists/cart-abandonment-rate?">cart abandonment rate of about 70 %</a>, nearly 7 in 10 shoppers leave without buying—giving every small checkout friction a huge impact.
+<p><b>Did You Know? </b> With an average <a href="https://baymard.com/lists/cart-abandonment-rate?">cart abandonment rate of about 70 %</a>, nearly 7 in 10 shoppers leave without buying, giving every small checkout friction a huge impact.
 </p>
 
 <h2>2. Build Trust with Badges, Guarantees, and Reviews
@@ -39,7 +39,7 @@ reskin: true
 
 <p>More than<a href="https://www.statista.com/statistics/249863/us-mobile-retail-commerce-sales-as-percentage-of-e-commerce-sales/"> half of e-commerce traffic comes from mobile devices</a>, but conversion rates are often lower on mobile than on desktop. The difference is usually speed and usability. Compress images, use content delivery networks, and streamline code to reduce load times. Keep buttons large and finger-friendly. Implement one-tap checkout options such as digital wallets. MobiLoud reports that even a small improvement in mobile speed can significantly raise conversions on mobile devices. Test your store on real devices, not just in desktop simulators. A fast, seamless mobile experience is essential.</p>
 
-<p><b>Did You Know? </b> In 2025, desktop users converted at 3.2 % while mobile conversion lagged at 2.8 %, even though <a href="https://www.envive.ai/post/ecommerce-conversion-rate-statistics?">mobile drives 70–75 % of traffic.</a>
+<p><b>Did You Know? </b> In 2025, desktop users converted at 3.2 % while mobile conversion lagged at 2.8 %, even though <a href="https://www.envive.ai/post/ecommerce-conversion-rate-statistics?">mobile drives 70-75 % of traffic.</a>
 </p>
 
 <h2>5. Showcase Social Proof with Reviews and Q&A
@@ -76,7 +76,7 @@ reskin: true
 <h2>30-Day CRO Sprint Plan
 </h2>
 
-<p><b>Days 1–3:</b> Audit your checkout process, mobile performance, and top product pages.<br /><b>Days 4–10:</b> Apply fast wins like reducing form fields, adding trust badges, and compressing images.<br /><b>Days 11–20:</b> Deploy heatmaps, session recordings, and funnel tracking to gather behavior data.<br /><b>Days 21–30:</b> Launch your first A/B test on checkout flow, call-to-action, or product presentation. Scale what works and continue testing.
+<p><b>Days 1-3:</b> Audit your checkout process, mobile performance, and top product pages.<br /><b>Days 4-10:</b> Apply fast wins like reducing form fields, adding trust badges, and compressing images.<br /><b>Days 11-20:</b> Deploy heatmaps, session recordings, and funnel tracking to gather behavior data.<br /><b>Days 21-30:</b> Launch your first A/B test on checkout flow, call-to-action, or product presentation. Scale what works and continue testing.
 </p>
 
 <h2>Try SellerChamp Demo

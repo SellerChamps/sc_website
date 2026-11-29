@@ -29,12 +29,12 @@ reskin: true
 
 <ul>
 <li><a href="https://bargainbincity.com/bargain-blog/f/what-is-an-amazon-liquidation-store-how-it-works-deals"><b>Amazon Liquidation Auctions</b>
-</a>– Amazon’s official liquidation marketplace where businesses can bid on available inventory.</li>
-<li><b>BULQ</b> – A liquidation platform offering categorized inventory and product details for many listings.</li>
-<li><b>Liquidation.com</b> – A large marketplace where buyers can purchase liquidation products through auctions.</li>
-<li><b>Direct Liquidation</b> – A platform offering customer returns, surplus inventory, and wholesale products.</li>
+</a>: Amazon’s official liquidation marketplace where businesses can bid on available inventory.</li>
+<li><b>BULQ</b>: A liquidation platform offering categorized inventory and product details for many listings.</li>
+<li><b>Liquidation.com</b>: A large marketplace where buyers can purchase liquidation products through auctions.</li>
+<li><b>Direct Liquidation</b>: A platform offering customer returns, surplus inventory, and wholesale products.</li>
 <li><a href="https://888lots.com/?srsltid=AfmBOop7e6fRQQgQkr9PsaK3_QVZZD-xe12FVNKWefPMAurvXejwFRf1"><b>888 Lots</b>
-</a>– A marketplace designed for online sellers looking for discounted inventory.</li>
+</a>. A marketplace designed for online sellers looking for discounted inventory.</li>
 </ul>
 
 <p>Before purchasing, always check supplier reviews, product descriptions, shipping costs, and return p olicies.</p>

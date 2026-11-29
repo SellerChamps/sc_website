@@ -15,5 +15,5 @@ reskin: true
 <p>Unfortunately, this is how the majority of sellers on eBay think. Rather than develop distinct strategies that have never been seen before, they opt instead to go down the easy route. However, these methods are far from sustainable, which means that they’ll end up right back where they started the minute their current methods become incapable of handling more competitors.
 </p>
 
-<p>However, this doesn’t mean that there isn’t a way to effectively and efficiently stand out from the competition. Because make no mistake – such a strategy exists.
+<p>However, this doesn’t mean that there isn’t a way to effectively and efficiently stand out from the competition. Because make no mistake: such a strategy exists.
 </p>

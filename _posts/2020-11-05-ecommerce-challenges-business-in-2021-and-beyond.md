@@ -6,7 +6,7 @@ description: What challenges does Ecommerce businesses face in 2021 and may cont
 reskin: true
 ---
 
-<p>The e-commerce industry has steadily been rising these past few years and the COVID-19 global pandemic has only served to skyrocket its growth. This year, online sales are predicted to <a href="https://ecommerceguide.com/ecommerce-statistics/">reach over $4.13 trillion</a> – purchases made by more than two billion customers around the globe.
+<p>The e-commerce industry has steadily been rising these past few years and the COVID-19 global pandemic has only served to skyrocket its growth. This year, online sales are predicted to <a href="https://ecommerceguide.com/ecommerce-statistics/">reach over $4.13 trillion</a>: purchases made by more than two billion customers around the globe.
 </p>
 
 <p>With these astronomical figures, it isn’t surprising that businesses today are increasingly making moves to digitize their operations. Retail brands like Zara and H&M have decided to shut down thousands of their physical stores across the world, in a bid to refocus their efforts on e-commerce. Meanwhile, their counterpart, Forever 21, was recently forced to declare bankruptcy after they failed to innovate and embrace the online migration.

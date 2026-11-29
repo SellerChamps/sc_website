@@ -175,7 +175,7 @@ reskin: true
 </h2>
 
 <p>This month’s updates focus on one thing: reducing friction across your workflow. From clearer inventory tracking to more reliable bulk actions and smoother marketplace syncing, every improvement is designed to save time and reduce manual effort. More updates are already on the way. <br></p>
-<b>—SellerChamp Product Team </b>
+<b>. SellerChamp Product Team </b>
 
 
 <div class="post-demo-banner-slot">

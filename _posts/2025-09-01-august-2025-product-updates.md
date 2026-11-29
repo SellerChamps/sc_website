@@ -8,7 +8,7 @@ reskin: true
 
 ![](/assets/images/blog/2025/09/August-product-update-1024x963.webp)
 
- We know selling online can get messy—lots of listings, stock to track, and orders to ship. This month, we made SellerChamp <b>faster, smarter, and easier</b> to use. From cleaner batch uploads to better stock visibility and simpler error tracking, these updates save you time and keep your listings running smoothly. Here’s what’s new and why it matters:
+ We know selling online can get messy, lots of listings, stock to track, and orders to ship. This month, we made SellerChamp <b>faster, smarter, and easier</b> to use. From cleaner batch uploads to better stock visibility and simpler error tracking, these updates save you time and keep your listings running smoothly. Here’s what’s new and why it matters:
 
 <h2>Top Feature
 </h2>
@@ -25,7 +25,7 @@ reskin: true
 <h2>Other Updates
 </h2>
 
-<h3>1. Picklist Upgrade – More Stock Visibility
+<h3>1. Picklist Upgrade: More Stock Visibility
 </h3>
 
 <p>![](/assets/images/blog/2025/09/image8-1024x549.png)</p>
@@ -58,7 +58,7 @@ reskin: true
 <p>![](/assets/images/blog/2025/09/image5-1024x581.png)</p>
 
  Bulk updates without the guesswork. <b>What’s New:</b>
-<br> Amazon now supports <b>category-specific CSV templates</b>, pre-filled with required item specifics — a feature already available for eBay. <b>Why It Matters:</b>
+<br> Amazon now supports <b>category-specific CSV templates</b>, pre-filled with required item specifics. A feature already available for eBay. <b>Why It Matters:</b>
 <br> Creating and updating products in bulk is easier, faster, and less error-prone. Save time and reduce headaches during mass uploads.
 
 <h3>5. Smarter Description Handling
@@ -83,14 +83,14 @@ reskin: true
 
  Spot and fix problems faster. <b>What’s New:</b>
 <bR> Download filtered reports of all listings with errors directly from the <b>Search All Listings</b> page. <b>Why It Matters:</b>
-<br> Quickly identify, review, and fix errors to keep your listings live and compliant — all from one report.
+<br> Quickly identify, review, and fix errors to keep your listings live and compliant. All from one report.
 
 <h2>That’s a wrap for August
 </h2>
 
 <p>This month’s updates are all about <b>saving time, reducing errors, and keeping your workflow smooth</b>. We’re building SellerChamp to make selling faster, smarter, and more predictable every step of the way.</p>
 
-<p>Thanks for being with us,<br /> —<strong> The SellerChamp Team</strong>
+<p>Thanks for being with us,<br />, <strong> The SellerChamp Team</strong>
 </p>
 
 

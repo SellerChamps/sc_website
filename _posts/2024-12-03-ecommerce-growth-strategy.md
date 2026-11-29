@@ -39,7 +39,7 @@ reskin: true
 <li>Set up <b>inventory management software</b> that provides real-time updates and automates stock adjustments.</li>
 <li>Use <a href="https://www.shopify.com/retail/demand-forecasting-methods"><b>demand forecasting</b></a><b> tools</b> to predict which items you’ll need during peak seasons.</li>
 <li><b>Sync your inventory</b> across all sales channels to prevent overselling or underselling.</li>
-<li>Check out <a href="/inventory-sync-software/"><b>SellerChamp’s Inventory Sync</b></a> – an extensive tool to take care of all your inventory management needs. <b>
+<li>Check out <a href="/inventory-sync-software/"><b>SellerChamp’s Inventory Sync</b></a>. An extensive tool to take care of all your inventory management needs. <b>
 </b></li>
 </ol>
 

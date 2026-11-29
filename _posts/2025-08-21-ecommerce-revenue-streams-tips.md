@@ -28,14 +28,14 @@ reskin: true
 </tr>
 <tr>
 <td style="width: 26.2394%;">Direct-to-Consumer (D2C)</td>
-<td style="width: 19.5889%;">High (40–60% margin)</td>
+<td style="width: 19.5889%;">High (40-60% margin)</td>
 <td style="width: 11.2455%;">Very scalable</td>
 <td style="width: 12.6965%;">Medium</td>
 <td style="width: 28.416%;">Brands wanting control & customer data</td>
 </tr>
 <tr>
 <td style="width: 26.2394%;">Marketplaces (Amazon, eBay)</td>
-<td style="width: 19.5889%;">Medium (10–25% margin)</td>
+<td style="width: 19.5889%;">Medium (10-25% margin)</td>
 <td style="width: 11.2455%;">High</td>
 <td style="width: 12.6965%;">Low</td>
 <td style="width: 28.416%;">Beginners testing demand quickly</td>
@@ -63,7 +63,7 @@ reskin: true
 </tr>
 <tr>
 <td style="width: 26.2394%;">Digital Products</td>
-<td style="width: 19.5889%;">Very High (70–90% margin)</td>
+<td style="width: 19.5889%;">Very High (70-90% margin)</td>
 <td style="width: 11.2455%;">Infinite</td>
 <td style="width: 12.6965%;">Low-Medium</td>
 <td style="width: 28.416%;">Niche experts or stores with loyal audiences</td>
@@ -81,7 +81,7 @@ reskin: true
 <h2>Direct-to-Consumer (DTC) Sales
 </h2>
 
-<p>DTC isn’t just about higher profit margins—it’s about control. By selling directly through your own site, you own the customer relationship, not Amazon or Walmart.
+<p>DTC isn’t just about higher profit margins. It’s about control. By selling directly through your own site, you own the customer relationship, not Amazon or Walmart.
 </p>
 
 <p><b>Why it matters:</b>
@@ -110,7 +110,7 @@ reskin: true
 <li>Instant exposure to millions of shoppers.
 
 <p></li>
-<li>Built-in trust factor—buyers feel safer purchasing from big platforms.</li>
+<li>Built-in trust factor, buyers feel safer purchasing from big platforms.</li>
 </ul>
 
 <p><b>Pro Tip:</b> Don’t treat marketplaces as your only revenue stream. Use them as customer acquisition channels and re-target buyers to your own site.
@@ -129,7 +129,7 @@ reskin: true
 <li><b>The subscription e-commerce market is set to hit $450 billion by 2025</b> (Statista, 2024).</li>
 </ul>
 
-<p><b>Pro Tip:</b> Offer multiple tiers (basic, premium, VIP). Tiered pricing boosts revenue per customer by 20–30% because buyers love options.
+<p><b>Pro Tip:</b> Offer multiple tiers (basic, premium, VIP). Tiered pricing boosts revenue per customer by 20-30% because buyers love options.
 </p>
 
 <p><b>Check out our guide on: </b><a href="/blog/ai-tools-for-e-commerce/"><b>Best AI Tools to Streamline and Automate E-Commerce</b></a><b>
@@ -193,7 +193,7 @@ reskin: true
 <h2>Content & Community-Driven Sales
 </h2>
 
-<p>Today’s consumers don’t just buy products—they buy stories, trust, and belonging. That’s why community-driven brands explode faster.
+<p>Today’s consumers don’t just buy products. They buy stories, trust, and belonging. That’s why community-driven brands explode faster.
 </p>
 
 <p><b>How it pays off:</b>
@@ -203,7 +203,7 @@ reskin: true
 <li><a href="https://www.edelman.com/trust/2024/trust-barometer"><b>64% of consumers trust influencers</b></a><b> more than traditional ads</b>.
 
 <p></li>
-<li>Brands with strong communities see 3–5x higher customer lifetime value.</li>
+<li>Brands with strong communities see 3: 5x higher customer lifetime value.</li>
 </ul>
 
 <p><b>Pro Tip:</b> Start small. Create a private Facebook group, a Discord channel, or a weekly newsletter. Turn customers into fans, and fans into advocates.

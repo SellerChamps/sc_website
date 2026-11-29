@@ -44,7 +44,7 @@ reskin: true
 <li><b>Consistent SKUs:</b> Use the same SKU or SKU mapping across channels. Mismatched SKUs lead to errors like double-selling an item when the system can’t match up listings.</li>
 <li><b>Real automation:</b> Software can automatically re-sync stock every few seconds or minutes. This is a must-have; humans can’t click fast enough when demand surges.</li>
 </ol>
-<b>Explore: </b><a href="/blog/etsy-marketing-done-right-the-comprehensive-guide-for-more-sales/"><b>Etsy marketing done right – The comprehensive guide for more sales </b></a>
+<b>Explore: </b><a href="/blog/etsy-marketing-done-right-the-comprehensive-guide-for-more-sales/"><b>Etsy marketing done right. The comprehensive guide for more sales </b></a>
 
 <h2>Sync Stock In Real Time After Every Sale:
 </h2>

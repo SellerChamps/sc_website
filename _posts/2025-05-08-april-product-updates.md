@@ -29,14 +29,14 @@ reskin: true
 
 <p>![](/assets/images/blog/2025/05/image1-1024x530.png)</p>
 
- Make shipping labels work even harder for you—without extra steps. <b>What’s New:</b> You can now <b>buy and email shipping labels</b> in one simple step. Just add an email to your Ship From address, and the label will be sent automatically once purchased. <b>Why It Matters:</b> No need to download or manually forward labels—just select, buy, and we’ll handle the rest.
+ Make shipping labels work even harder for you, without extra steps. <b>What’s New:</b> You can now <b>buy and email shipping labels</b> in one simple step. Just add an email to your Ship From address, and the label will be sent automatically once purchased. <b>Why It Matters:</b> No need to download or manually forward labels. Just select, buy, and we’ll handle the rest.
 
 <h2>Set Max Order Quantity for Amazon Listings
 </h2>
 
 <p>![](/assets/images/blog/2025/05/image2-1024x502.png)</p>
 
- Put a limit on how many units customers can buy on Amazon. <b>What’s New:</b> A new <b>Max Order Quantity</b> field is now available when editing Amazon products. <b>Why It Matters:</b> Great for protecting your inventory and preventing bulk purchases—especially helpful during promos or limited-time offers. <b>Did You Know?</b> Two new marketplaces have joined the SellerChamp family! <b>What’s New:</b> You can now connect to <b>Newegg</b> and <b>Overstock</b> through your SellerChamp account. <b>Why It Matters:</b> More platforms mean more customers and more opportunities to grow your business. If you need help setting it up, our team’s always here for you!
+ Put a limit on how many units customers can buy on Amazon. <b>What’s New:</b> A new <b>Max Order Quantity</b> field is now available when editing Amazon products. <b>Why It Matters:</b> Great for protecting your inventory and preventing bulk purchases, especially helpful during promos or limited-time offers. <b>Did You Know?</b> Two new marketplaces have joined the SellerChamp family! <b>What’s New:</b> You can now connect to <b>Newegg</b> and <b>Overstock</b> through your SellerChamp account. <b>Why It Matters:</b> More platforms mean more customers and more opportunities to grow your business. If you need help setting it up, our team’s always here for you!
 
 <p>That’s all for this month! As always, we’re here to help and would love to hear your thoughts. <a href="/#">Drop us a message if you have questions,</a> feedback, or need a hand with anything.
 </p>

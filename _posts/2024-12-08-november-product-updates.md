@@ -62,7 +62,7 @@ reskin: true
 <h3>That’s a Wrap for November’s Updates
 </h3>
 
-<p>We hope these new updates make your experience even better and help streamline your workflow. As always, we’re here to support you—feel free to reach out with any questions or feedback.</p>
+<p>We hope these new updates make your experience even better and help streamline your workflow. As always, we’re here to support you, feel free to reach out with any questions or feedback.</p>
 
 <p><a href="https://app.sellerchamp.com/leads/new"><b>Book your demo now to see how SellerChamp can help your business!</b></a>
 </p> Thank you for being a valued part of our community. Here’s to a successful month ahead!

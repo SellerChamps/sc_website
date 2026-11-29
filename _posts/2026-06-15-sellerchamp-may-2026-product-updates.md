@@ -197,7 +197,7 @@ reskin: true
 <h2>Final Thoughts
 </h2>
 
-<p>This month’s updates focus on making your daily work easier. From managing customers and taking payments to improving inventory, orders, and marketplace workflows, everything is designed to save you time and reduce extra steps. Thanks for your feedback and support. We’ll keep improving SellerChamp to help you sell more with less effort. <b>—Team SellerChamp</b></p>
+<p>This month’s updates focus on making your daily work easier. From managing customers and taking payments to improving inventory, orders, and marketplace workflows, everything is designed to save you time and reduce extra steps. Thanks for your feedback and support. We’ll keep improving SellerChamp to help you sell more with less effort. <b>. Team SellerChamp</b></p>
 
 
 <div class="post-demo-banner-slot">

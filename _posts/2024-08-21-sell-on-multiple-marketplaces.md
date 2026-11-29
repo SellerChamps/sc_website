@@ -80,7 +80,7 @@ reskin: true
 <p><a href="https://youtu.be/KsJR4_TIjvc?si=JabHPpkVFkmwfA4v">Video to Embed</a>
 </p>
 
-<p><b><i>Read More: </i></b><a href="/blog/multi-channel-inventory-sync-system-a-boon-for-liquidators-and-retailers/"><b><i>Multi Channel Inventory Sync System – A Boon for Liquidators and Retailers</i></b></a>
+<p><b><i>Read More: </i></b><a href="/blog/multi-channel-inventory-sync-system-a-boon-for-liquidators-and-retailers/"><b><i>Multi Channel Inventory Sync System. A Boon for Liquidators and Retailers</i></b></a>
 </p>
 
 <h3><b>3. Reports Across all Channels</b>
@@ -89,7 +89,7 @@ reskin: true
 <p>Reports showing key metrics in each marketplace and across all marketplaces is another crucial strategy.
 </p>
 
-<p>Past buying behaviors of your customers give insights for your future decisions, like restocking during special events (like Black Friday) for example. In other words – <a href="https://www.netsuite.com/portal/resource/articles/inventory-management/inventory-forecasting.shtml">Inventory Forecasting</a>.
+<p>Past buying behaviors of your customers give insights for your future decisions, like restocking during special events (like Black Friday) for example. In other words: <a href="https://www.netsuite.com/portal/resource/articles/inventory-management/inventory-forecasting.shtml">Inventory Forecasting</a>.
 </p>
 
 <p>With <a href="https://kb.sellerchamp.com/en/?q=reports">SellerChampTM manifest and inventory reports</a>, you can get <b><i>Lite</i></b>, <b><i>Full</i></b>, and <b><i>Variant</i></b> reports showing you key data points like quantity sold and even item remarks.

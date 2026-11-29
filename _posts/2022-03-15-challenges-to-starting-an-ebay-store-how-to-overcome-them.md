@@ -26,7 +26,7 @@ Late shipping damages your seller metrics fast, and new sellers often underestim
 
 ## Challenge 5: Building Buyer Trust with No Feedback History
 
-A brand-new store with zero feedback faces natural buyer hesitation. Focus your first sales on flawless execution — accurate listings, fast shipping, responsive communication — to build feedback score quickly.
+A brand-new store with zero feedback faces natural buyer hesitation. Focus your first sales on flawless execution, accurate listings, fast shipping, responsive communication, to build feedback score quickly.
 
 ## Challenge 6: Keeping Inventory Accurate as You Grow
 

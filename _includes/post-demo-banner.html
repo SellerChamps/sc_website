@@ -1,7 +1,9 @@
 {% if include.href %}
   {% assign demo_href = include.href %}
 {% else %}
-  {% assign demo_href = site.app.leads | append: '?utm_source=blog&utm_campaign=post-demo-banner' %}
+  {% assign demo_url_parts = page.url | split: '/' %}
+  {% assign demo_campaign = demo_url_parts[2] | default: 'post-demo-banner' %}
+  {% assign demo_href = site.app.leads | append: '?utm_source=blog&utm_campaign=' | append: demo_campaign %}
 {% endif %}
 <aside class="post-demo-banner-wrap">
 <a class="post-demo-banner" href="{{ demo_href }}">

@@ -1,5 +1,5 @@
 ---
-title: Walmart SEO – Mastering Keyword Optimization for Top Rankings
+title: "Walmart SEO: Mastering Keyword Optimization for Top Rankings"
 date: 2023-07-14 12:00:00 +0000
 permalink: /blog/walmart-seo-mastering-keyword-optimization-for-top-rankings/
 description: Walmart SEO - Learn how to master keyword optimization for top rankings in Walmart store to get maximum exposure and sales.

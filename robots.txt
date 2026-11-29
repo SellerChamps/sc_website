@@ -1,4 +1,4 @@
-# sellerchamp.com — allow search and AI discovery crawlers by default.
+# sellerchamp.com - allow search and AI discovery crawlers by default.
 # Training-only crawlers: allow unless you add explicit Disallow later.
 
 User-agent: *

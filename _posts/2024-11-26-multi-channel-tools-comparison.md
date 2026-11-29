@@ -76,7 +76,7 @@ reskin: true
 </h2>
 
 <ul>
-<li>If you’re a <b>scaling brand</b> looking for flexibility, automation, and real support— <b>SellerChamp</b> is your best bet. </li>
+<li>If you’re a <b>scaling brand</b> looking for flexibility, automation, and real support. <b>SellerChamp</b> is your best bet. </li>
 <li>For <b>hobby sellers</b>, <b>Sellbrite</b> might be sufficient. </li>
 <li>If you have <b> complex workflows</b>, <b>SellerCloud</b> may be worth the investment. </li>
 <li><b>Listing Mirror</b> works well for those with basic multichannel needs and no customization requirements.</li>

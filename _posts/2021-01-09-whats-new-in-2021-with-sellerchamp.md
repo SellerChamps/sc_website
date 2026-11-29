@@ -21,7 +21,7 @@ reskin: true
 <h2>Ability to print Price Labels for your items.
 </h2>
 
-<p>The most awaited feature is here – price labels for any and all products can now be printed with a single click.
+<p>The most awaited feature is here: price labels for any and all products can now be printed with a single click.
 </p>
 
 <h2>Ability to view parent SKUs when the product is bundled.

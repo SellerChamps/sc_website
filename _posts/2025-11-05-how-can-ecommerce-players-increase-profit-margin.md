@@ -20,7 +20,7 @@ reskin: true
 </h2>
 
 <p>Contribution margin is the amount left after you subtract all variable costs (like product cost, shipping, packaging, and ads) from your revenue. <b>Formula:</b><b></p>
-</b> Contribution Margin = Revenue – Variable Costs Example: If you sell a product for $50 and spend $35 on variable costs, your contribution margin is $15 (or 30%). The higher your contribution margin, the more profit you can use to cover fixed costs and grow faster.
+</b> Contribution Margin = Revenue: Variable Costs Example: If you sell a product for $50 and spend $35 on variable costs, your contribution margin is $15 (or 30%). The higher your contribution margin, the more profit you can use to cover fixed costs and grow faster.
 
 <h2>Why E-Commerce Brands Lose Margin Fast
 </h2>
@@ -50,7 +50,7 @@ reskin: true
 <h3>2. Bundle Products to Lift AOV
 </h3>
 
-<p>Bundling increases your <i>average order value (AOV) </i>while lowering fulfillment and ad costs per order. For example, a skincare brand offering a “glow kit” instead of individual items can increase contribution margin by 15–25%.</p>
+<p>Bundling increases your <i>average order value (AOV) </i>while lowering fulfillment and ad costs per order. For example, a skincare brand offering a “glow kit” instead of individual items can increase contribution margin by 15-25%.</p>
 
 <h3>3. Lower Shipping and Fulfillment Costs
 </h3>
@@ -109,19 +109,19 @@ reskin: true
 </thead>
 <tbody>
 <tr class="row-2">
-<td class="column-1">Beauty</td><td class="column-2">50–70%</td>
+<td class="column-1">Beauty</td><td class="column-2">50-70%</td>
 </tr>
 <tr class="row-3">
-<td class="column-1">Fashion</td><td class="column-2">40–60%</td>
+<td class="column-1">Fashion</td><td class="column-2">40-60%</td>
 </tr>
 <tr class="row-4">
-<td class="column-1">Electronics</td><td class="column-2">20–40%</td>
+<td class="column-1">Electronics</td><td class="column-2">20-40%</td>
 </tr>
 <tr class="row-5">
-<td class="column-1">Home Decor</td><td class="column-2">35–55%</td>
+<td class="column-1">Home Decor</td><td class="column-2">35-55%</td>
 </tr>
 <tr class="row-6">
-<td class="column-1">Supplements</td><td class="column-2">60–80%</td>
+<td class="column-1">Supplements</td><td class="column-2">60-80%</td>
 </tr>
 </tbody>
 </table>
@@ -160,7 +160,7 @@ reskin: true
 <h3>Q: What’s the ideal contribution margin for e-commerce brands?
 </h3>
 
-<p>A: Most profitable e-commerce stores maintain a <b>35–50% margin</b>, depending on the product type, niche, and business model. Higher margins mean better growth stability.
+<p>A: Most profitable e-commerce stores maintain a <b>35-50% margin</b>, depending on the product type, niche, and business model. Higher margins mean better growth stability.
 </p>
 
 <h3>Q: Does offering free shipping reduce my contribution margin?

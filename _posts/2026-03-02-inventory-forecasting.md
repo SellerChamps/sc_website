@@ -32,7 +32,7 @@ reskin: true
 <h3>Guard profit:
 </h3>
 
-<p>Forecasting helps you strike a balance. Retailers using <b>data-driven forecasting</b> can <a href="https://www.opensend.com/post/inventory-stock-out-rate-statistics">reduce inventory levels by 10–15%</a> while maintaining or even improving on-shelf availability. <b>Less wasted capital means higher margins.</b></p>
+<p>Forecasting helps you strike a balance. Retailers using <b>data-driven forecasting</b> can <a href="https://www.opensend.com/post/inventory-stock-out-rate-statistics">reduce inventory levels by 10-15%</a> while maintaining or even improving on-shelf availability. <b>Less wasted capital means higher margins.</b></p>
 
 <h3>Stay competitive:
 </h3>
@@ -57,7 +57,7 @@ reskin: true
 <ul>
 <li><b>Time-Series Analysis</b>: Use past sales to project future demand. For example, apply a 3- or 6-month <a href="https://www.inflowinventory.com/blog/moving-average-formula-for-calculating-cost/">moving average</a> (or exponential smoothing) to your weekly sales data. This highlights underlying trends for stable items.</li>
 <li><b>Seasonal & Event Adjustments:</b> Incorporate calendar factors. If Black Friday or a planned marketing campaign is coming, adjust the forecast accordingly. Using last year’s holiday numbers plus current trends helps avoid understocking during spikes.</li>
-<li><b>AI & Machine Learning:</b> Advanced platforms (like <a href="/ecommerce-analytics-tool-insights-reports/">SellerChamp’s Insights & Reports</a>) can blend complex data. They learn from historical sales, marketing spends, web traffic, and more to predict demand. Retailers using AI-driven inventory forecasts can cut safety stock requirements by 10–15% without hurting availability.<a href="https://firework.com/blog/inventory-management-statistics-ecommerce">
+<li><b>AI & Machine Learning:</b> Advanced platforms (like <a href="/ecommerce-analytics-tool-insights-reports/">SellerChamp’s Insights & Reports</a>) can blend complex data. They learn from historical sales, marketing spends, web traffic, and more to predict demand. Retailers using AI-driven inventory forecasts can cut safety stock requirements by 10-15% without hurting availability.<a href="https://firework.com/blog/inventory-management-statistics-ecommerce">
 </a></li>
 <li><b>Qualitative Insights: </b> Don’t ignore human input. Sales rep feedback or market intelligence can tweak the numbers. For instance, if a product will be featured on a TV show or influencer post, add that bump to your model.</li>
 </ul>
@@ -91,7 +91,7 @@ reskin: true
 <li><b>Set Smart Reorder Points:</b> For each SKU, define a <a href="https://www.blog.shippypro.com/en/minimum-stock-levels">minimum stock level</a> (safety stock) based on your forecasted demand and supplier lead time. When inventory dips below this point, trigger a notification and reorder.</li>
 <li><b>Monitor Sales Trends:</b> Keep an eye on products that are selling faster than expected. If you notice a surge, refresh your forecast immediately. <b>Tip:</b> Update your forecasts weekly or before major campaigns to capture real-time trends and prevent surprises.</li>
 <li><b>Continuous Improvement</b>: Treat forecasting as an ongoing process. After each sales cycle, compare projected demand to actual sales. Use that data to tweak your forecasting model. <a href="/blog/automated-inventory-management/#:~:text=The%20thing%20is%2C%20automated%20inventory,it%20and%20forget%20it%E2%80%99%20system">Automated inventory management</a> isn’t a set-and-forget system but one that requires constant review of metrics and updates.</li>
-<li><b>Adjust for Variability:</b> High-demand or new items may need an extra buffer. One approach is to hold 20–30% of your average demand as safety stock for unpredictable SKUs. For slower movers, safety stock can be smaller or zero.</li>
+<li><b>Adjust for Variability:</b> High-demand or new items may need an extra buffer. One approach is to hold 20-30% of your average demand as safety stock for unpredictable SKUs. For slower movers, safety stock can be smaller or zero.</li>
 </ul>
 
 <p><strong>Check out:</strong><a href="/blog/what-is-cycle-counting-in-inventory-management/"><b>What is Cycle Counting in Inventory Management? </b></a>

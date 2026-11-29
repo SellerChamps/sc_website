@@ -8,7 +8,7 @@ reskin: true
 
 ![](/assets/images/blog/2024/08/image1-3-1024x1024.jpg)
 
-<p><b>E-commerce cost optimization</b> isn’t just about cutting costs—it’s about making smarter decisions to increase profitability and stay competitive.
+<p><b>E-commerce cost optimization</b> isn’t just about cutting costs. It’s about making smarter decisions to increase profitability and stay competitive.
 </p>
 
 <p>Whether you’re running a small online shop or managing a large e-commerce platform, implementing effective cost optimization strategies can significantly boost your bottom line.
@@ -70,7 +70,7 @@ reskin: true
 <h2>4. The Power of Pricing with 9
 </h2>
 
-<p>You must have noticed online prices often end in 9, like $29 or $199. This isn’t by chance—it’s a powerful psychological tactic known as the <b>“</b><a href="https://newristics.com/heuristics-biases/left-digit-bias"><b>Left Digit Effect</b></a><b>“</b>.
+<p>You must have noticed online prices often end in 9, like $29 or $199. This isn’t by chance. It’s a powerful psychological tactic known as the <b>“</b><a href="https://newristics.com/heuristics-biases/left-digit-bias"><b>Left Digit Effect</b></a><b>“</b>.
 </p>
 
 <p>People perceive $199 as significantly cheaper than $200, even though the difference is just $1. This simple change can lead to higher sales.

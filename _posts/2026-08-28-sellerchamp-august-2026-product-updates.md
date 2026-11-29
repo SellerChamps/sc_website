@@ -280,7 +280,7 @@ CSV-provided brand and feature data is now preserved when Amazon Populate fills 
 
 <i>Sell more. Work less.</i>
 
-<b>—Team SellerChamp</b>
+<b>. Team SellerChamp</b>
 
 <div class="post-demo-banner-slot">
 {% capture demo_href %}{{ site.app.leads }}?utm_source=blog&utm_campaign=sellerchamp-august-2026-product-updates{% endcapture %}

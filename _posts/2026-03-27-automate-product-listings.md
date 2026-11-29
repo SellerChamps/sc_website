@@ -121,9 +121,9 @@ reskin: true
 <ul>
 <li><a href="https://www.hashmeta.ai/en/generative-ai/generative-ai-retail">AI in commerce</a> stands at <b>$9.8B in 2026</b>, driven by automation in product listings, catalog management, and personalization. The market is expected to grow at a <b>CAGR of 6.1% through 2034. </b></li>
 <li>Automation <b> reduces manual product categorization time</b> by up to 80%, speeding up listing creation across marketplaces. </li>
-<li><b>5–15% revenue lift </b> from multi-channel personalization, which is only possible when your <b>automation infrastructure</b> is solid.</li>
+<li><b>5-15% revenue lift </b> from multi-channel personalization, which is only possible when your <b>automation infrastructure</b> is solid.</li>
 <li><b>73% of shoppers </b> use multiple channels before making a purchase. </li>
-<li><b>80% of retail executives</b> expect to adopt AI automation across operations by 2025–2026. </li>
+<li><b>80% of retail executives</b> expect to adopt AI automation across operations by 2025-2026. </li>
 </ul>
 
 <h2>Frequently Asked Questions (FAQs)
@@ -132,7 +132,7 @@ reskin: true
 <h3>Q: Is multi-channel listing automation only useful for large sellers with thousands of SKUs?
 </h3>
 
-<p>Not at all. Even sellers with 50–200 SKUs benefit significantly from automation. The real value is in both speed and accuracy. Automation protects from inventory errors, pricing mistakes, and listing inconsistencies that can damage your seller ratings at any catalog size.</p>
+<p>Not at all. Even sellers with 50-200 SKUs benefit significantly from automation. The real value is in both speed and accuracy. Automation protects from inventory errors, pricing mistakes, and listing inconsistencies that can damage your seller ratings at any catalog size.</p>
 
 <h3>Q: Can I automate listings without technical skills or coding knowledge?
 </h3>
@@ -142,7 +142,7 @@ reskin: true
 <h3>Q: How long does it take to get fully set up on a multi-channel automation platform?
 </h3>
 
-<p>Most sellers can connect their channels and begin listing within 24–48 hours. More complex setups may take a few days to configure.</p>
+<p>Most sellers can connect their channels and begin listing within 24-48 hours. More complex setups may take a few days to configure.</p>
 
 <h3>Q: What happens to my existing listings when I connect a new automation platform?
 </h3>

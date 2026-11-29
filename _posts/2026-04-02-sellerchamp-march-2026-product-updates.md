@@ -142,7 +142,7 @@ reskin: true
 
 <p>![](/assets/images/blog/2026/04/image1-1024x604.png)</p>
 
-<h3>Vehicle Fitments – Major Upgrade
+<h3>Vehicle Fitments: Major Upgrade
 </h3>
 
 <p>Managing vehicle compatibility data is now more flexible and scalable. You can now manage fitments at both levels:</p>
@@ -192,7 +192,7 @@ reskin: true
 <h2>Final Thoughts
 </h2>
 
-<p>This month’s updates are all about reducing friction in your day-to-day operations. From faster workflows to more reliable data syncing, every improvement is designed to help your business run more smoothly without extra effort. If you have feedback or features you would like to see next, we are always listening. <br><strong>–Team SellerChamp</strong></p>
+<p>This month’s updates are all about reducing friction in your day-to-day operations. From faster workflows to more reliable data syncing, every improvement is designed to help your business run more smoothly without extra effort. If you have feedback or features you would like to see next, we are always listening. <br><strong>: Team SellerChamp</strong></p>
 
 
 <div class="post-demo-banner-slot">

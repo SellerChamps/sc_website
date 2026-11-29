@@ -70,7 +70,7 @@ reskin: true
 <iframe title="How to Cross-List and Sync Your Inventory from eBay to Amazon" src="https://www.youtube.com/embed/tXLKxSWyqus" width="318" height="282" frameborder="0" allowfullscreen="allowfullscreen">﻿﻿</iframe></li>
 </ol>
 
-<p><i><br />Read More: </i><a href="/blog/multi-channel-inventory-sync-system-a-boon-for-liquidators-and-retailers/"><i>Multi Channel Inventory Sync System – A Boon for Liquidators and Retailers</i></a>
+<p><i><br />Read More: </i><a href="/blog/multi-channel-inventory-sync-system-a-boon-for-liquidators-and-retailers/"><i>Multi Channel Inventory Sync System. A Boon for Liquidators and Retailers</i></a>
 </p>
 
 <h3>Integrations

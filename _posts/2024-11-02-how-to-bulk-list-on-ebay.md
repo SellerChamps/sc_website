@@ -122,4 +122,4 @@ reskin: true
 {% capture demo_href %}{{ site.app.leads }}?utm_source=blog&utm_campaign=how-to-bulk-list-on-ebay{% endcapture %}
 {% include post-demo-banner.html href=demo_href %}
 
- Take control of your eBay store now—<a href="https://app.sellerchamp.com/users/sign_up?_gl=1*xjyjup*_gcl_aw*R0NMLjE3MjI1NTExNTguQ2owS0NRand3YWUxQmhDX0FSSXNBSzRKZnJ6dndrbGdsZUp1RDI5TENkZld2aGFSWEl2ZkFyNHpoejV3VEVDR1lUc1NlejBGeDlHTzEzVWFBcUluRUFMd193Y0I.*_gcl_au*MTMyMzA3ODQ0MS4xNzIyNDQ4ODU4*_ga*Mjk2NTM2Njk4LjE3MjI0NDg4NTg.*_ga_F2WQV1CVLC*MTcyODc3MjE4My41OS4xLjE3Mjg3NzMwMDguNTAuMC4xMzUzNzIxNjY0&_ga=2.206862998.429913037.1728772183-296536698.1722448858"><b>click here to get started!</b></a>
+ Take control of your eBay store now, <a href="https://app.sellerchamp.com/users/sign_up?_gl=1*xjyjup*_gcl_aw*R0NMLjE3MjI1NTExNTguQ2owS0NRand3YWUxQmhDX0FSSXNBSzRKZnJ6dndrbGdsZUp1RDI5TENkZld2aGFSWEl2ZkFyNHpoejV3VEVDR1lUc1NlejBGeDlHTzEzVWFBcUluRUFMd193Y0I.*_gcl_au*MTMyMzA3ODQ0MS4xNzIyNDQ4ODU4*_ga*Mjk2NTM2Njk4LjE3MjI0NDg4NTg.*_ga_F2WQV1CVLC*MTcyODc3MjE4My41OS4xLjE3Mjg3NzMwMDguNTAuMC4xMzUzNzIxNjY0&_ga=2.206862998.429913037.1728772183-296536698.1722448858"><b>click here to get started!</b></a>

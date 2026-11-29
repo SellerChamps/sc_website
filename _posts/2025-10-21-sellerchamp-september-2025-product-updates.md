@@ -85,7 +85,7 @@ reskin: true
 
 <p>Every update this month is designed to make your workflow smoother, smarter, and faster. We are continuously improving SellerChamp to help your business grow without the bottlenecks that slow e-commerce sellers down.</p>
 
-<p>Thanks for being with us,<br /> —<strong> The SellerChamp Team</strong>
+<p>Thanks for being with us,<br />, <strong> The SellerChamp Team</strong>
 </p>
 
 

@@ -34,7 +34,7 @@ reskin: true
 <h3>2. Understand Fees
 </h3>
 
-<ul><li>Listing fees: $0.10–$3.50 per item<br /></li><li>Final value fee: ~3% for items under $25<br /></li><li>Optional paid features: bold or featured listings</li><li>Subscription plan: ~$6.95/month for high-volume sellers</li>
+<ul><li>Listing fees: $0.10-$3.50 per item<br /></li><li>Final value fee: ~3% for items under $25<br /></li><li>Optional paid features: bold or featured listings</li><li>Subscription plan: ~$6.95/month for high-volume sellers</li>
 </ul>
 
 <h3>3. Use SellerChamp for Automation
@@ -49,7 +49,7 @@ reskin: true
 
 <ul>
 <li><b>Write Clear Titles and Descriptions</b>: Include brand, product type, color, size, and key features. Simple, detailed descriptions help buyers understand your product and reduce confusion. </li>
-<li><b>Add High-Quality Images</b>: Upload 4–6 photos. Show the product from different angles, include close-ups, and add lifestyle shots so buyers can imagine using it. </li>
+<li><b>Add High-Quality Images</b>: Upload 4-6 photos. Show the product from different angles, include close-ups, and add lifestyle shots so buyers can imagine using it. </li>
 <li><b>Organize Variations</b>: If your product has different sizes, colors, or styles, keep them organized. Tools like SellerChamp make managing multiple options easy. </li>
 <li><b>Set Smart Prices</b>: Look at similar items and price your product fairly. Use dynamic or MSRP-based pricing for overstock or extra stock. </li>
 <li><b>Highlight Key Listings</b>: Use bold or featured listing options to make your most important products stand out. </li>

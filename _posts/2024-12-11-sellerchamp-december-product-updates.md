@@ -47,7 +47,7 @@ reskin: true
 <li><b>What’s New?</b> Assign Walmart Shipping Templates directly to your products. Auto-sync templates during account refreshes, and even set a default shipping template to apply automatically.</li>
 <li><b>Why It Matters:</b> This feature saves time and ensures smoother shipping management for all your Walmart orders.</li>
 </ul>
-<i>It’s quick and hassle-free—give it a try today! </i>
+<i>It’s quick and hassle-free, give it a try today! </i>
 
 <h3>Update 3. Save on Shipping Label Fees
 </h3>

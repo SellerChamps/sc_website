@@ -115,7 +115,7 @@ reskin: true
 
 <ul>
 <li>Focus on SP-API support, real-time sync, and channel coverage</li>
-<li>Try SellerChamp first — see if stock sync and feeds work as promised</li>
+<li>Try SellerChamp first, see if stock sync and feeds work as promised</li>
 </ul>
 <b>Plan the migration</b>
 
@@ -141,7 +141,7 @@ reskin: true
 </h2>
 
 <ul>
-<li>“Since switching to SellerChamp, our listings stay in sync across all platforms without delays. The onboarding was quick, and the accuracy gives us peace of mind.” — Verified Seller </li>
+<li>“Since switching to SellerChamp, our listings stay in sync across all platforms without delays. The onboarding was quick, and the accuracy gives us peace of mind.”. Verified Seller </li>
 <li>Fast ramp-up, accurate data, and a system built for tomorrow’s marketplace changes </li>
 </ul>
 

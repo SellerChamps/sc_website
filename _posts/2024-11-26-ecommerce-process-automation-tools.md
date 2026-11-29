@@ -87,7 +87,7 @@ reskin: true
 <h2>5 Key e-commerce Process Automation Tools
 </h2>
 
-<h3>1. SellerChamp – Multi-channel Listing, Inventory, and Order Management
+<h3>1. SellerChamp: Multi-channel Listing, Inventory, and Order Management
 </h3>
 <b>Ideal for</b>: E-commerce sellers using multiple marketplaces (Amazon, eBay, Walmart, Shopify, etc.) <b>What it does</b>: <a href="https://sellerchamp.com/">SellerChamp</a> automates the core backend of an e-commerce business. You can bulk upload products across platforms, keep inventory synced in real-time, and route orders automatically based on fulfilment logic. It offers repricing tools to help you stay competitive. <b>Key Features</b>:
 
@@ -100,7 +100,7 @@ reskin: true
 </ul>
 <b>Read Also: </b><a href="/blog/how-to-sell-on-multiple-platform/"><b>How to Sell on Multiple Platforms? E-Commerce Guide to Multi-Channel Listing</b></a>
 
-<h3>2. ShipStation – Shipping Automation & Label Printing
+<h3>2. ShipStation: Shipping Automation & Label Printing
 </h3>
 <b>Ideal for</b>: Sellers needing to streamline their fulfilment process <b>What it does</b>: ShipStation simplifies shipping with bulk label printing, real-time rate comparison, and integrations with top carriers and platforms. It can auto-assign couriers, apply shipping rules, and track shipments from one dashboard. <b>Key Features</b>:
 
@@ -112,7 +112,7 @@ reskin: true
 <li>Carrier integrations with USPS, UPS, DHL, and more</li>
 </ul>
 
-<h3>3. Klaviyo – Email & SMS Marketing Automation
+<h3>3. Klaviyo: Email & SMS Marketing Automation
 </h3>
 <b>Ideal for</b>: Brands focused on retaining their customers and growing their business. <b>What it does</b>: Klaviyo is a powerful marketing automation platform that lets you unify data, marketing,service and analytics. It helps you send personalized emails and SMS based on user behavior. <b>Key Features</b>:
 
@@ -126,7 +126,7 @@ reskin: true
 <li>Advanced data platform</li>
 </ul>
 
-<h3>4. A2X – Accounting Automation for Marketplaces
+<h3>4. A2X: Accounting Automation for Marketplaces
 </h3>
 <b>Ideal for</b>: Amazon, Shopify, Etsy, or eBay sellers using Xero or QuickBooks, Sage or NetSuite <b>What it does</b>: A2X imports marketplace transactions into your accounting software in a way that matches your bank deposits, eliminating manual data entry and reconciliation errors. <b>Key Features</b>:
 
@@ -136,7 +136,7 @@ reskin: true
 <li>Keeps track of profit margins, COGS, channel preference and more</li>
 </ul>
 
-<h3>5. Zapier – Connect All Your E-Commerce Apps
+<h3>5. Zapier: Connect All Your E-Commerce Apps
 </h3>
 <b>Ideal for</b>: Custom automation between apps without writing code <b>What it does</b>: Zapier lets you connect apps like Shopify, Gmail, Slack, Google Sheets, and more to create custom workflows. For instance, you can set it to automatically add new Shopify customers to a Google Sheet or send a Slack message when an order is placed. <b>Key Features</b>:
 

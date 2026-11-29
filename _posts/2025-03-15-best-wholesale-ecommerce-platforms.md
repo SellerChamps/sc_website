@@ -131,23 +131,23 @@ reskin: true
 <p>Wholesale business is quickly moving online, and the <b>B2B e-commerce market is expected to reach </b><a href="https://www.businesswire.com/news/home/20211203005471/en/The-Global-B2B-E-Commerce-Market-Size-is-Estimated-to-Reach-USD-25.65-Trillion-Expanding-at-a-CAGR-of-18.7-from-2021-to-2028.---ResearchAndMarkets.com"><b>$25.65 trillion by 2028</b>. </a>Picking the right platform is important because it affects how smoothly your business runs and how much you sell. Here’s why it matters:
 </p>
 
-<ul><li><b>Most buyers now prefer online shopping</b> – Around<a href="https://www.gartner.com/en/newsroom/press-releases/2022-06-22-gartner-sales-survey-finbds-b2b-buyers-prefer-ordering-paying-through--digital-commerce">
+<ul><li><b>Most buyers now prefer online shopping</b>: Around<a href="https://www.gartner.com/en/newsroom/press-releases/2022-06-22-gartner-sales-survey-finbds-b2b-buyers-prefer-ordering-paying-through--digital-commerce">
 <b>83% of B2B buyers</b></a> choose to place orders online instead of using phone calls or emails. A user-friendly platform makes it easier for them to browse, compare, and buy products.
 
 <p>
-</p></li><li><b>Online sales are taking over</b> –<a href="https://www.gartner.com/en/sales/trends/future-of-sales#:~:text=By%202025%2C%20Gartner%20expects%2080,the%20past%20couple%20of%20years."><b> 90% of B2B sales</b></a> will happen through digital platforms in 2025 and onwards. If your business isn’t online, you risk losing customers to competitors who are.
+</p></li><li><b>Online sales are taking over</b>: <a href="https://www.gartner.com/en/sales/trends/future-of-sales#:~:text=By%202025%2C%20Gartner%20expects%2080,the%20past%20couple%20of%20years."><b> 90% of B2B sales</b></a> will happen through digital platforms in 2025 and onwards. If your business isn’t online, you risk losing customers to competitors who are.
 
 <p>
-</p></li><li><b>Faster and more efficient sales</b> – Companies using automated wholesale platforms see their<a href="https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/sales-automation-the-key-to-boosting-revenue-and-reducing-costs#:~:text=According%20to%20McKinsey%20research%2C%20there,negotiation%20preparation%2C%20and%20customer%20interaction."> sales process speed up by <b>20-30%</b>.</a> Features like bulk ordering, instant invoicing, and real-time inventory updates save time and reduce mistakes.
+</p></li><li><b>Faster and more efficient sales</b>: Companies using automated wholesale platforms see their<a href="https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/sales-automation-the-key-to-boosting-revenue-and-reducing-costs#:~:text=According%20to%20McKinsey%20research%2C%20there,negotiation%20preparation%2C%20and%20customer%20interaction."> sales process speed up by <b>20-30%</b>.</a> Features like bulk ordering, instant invoicing, and real-time inventory updates save time and reduce mistakes.
 
 <p>
-</p></li><li><b>Better customer experience</b> – A good platform makes it easy for customers to reorder, check product details, and get quick support through <a href="https://www.edesk.com/" target="_blank" rel="noopener" data-saferedirecturl="https://www.google.com/url?q=https://www.edesk.com/&source=gmail&ust=1763313005506000&usg=AOvVaw1-EldJSOzg5EjJ03yiSVfc">AI-powered eCommerce customer support</a>. Happy customers are more likely to buy from you again.
+</p></li><li><b>Better customer experience</b>: A good platform makes it easy for customers to reorder, check product details, and get quick support through <a href="https://www.edesk.com/" target="_blank" rel="noopener" data-saferedirecturl="https://www.google.com/url?q=https://www.edesk.com/&source=gmail&ust=1763313005506000&usg=AOvVaw1-EldJSOzg5EjJ03yiSVfc">AI-powered eCommerce customer support</a>. Happy customers are more likely to buy from you again.
 
 <p>
-</p></li><li><b>Stay ahead of competitors</b> – As more businesses shift online, having a strong e-commerce platform helps you stand out. It lets you offer modern features that attract and keep customers.</li>
+</p></li><li><b>Stay ahead of competitors</b>: As more businesses shift online, having a strong e-commerce platform helps you stand out. It lets you offer modern features that attract and keep customers.</li>
 </ul>
 
-<p>Choosing the right wholesale e-commerce platform isn’t just about going digital—it’s about <b>selling more, working smarter, and growing your business in a changing market</b>.
+<p>Choosing the right wholesale e-commerce platform isn’t just about going digital. It’s about <b>selling more, working smarter, and growing your business in a changing market</b>.
 </p>
 
 <p><strong>Read more:</strong><a href="/blog/how-to-sell-on-multiple-platforms/"><b>How to Sell on Multiple Platforms and Streamline E-Commerce</b></a>

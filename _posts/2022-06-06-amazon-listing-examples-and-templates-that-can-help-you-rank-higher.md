@@ -40,7 +40,7 @@ Open with the core problem the product solves, follow with 2-3 short paragraphs 
 
 ## Backend Search Terms
 
-Use this field for synonyms, misspellings and related terms you didn't fit in the title or bullets — this is indexed but never shown to buyers.
+Use this field for synonyms, misspellings and related terms you didn't fit in the title or bullets. This is indexed but never shown to buyers.
 
 ## Keeping Listings Consistent as You Scale
 

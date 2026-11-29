@@ -2246,6 +2246,83 @@ a.post-related-card .post-related-card__date {
   font-weight: inherit !important;
 }
 
+/* In-article CTA card (pseo-cta). Markup ships with inline styles, so these use !important to match the post demo banner. */
+.post-body .pseo-cta {
+  display: block !important;
+  clear: both;
+  box-sizing: border-box;
+  max-width: 100% !important;
+  margin: 2.5rem 0 !important;
+  padding: 2.25rem 2rem !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 16px !important;
+  background:
+    radial-gradient(ellipse at 88% 20%, rgba(0, 207, 167, 0.28) 0%, transparent 55%),
+    radial-gradient(ellipse at 10% 90%, rgba(45, 108, 182, 0.35) 0%, transparent 50%),
+    linear-gradient(135deg, #001240 0%, #001d52 55%, #0a2a6a 100%) !important;
+  box-shadow: 0 14px 36px rgba(0, 18, 64, 0.28);
+  color: #fff !important;
+  text-align: center !important;
+  font-family: "Merriweather", Georgia, "Times New Roman", serif;
+}
+
+.post-body .pseo-cta > p:first-child {
+  margin: 0 0 0.75rem !important;
+  color: #fff !important;
+  font-family: "Montserrat", system-ui, sans-serif !important;
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.01em !important;
+}
+
+.post-body .pseo-cta > p + p {
+  max-width: 34rem;
+  margin: 0 auto 1.5rem !important;
+  color: rgba(255, 255, 255, 0.88) !important;
+  font-family: "Inter", system-ui, sans-serif !important;
+  font-size: 0.98rem !important;
+  font-weight: 400 !important;
+  line-height: 1.65 !important;
+}
+
+.post-body .pseo-cta > div {
+  margin: 0 !important;
+  gap: 0.75rem !important;
+}
+
+.post-body .pseo-cta a.pseo-cta-button {
+  display: inline-flex !important;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 0.8rem 1.4rem !important;
+  border: 0 !important;
+  border-bottom: 2px solid #009e7e !important;
+  border-radius: 8px !important;
+  background: #00cfa7 !important;
+  color: var(--navy) !important;
+  font-family: "Montserrat", system-ui, sans-serif !important;
+  font-size: 0.95rem !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  text-decoration: none !important;
+  transition: filter 0.15s ease, transform 0.2s ease;
+}
+
+.post-body .pseo-cta a.pseo-cta-button:hover,
+.post-body .pseo-cta a.pseo-cta-button:focus-visible {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  text-decoration: none !important;
+}
+
+@media (max-width: 600px) {
+  .post-body .pseo-cta {
+    padding: 1.75rem 1.25rem !important;
+    border-radius: 14px !important;
+  }
+}
+
 .post-embed-row {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));

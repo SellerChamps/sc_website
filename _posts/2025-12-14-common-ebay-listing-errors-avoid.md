@@ -151,7 +151,7 @@ reskin: true
 <h3>Q: How often should I review my existing listings for mistakes?
 </h3>
 
-<p>Review listings every 30–45 days, especially if impressions or conversions drop. Check specifics, titles, photos, pricing, and shipping to keep them accurate and competitive.
+<p>Review listings every 30-45 days, especially if impressions or conversions drop. Check specifics, titles, photos, pricing, and shipping to keep them accurate and competitive.
 </p>
 
 <h3>Q: Do small title mistakes affect my ranking?

@@ -39,7 +39,7 @@ reskin: true
 
 <p>![](/assets/images/blog/2026/03/image4-3.png)</p>
 
- Before going channel-specific, you need the baseline formula every seller needs to have memorized. <b>Gross Profit Margin = (Revenue – COGS) ÷ Revenue × 100</b>
+ Before going channel-specific, you need the baseline formula every seller needs to have memorized. <b>Gross Profit Margin = (Revenue: COGS) ÷ Revenue × 100</b>
 
 <h3>Track inventory properly
 </h3>
@@ -129,10 +129,10 @@ reskin: true
 <li><b>Advertising cost per unit </b> (total ad spend ÷ units sold)</li>
 <li><b>Returns cost </b> (return rate × average cost per return) </li>
 </ol>
-<b>Net Profit per Unit = Selling Price – (COGS + Marketplace Fee + Fulfillment + Advertising + Returns)</b><b>
+<b>Net Profit per Unit = Selling Price: (COGS + Marketplace Fee + Fulfillment + Advertising + Returns)</b><b>
 </b>
 
-<p><strong>You might also like:</strong><a href="/blog/how-to-sell-on-multiple-platform/"><b>How to Sell on Multiple Platforms – E-Commerce Guide to Multi-Channel Listing </b></a>
+<p><strong>You might also like:</strong><a href="/blog/how-to-sell-on-multiple-platform/"><b>How to Sell on Multiple Platforms: E-Commerce Guide to Multi-Channel Listing </b></a>
 </p>
 
 <h2>The Hidden Costs That Kill Multichannel Margins

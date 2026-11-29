@@ -232,7 +232,7 @@ reskin: true
 <h3>Q: How many listings per day should I aim for to grow sales efficiently?
 </h3>
 
-<p>Aim for 10–20 daily, gradually scaling to 30–50 as workflow, tools, and templates streamline your listing process.
+<p>Aim for 10-20 daily, gradually scaling to 30-50 as workflow, tools, and templates streamline your listing process.
 </p>
 
 <h3>Q: Should I list items daily or in bulk once a week?
@@ -250,7 +250,7 @@ reskin: true
 <h3>Q: How much time can tools and automation save per listing?
 </h3>
 
-<p>Bulk listing tools and automation can reduce manual listing time by 40–60 percent, multiplying daily output without stress.
+<p>Bulk listing tools and automation can reduce manual listing time by 40-60 percent, multiplying daily output without stress.
 </p>
 
 <h3>Q: Are long descriptions necessary for high sales performance?

@@ -75,7 +75,7 @@ reskin: true
 <li><b>Sign Up</b>: Go to the Best Buy Marketplace portal and fill in business, tax, and banking information. </li>
 <li><b>Upload Products</b>: Include titles, descriptions, images, model numbers, and variations. Ensure images are clear and show product features. </li>
 <li><b>Compliance Check</b>: Best Buy reviews your products for quality, category rules, and compliance. Avoid prohibited or low-quality items. </li>
-<li><b>Approval Notification</b>: Typically 1–4 weeks, depending on the completeness of your application. </li>
+<li><b>Approval Notification</b>: Typically 1-4 weeks, depending on the completeness of your application. </li>
 <li><b>Set Up Shipping and Returns</b>: Offer fast shipping and clear return policies to boost buyer confidence.</li>
 </ol>
 
@@ -88,7 +88,7 @@ reskin: true
 <iframe width="640" height="360" src="https://www.youtube.com/embed/KsJR4_TIjvc" title="How to Sync Inventory across Multiple Marketplaces" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> Your listing is your first impression. Here’s how to make it irresistible:
 
 <ul>
-<li><b>Titles & Descriptions</b>: Use clear, keyword-rich language. Include product type, brand, and main feature. Example: “Wireless Noise-Canceling Headphones with 30-Hour Battery – Black.” </li>
+<li><b>Titles & Descriptions</b>: Use clear, keyword-rich language. Include product type, brand, and main feature. Example: “Wireless Noise-Canceling Headphones with 30-Hour Battery: Black.” </li>
 <li><b>Images</b>: Upload high-quality photos from multiple angles. Add lifestyle images showing real use. </li>
 <li><b>Variations</b>: Include color, size, or bundle options to attract more buyers. </li>
 <li><b>Pricing Strategy</b>: Price competitively, but leave room for profit. Use market research to set realistic prices. </li>
@@ -119,7 +119,7 @@ reskin: true
 <td class="column-1">Monthly</td><td class="column-2">$0</td>
 </tr>
 <tr class="row-4">
-<td class="column-1">Commission</td><td class="column-2">5–15% depending on category</td>
+<td class="column-1">Commission</td><td class="column-2">5-15% depending on category</td>
 </tr>
 </tbody>
 </table>

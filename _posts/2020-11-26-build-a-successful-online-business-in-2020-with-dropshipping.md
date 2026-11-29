@@ -12,7 +12,7 @@ reskin: true
 <p>With worldwide e-commerce sales amounting to more than $3.5 trillion in 2019, this industry is undoubtedly booming, filled with opportunities and the chance of success.
 </p>
 
-<p>Whatever your reasons are for starting an online business, this global figure undoubtedly indicates that e-commerce is a profitable – if not, lucrative – option.
+<p>Whatever your reasons are for starting an online business, this global figure undoubtedly indicates that e-commerce is a profitable. If not, lucrative: option.
 </p>
 
 <p>So, if you’re ready to build a successful online business with drop shipping, then let’s get started.

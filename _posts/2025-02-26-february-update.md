@@ -18,7 +18,7 @@ reskin: true
 <h2>Other Helpful Updates
 </h2>
 
-<h3>Add Walmart Items in Bulk – Save Time!
+<h3>Add Walmart Items in Bulk: Save Time!
 </h3>
 
 <p>![](/assets/images/blog/2025/03/image3-1-1024x682.png)</p>
@@ -37,7 +37,7 @@ reskin: true
 
 <p>![](/assets/images/blog/2025/03/image4-1024x496.png)</p>
 
- Order management just got more flexible with better control over pick sets. <b>What’s New:</b> When processing orders, you can now select a specific pick set—and if you need to change it later, you can do so directly from the Orders page. <b>Why It Matters:</b> This gives you better control over order fulfillment, making it easier to adjust assignments and improve picking efficiency.
+ Order management just got more flexible with better control over pick sets. <b>What’s New:</b> When processing orders, you can now select a specific pick set, and if you need to change it later, you can do so directly from the Orders page. <b>Why It Matters:</b> This gives you better control over order fulfillment, making it easier to adjust assignments and improve picking efficiency.
 
 <h3>Easily Update Amazon Business Pricing
 </h3>

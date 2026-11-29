@@ -1,5 +1,5 @@
 ---
-title: Walmart Dropshipping – The Beginner’s Guide to Start Your Own Store
+title: Walmart Dropshipping. The Beginner’s Guide to Start Your Own Store
 date: 2023-07-05 12:00:00 +0000
 permalink: /blog/walmart-dropshipping-the-beginners-guide-to-start-your-own-store/
 description: "Walmart Dropshipping - The Beginner's guide if you are starting off on your own with a new Walmart store. Read on to know more."

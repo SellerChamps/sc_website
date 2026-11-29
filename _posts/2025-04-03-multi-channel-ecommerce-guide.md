@@ -39,7 +39,7 @@ reskin: true
 <li><b>72% of customers</b> prefer engaging with brands across <a href="https://www.guruscoach.com/multichannel-marketing-statistics/?utm_source=chatgpt.com">multiple channels</a>. <a href="https://www.guruscoach.com/multichannel-marketing-statistics/?utm_source=chatgpt.com">
 </a></li>
 <li>eCommerce sellers using <a href="https://devrix.com/tutorial/multichannel-selling/">three or more channels</a> generate <b>143% more revenue</b> than those relying on one or two </li>
-<li><a href="https://wisernotify.com/blog/omnichannel-stats/">Over 70% of customers</a> prefer to switch between <b>different purchasing methods</b> —buying online, in-store, or via different online channels, etc.</li>
+<li><a href="https://wisernotify.com/blog/omnichannel-stats/">Over 70% of customers</a> prefer to switch between <b>different purchasing methods</b>: buying online, in-store, or via different online channels, etc.</li>
 <li>Consumers have <b>varying preferences</b> when choosing where they buy from. Selling on multiple channels increases the likelihood of your business being on a preferred platform. </li>
 <li>Each sales channel offers <b>distinct strengths.</b> For instance, Amazon excels with its expansive inventory, while TikTok Shop offers convenience and the potential for impulsive purchases. By targeting multiple channels, you can not only reach a broader audience but also <b> leverage different strategies</b> that align with each platform’s unique characteristics.</li>
 </ul>
@@ -96,7 +96,7 @@ reskin: true
 <h3>5. Enhanced Brand Visibility and Identity
 </h3>
 
-<p>Being active on multiple platforms—such as online marketplaces, social media, and dedicated eCommerce sites—ensures customers encounter your brand across <b>diverse touchpoints</b>. This consistent exposure helps reinforce <b>brand recognition and memorability</b>, fosters greater trust, and cultivates long-term loyalty.</p>
+<p>Being active on multiple platforms, such as online marketplaces, social media, and dedicated eCommerce sites, ensures customers encounter your brand across <b>diverse touchpoints</b>. This consistent exposure helps reinforce <b>brand recognition and memorability</b>, fosters greater trust, and cultivates long-term loyalty.</p>
 
 <p><i>Over 70% of customers prefer interacting with brands across multiple channels, with frequent, </i><a href="https://blog.flarelane.com/nine-statistics-about-cross-channel-marketing-you-should-know/"><i>multi-channel interactions</i></a><i> boosting average revenue per customer by up to 30%.</i>
 <i>
