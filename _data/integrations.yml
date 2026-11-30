@@ -136,6 +136,8 @@
   hero_title: Sell on Walmart without a second ops stack
   hero_sub: Quickly publish listings, resolve errors, sync inventory, and dynamically price items so you can compete for the Walmart Buy Box.
   logo: /assets/images/channel-walmart.svg
+  redirects:
+    - /integrations/market-places/walmart/
   highlights:
     - title: Walmart listing tools
       text: Publish and manage listings with the fields Walmart expects, fewer errors, faster go-live.
