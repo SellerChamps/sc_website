@@ -6,8 +6,7 @@ description: SellerChamp April 2026 updates improve inventory visibility, Amazon
 reskin: true
 ---
 
-![](/assets/images/blog/2026/04/April-Porduct-update-1024x963.png)
-
+<p><img src="/assets/images/blog/2026/04/April-Porduct-update-1024x963.png" alt="" /></p>
  April was a busy month for updates at SellerChamp. We made improvements to how your inventory, listings, and orders work together so everything feels faster, clearer, and easier to manage. From warehouse locations to marketplace syncing, things now run more smoothly in the background. Here’s what’s new.
 
 <h2>Inventory & Locations
@@ -16,7 +15,7 @@ reskin: true
 <h3>Clearer Inventory Visibility Across Locations
 </h3>
 
-<p>![](/assets/images/blog/2026/04/image1-1-1024x655.png)</p>
+<p><img src="/assets/images/blog/2026/04/image1-1-1024x655.png" alt="" /></p>
 
  Managing inventory across multiple warehouses should feel simple not scattered. This update brings consistency to how locations are defined, mapped, and reported.
 
@@ -26,7 +25,7 @@ reskin: true
 <ul><li>Locations are now unified across Client Account Setup and <b>Location Mapping in marketplace accounts</b></li>
 </ul>
 
-<p>![](/assets/images/blog/2026/04/image2-1-1024x664.png)</p>
+<p><img src="/assets/images/blog/2026/04/image2-1-1024x664.png" alt="" /></p>
 
 <ul><li>Select from the same predefined location list everywhere (no manual typing)</li><li>Easier assignment of locations for master catalog products, including bin-level support</li><li>Improved inventory-by-location reporting for better accuracy</li>
 </ul>
@@ -169,7 +168,7 @@ reskin: true
 <h3>Sell Everywhere That Matters
 </h3>
 
-<p>![](/assets/images/blog/2026/04/image3.png)</p>
+<p><img src="/assets/images/blog/2026/04/image3.png" alt="" /></p>
 
 <h2>Final Thoughts
 </h2>

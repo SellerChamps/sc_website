@@ -6,8 +6,7 @@ description: Changed your mind about a return? Here's exactly how to cancel an A
 reskin: true
 ---
 
-![](/assets/images/blog/2024/09/How-to-Cancel-a-Return-on-Amazon-A-Simple-Guide-1.png)
-
+<p><img src="/assets/images/blog/2024/09/How-to-Cancel-a-Return-on-Amazon-A-Simple-Guide-1.png" alt="" /></p>
 <p>Wondering <b> how to cancel a return on Amazon</b>?
 </p>
 
@@ -89,7 +88,7 @@ reskin: true
 <h2>Try SellerChamp to Streamline Your E-Commerce!
 </h2>
 
-<p>![](/assets/images/blog/2024/08/image3-768x310.png)</p>
+<p><img src="/assets/images/blog/2024/08/image3-768x310.png" alt="" /></p>
 
 <p>Simplify your Amazon sales with SellerChamp!
 </p>

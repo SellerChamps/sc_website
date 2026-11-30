@@ -6,8 +6,7 @@ description: From identifying the right supplier to sourcing tips, follow this g
 reskin: true
 ---
 
-![](/assets/images/blog/2024/11/image2-1-1024x538.png)
-
+<p><img src="/assets/images/blog/2024/11/image2-1-1024x538.png" alt="" /></p>
  Having reliable sources for quality products is critical to building a <b>profitable business</b>. Despite its importance, information on finding good suppliers is scant online, and thus, businesses often struggle when deciding where to buy products to sell online Whether you’re just starting out or looking to <b>improve your offerings,</b> understanding where to source products from is essential for long-term success. In this guide, we’ll tell you how to identify the right suppliers and where to find them, along with tips for efficient business management.
 
 <p><strong>You might also like:</strong><a href="/blog/ecommerce-growth-hacks/"><b>33 Proven eCommerce Growth Hacks for Long-Term Success</b></a>
@@ -50,8 +49,7 @@ reskin: true
 
 <p><strong>Check out:</strong><a href="/blog/how-to-prevent-fraudulent-returns-to-your-ecommerce-store/"><b>How to Prevent Fraudulent Returns to Your Ecommerce Store</b></a>
 
-![](/assets/images/blog/2024/11/image3-1-1024x538.png)
-
+<p><img src="/assets/images/blog/2024/11/image3-1-1024x538.png" alt="" /></p>
  <a href="https://blog.shift4shop.com/can-dropshipping-be-profitable-check-these-key-statistics"><b><i>84%</i></b></a><b><i> of online business owners say that finding the right supplier has been their biggest obstacle in business.</i></b>
 
 <h2>Where to Buy Products to Sell Online
@@ -232,7 +230,7 @@ reskin: true
 <h2>✅Pro Tips for Building an Efficient Online Store
 </h2>
 
-<p>![](/assets/images/blog/2024/11/image1-1-1024x538.png)</p>
+<p><img src="/assets/images/blog/2024/11/image1-1-1024x538.png" alt="" /></p>
 
 <ol>
 <li><b>Start small </b> and scale with proven products.</li>

@@ -6,8 +6,7 @@ description: Discover SellerChamp June 2026 product updates featuring built-in p
 reskin: true
 ---
 
-![](/assets/images/blog/2026/06/image1-1.png)
-
+<p><img src="/assets/images/blog/2026/06/image1-1.png" alt="" /></p>
  June was packed with major upgrades designed to help sellers move faster, stay organized, and manage inventory more efficiently across every sales channel. From built-in purchase orders to POS integrations and marketplace improvements, these updates focus on reducing manual work while giving you more control over your operations. Here’s what’s new this month.
 
 <h2>Spotlight Feature
@@ -323,7 +322,7 @@ reskin: true
 <h3>Sell Everywhere That Matters
 </h3>
 
-<p>![](/assets/images/blog/2026/04/image3.png)</p>
+<p><img src="/assets/images/blog/2026/04/image3.png" alt="" /></p>
 
 <h2>Final Thoughts
 </h2>

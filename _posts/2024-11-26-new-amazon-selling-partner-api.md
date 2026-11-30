@@ -6,8 +6,7 @@ description: Avoid suspension and future-proof your store, here’s why the Amaz
 reskin: true
 ---
 
-![](/assets/images/blog/2025/06/image1-3.png)
-
+<p><img src="/assets/images/blog/2025/06/image1-3.png" alt="" /></p>
  If you’re still running on Amazon’s old MWS system, you’re on borrowed time. The <b> Amazon API upgrade </b> to the new Selling Partner API (SP-API) isn’t just a technical update. It’s your lifeline as an Amazon seller. Amazon is shutting down MWS for good, and every seller who depends on automated tools, inventory syncing, or performance data needs to move now. Delay it, and you risk error messages, broken listings, or even a full account suspension. In this article, you’ll learn why the Amazon API upgrade matters, what you gain, and how to make the switch as smooth as butter. Let’s break it down.
 
 <p><strong>Check out:</strong><a href="/blog/best-3pl-for-amazon-sellers/"><b>10 Best 3PL for Amazon Sellers [2025 Updated]</b></a>
@@ -139,8 +138,5 @@ reskin: true
 
 <p>Don’t go it alone. SellerChamp is already SP-API ready and helps sellers automate everything from listings and pricing to inventory and orders across Amazon, eBay, Walmart, and more.</p>
 
-<h5>Try SellerChamp for Yourself!
-</h5>
-
-<p><a href="https://app.sellerchamp.com/users/sign_up?_gl=1*1ukisxs*_gcl_au*MzY0MTA0ODQyLjE3NDU1ODAyNTA.*_ga*MTc1MDE5MTE4MS4xNzM3MDY4MTgx*_ga_F2WQV1CVLC*czE3NDY1NzM1MDEkbzQ0JGcxJHQxNzQ2NTczNjM5JGo2MCRsMCRoMzc1MDYxMTU4&_ga=2.158060536.318104915.1746573501-1750191181.1737068181"><b>Request your personalized demo today </b></a>and experience smarter inventory management in action.
-</p>
+{% capture demo_href %}{{ site.app.leads }}?utm_source=blog&utm_campaign=new-amazon-selling-partner-api{% endcapture %}
+{% include post-demo-banner.html href=demo_href %}

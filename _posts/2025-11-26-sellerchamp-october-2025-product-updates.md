@@ -6,14 +6,13 @@ description: Explore SellerChamp October updates, including cleaner batches, sma
 reskin: true
 ---
 
-![](/assets/images/blog/2025/11/octoberproductupdate-1024x962.webp)
-
+<p><img src="/assets/images/blog/2025/11/octoberproductupdate-1024x962.webp" alt="" /></p>
  We’ve added a bunch of useful improvements this month to help you work faster, stay organized, and save more time on everyday tasks. Everything below is designed to remove extra steps and make your workflow smoother. Let’s take a look at what’s new
 
 <h2>1. Cleaner Batch View With Status Labels in the Header
 </h2>
 
-<p>![](/assets/images/blog/2025/11/image4-1024x653.png)</p>
+<p><img src="/assets/images/blog/2025/11/image4-1024x653.png" alt="" /></p>
 
  We improved the batch page so you can understand your listing progress more quickly.
 
@@ -30,7 +29,7 @@ reskin: true
 <h2>2. Download Orders Report by Date Range for Listings in a Batch
 </h2>
 
-<p>![](/assets/images/blog/2025/11/image5-1024x651.png)</p>
+<p><img src="/assets/images/blog/2025/11/image5-1024x651.png" alt="" /></p>
 
  You now have a simple way to track how a batch performed during any time period.
 
@@ -47,7 +46,7 @@ reskin: true
 <h2>3. New Sorting Options on the Products Page
 </h2>
 
-<p>![](/assets/images/blog/2025/11/image1-1024x680.png)</p>
+<p><img src="/assets/images/blog/2025/11/image1-1024x680.png" alt="" /></p>
 
  Managing your product catalog is now more flexible and easier to control.
 
@@ -64,7 +63,7 @@ reskin: true
 <h2>4. eBay Cancellation Requests Now Visible in SellerChamp
 </h2>
 
-<p>![](/assets/images/blog/2025/11/image3-1024x525.png)</p>
+<p><img src="/assets/images/blog/2025/11/image3-1024x525.png" alt="" /></p>
 
  We added a simple way to stay informed about buyer cancellation requests.
 
@@ -81,7 +80,7 @@ reskin: true
 <h2>5. Smarter Shipping Suggestions and Warnings
 </h2>
 
-<p>![](/assets/images/blog/2025/11/image2-1024x587.png)</p>
+<p><img src="/assets/images/blog/2025/11/image2-1024x587.png" alt="" /></p>
 
  You now have guidance that helps you save money on shipping labels.
 

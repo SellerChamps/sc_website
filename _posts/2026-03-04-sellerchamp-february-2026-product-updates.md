@@ -6,14 +6,13 @@ description: SellerChamp February 2026 product updates with smarter inventory so
 reskin: true
 ---
 
-![](/assets/images/blog/2026/03/february_product_update-1024x963.webp)
-
+<p><img src="/assets/images/blog/2026/03/february_product_update-1024x963.webp" alt="" /></p>
  February was all about making your daily workflow faster, smoother, and more reliable. Every improvement this month focuses on saving time, reducing errors, and helping you scale without adding complexity. Here’s what’s new.
 
 <h2>Auto-Sorted Inventory Locations
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image3-1-1024x621.png)</p>
+<p><img src="/assets/images/blog/2026/03/image3-1-1024x621.png" alt="" /></p>
 
  Managing multiple warehouse locations can get messy as inventory shifts. This update makes picking easier and more structured for your team.
 
@@ -39,7 +38,7 @@ reskin: true
 <h2>Amazon Cancellation Requested Flag
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image6-1-1024x230.png)</p>
+<p><img src="/assets/images/blog/2026/03/image6-1-1024x230.png" alt="" /></p>
 
  Order accuracy is critical, especially when cancellations happen after checkout. This update gives you better visibility before items ship.
 
@@ -56,7 +55,7 @@ reskin: true
 <h2>Multi-Brand Search on Products Page
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image2-1-1024x482.png)</p>
+<p><img src="/assets/images/blog/2026/03/image2-1-1024x482.png" alt="" /></p>
 
  Large catalogs require faster filtering. Switching one brand at a time slows everything down.
 
@@ -73,7 +72,7 @@ reskin: true
 <h2>Walmart Locations Sync Upgrade
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image1-1-1024x545.png)</p>
+<p><img src="/assets/images/blog/2026/03/image1-1-1024x545.png" alt="" /></p>
 
  Accurate syncing is essential for correct stock levels across channels. This update improves how Walmart locations connect with SellerChamp.
 
@@ -90,7 +89,7 @@ reskin: true
 <h2>Default Fulfillment Service Per Channel
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image5-1-1024x619.png)</p>
+<p><img src="/assets/images/blog/2026/03/image5-1-1024x619.png" alt="" /></p>
 
  Assigning fulfillment services manually can add unnecessary steps. This update simplifies the process.
 
@@ -107,7 +106,7 @@ reskin: true
 <h2>Shopify Archived Products Support
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image4-1-1024x720.png)</p>
+<p><img src="/assets/images/blog/2026/03/image4-1-1024x720.png" alt="" /></p>
 
  Managing seasonal or paused listings requires flexibility. This update gives you better control over archived items.
 

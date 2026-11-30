@@ -6,8 +6,7 @@ description: "Most multichannel sellers don't know their true profit margin. Lea
 reskin: true
 ---
 
-![](/assets/images/blog/2026/03/image1-3.png)
-
+<p><img src="/assets/images/blog/2026/03/image1-3.png" alt="" /></p>
  You listed the same product on Amazon, eBay, and Walmart, and it sold on all three. But <i>did </i>you <i>actually</i> make any money? Knowing <b>how to calculate profit margins</b> can help you figure out which products are worth it and which aren’t. <b>Most multichannel sellers think they’re profitable</b>; that is, until they do the math. In this guide, we break down exactly <b>how to calculate profit margins</b><b> per channel</b>, which costs you need to track, and how to make sure you’re actually sustaining profitability.
 
 <p><strong>You might also like:</strong><a href="/blog/sell-on-multiple-marketplaces/"><b>Practical Strategies to Sell on Multiple Marketplaces </b></a>
@@ -19,7 +18,7 @@ reskin: true
 <h2>Why Margin Math Gets Messy on Multiple Channels
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image3-3.png)</p>
+<p><img src="/assets/images/blog/2026/03/image3-3.png" alt="" /></p>
 
  Selling on one platform is <b>manageable</b>. Selling on five is a <b>data challenge</b>; each marketplace has its own fee structure, fulfillment model, and cost layers. According to research, businesses see an average <b>revenue increase of 38%</b> when they add a <a href="https://supplychain.amazon.com/learn/guide-to-choosing-the-right-sales-channels-for-your-ecommerce-business">single new sales channel</a>, and up to 190% when they add three. But <b>revenue isn’t profit</b>, and the difference between the two is where most multichannel sellers go wrong…
 
@@ -37,7 +36,7 @@ reskin: true
 <h2>Start with the Core Formula: Gross Profit Margin
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image4-3.png)</p>
+<p><img src="/assets/images/blog/2026/03/image4-3.png" alt="" /></p>
 
  Before going channel-specific, you need the baseline formula every seller needs to have memorized. <b>Gross Profit Margin = (Revenue: COGS) ÷ Revenue × 100</b>
 
@@ -59,7 +58,7 @@ reskin: true
 <h2>Move to Net Profit Margin: The Number That Actually Matters
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image6-3.png)</p>
+<p><img src="/assets/images/blog/2026/03/image6-3.png" alt="" /></p>
 
  Net margin is what’s left <i>after everything</i>.
 
@@ -80,7 +79,7 @@ reskin: true
 <h2>Break Down the Fees by Marketplace (2026)
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image2-3.png)</p>
+<p><img src="/assets/images/blog/2026/03/image2-3.png" alt="" /></p>
 
  This is where <b>most </b> sellers lose visibility. Fees differ not just by platform, but by <b> category within each platform.</b>
 
@@ -117,7 +116,7 @@ reskin: true
 <h2>Build a Per-Channel Profit Model
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image8.png)</p>
+<p><img src="/assets/images/blog/2026/03/image8.png" alt="" /></p>
 
  One spreadsheet approach that works well for <a href="/blog/best-multi-channel-ecommerce-platform/">multichannel sellers</a>. <b>For each product on each platform</b>, track these six figures:
 
@@ -138,7 +137,7 @@ reskin: true
 <h2>The Hidden Costs That Kill Multichannel Margins
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image5-3.png)</p>
+<p><img src="/assets/images/blog/2026/03/image5-3.png" alt="" /></p>
 
  Most sellers account for fees. Fewer account for the costs that don’t show up on marketplace invoices.
 
@@ -154,7 +153,7 @@ reskin: true
 <h2>Use Technology to Automate Margin Tracking
 </h2>
 
-<p>![](/assets/images/blog/2026/03/image7.png)</p>
+<p><img src="/assets/images/blog/2026/03/image7.png" alt="" /></p>
 
  <b>Manually </b><b>calculating margins </b> across five marketplaces and thousands of SKUs isn’t a strategy, but rather a full-time job. And it’s <b>highly error-prone.</b> This is where multi-channel management platforms make a measurable difference. <a href="/ecommerce-analytics-tool-insights-reports/">SellerChamp’s Insights & Reports tool</a> gives you a <b> consolidated, real-time view</b> of sales, expenses, and profit margins across all your channels. <b>With SellerChamp, you can:</b>
 
@@ -209,5 +208,5 @@ reskin: true
 <h5>Request a demo
 </h5>
 
-<p><a style="color: #ffffff;" href="https://app.sellerchamp.com/users/sign_up?_gl=1*bw3izc*_gcl_au*MTQ3MDcyMjA1MC4xNzcwNjkyMzYx*_ga*MTc1MDE5MTE4MS4xNzM3MDY4MTgx*_ga_F2WQV1CVLC*czE3NzA4NDk4NTEkbzk3JGcxJHQxNzcwODQ5ODc4JGozMyRsMCRoODk2NzU1MTE.&_ga=2.78517652.1434714633.1770849851-1750191181.1737068181">Request a SellerChamp demo today </a>and see how multichannel inventory syncing can help you scale faster, with fewer refunds and happier customers.
+<p><a href="https://app.sellerchamp.com/users/sign_up?_gl=1*bw3izc*_gcl_au*MTQ3MDcyMjA1MC4xNzcwNjkyMzYx*_ga*MTc1MDE5MTE4MS4xNzM3MDY4MTgx*_ga_F2WQV1CVLC*czE3NzA4NDk4NTEkbzk3JGcxJHQxNzcwODQ5ODc4JGozMyRsMCRoODk2NzU1MTE.&_ga=2.78517652.1434714633.1770849851-1750191181.1737068181">Request a SellerChamp demo today </a>and see how multichannel inventory syncing can help you scale faster, with fewer refunds and happier customers.
 </p>

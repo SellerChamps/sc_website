@@ -6,8 +6,7 @@ description: "Think only big-ticket items are profitable? You're mistaken. Skyro
 reskin: true
 ---
 
-![](/assets/images/blog/2025/03/image9-1024x538.png)
-
+<p><img src="/assets/images/blog/2025/03/image9-1024x538.png" alt="" /></p>
  While many well-known products can be profitable, there are some unexpected <b>things that sell surprisingly well on eBay</b> without much competition <b>.</b> These unconventional best-sellers range from <b> rare collectibles to daily essentials</b> like smartphone cables. If you want to scale your eBay business, look for such items by recognizing what others might find <b> valuable</b>, even if it seems mundane at first glance. To help you get started, we’ve rounded up <b>12 surprisingly profitable</b> items that can turn into steady sales on eBay.
 
 <p><strong>You might also like:</strong><a href="/blog/how-to-get-more-views-on-ebay/"><b>How to Get More Views on eBay? 7 Game-changing Tips </b></a>
@@ -20,14 +19,10 @@ reskin: true
 {% capture demo_href %}{{ site.app.leads }}?utm_source=blog&utm_campaign=surprising-things-sell-well-ebay{% endcapture %}
 {% include post-demo-banner.html href=demo_href %}
 
-<p>Want to make your flipping business easier? <a style="color: #ffffff;" href="https://app.sellerchamp.com/users/sign_up?_gl=1*1hmqx6y*_gcl_au*MjAyMjAzNDgwNi4xNzM3MDY4MTgx*_ga*MTc1MDE5MTE4MS4xNzM3MDY4MTgx*_ga_F2WQV1CVLC*MTczNzU2Mjg2Ni45LjAuMTczNzU2Mjg2Ni42MC4wLjExMzExNTUzNjg.&_ga=2.38173483.921892867.1737562867-1750191181.1737068181"><b>Request a demo of SellerChamp</b>
-</a>and see how it can help you list faster, manage inventory, and increase sales!
-</p>
-
 <h2>1. Vintage McDonald’s Toys
 </h2>
 
-<p>![](/assets/images/blog/2025/03/image4-1-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/03/image4-1-1024x538.png" alt="" /></p>
 
  Nostalgia is a powerful sales driver. McDonald’s <b>Happy Meal toys</b> from the ’80s, ’90s, and early 2000s are highly collectible with people paying exorbitant amounts for them on eBay, these days.
 
@@ -42,7 +37,7 @@ reskin: true
 <h2>2. Wireless Chargers
 </h2>
 
-<p>![](/assets/images/blog/2025/03/image10-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/03/image10-1024x538.png" alt="" /></p>
 
  With wireless technology now standard in most Apple and Samsung phones, wireless chargers have become a <b> must-have accessory </b> for many.
 
@@ -57,7 +52,7 @@ reskin: true
 <h2>3. Vintage Kitchenware
 </h2>
 
-<p>![](/assets/images/blog/2025/03/image1-2-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/03/image1-2-1024x538.png" alt="" /></p>
 
  Vintage kitchenware is a <b>surprisingly profitable category</b> on eBay due to its rarity and collector demand. These items, particularly from brands like <b> CorningWare and Pyrex</b>, are highly collectible with rare designs sold for up to <b> tens of thousands of dollars</b>!
 
@@ -72,7 +67,7 @@ reskin: true
 <h2>4. Bicycle Parts
 </h2>
 
-<p>![](/assets/images/blog/2025/03/image5-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/03/image5-1024x538.png" alt="" /></p>
 
  Cycling parts sell surprisingly well on eBay due to the platform’s affordability and trusted reputation. Enthusiasts frequently repair or customize their bikes, creating a consistent <b>demand for individual parts</b>.
 
@@ -88,7 +83,7 @@ reskin: true
 <h2>5. Vintage Clothing
 </h2>
 
-<p>![](/assets/images/blog/2025/03/image7-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/03/image7-1024x538.png" alt="" /></p>
 
  Retro fashion never fades, and authentic vintage clothing is <b>highly sought after </b> these days.
 
@@ -104,7 +99,7 @@ reskin: true
 <h2>6. Car Parts and Accessories
 </h2>
 
-<p>![](/assets/images/blog/2025/03/image2-2-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/03/image2-2-1024x538.png" alt="" /></p>
 
  Car parts and accessories are popular on eBay due to their low cost and a convenient <b>purchasing process.</b> Furthermore, enthusiasts and mechanics constantly seek parts and accessories for <b>maintenance, repairs, and upgrades.</b>
 
@@ -120,7 +115,7 @@ reskin: true
 <h2>7. Watches
 </h2>
 
-<p>![](/assets/images/blog/2025/03/image3-2-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/03/image3-2-1024x538.png" alt="" /></p>
 
  eBay is a leading marketplace for wristwatches, with <b> one sold every five seconds</b>. While both <b>vintage and modern watches</b> are profitable, luxury watches make up the majority of eBay’s watch sales.
 
@@ -133,7 +128,7 @@ reskin: true
 <h2>8. Sunglasses
 </h2>
 
-<p>![](/assets/images/blog/2025/03/image11-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/03/image11-1024x538.png" alt="" /></p>
 
  Sunglasses are a <b> top-selling fashion accessory</b>, with brands like Ray-Ban, Oakley, and Gucci leading the market. While surprising for many, sunglasses sell very well on eBay, providing <b> greater exposure to sellers</b> than other marketplaces.
 
@@ -148,7 +143,7 @@ reskin: true
 <h2>9. Fitness Equipment
 </h2>
 
-<p>![](/assets/images/blog/2025/03/image12-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/03/image12-1024x538.png" alt="" /></p>
 
  The COVID-19 pandemic kicked off the <b>at-home fitness trend</b>, and it has been alive ever since. From weight training to yoga, equipment for all <b>types of training </b> sells well on eBay.
 
@@ -161,7 +156,7 @@ reskin: true
 <h2>10. Baby Products
 </h2>
 
-<p>![](/assets/images/blog/2025/03/image13-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/03/image13-1024x538.png" alt="" /></p>
 
  Today’s <b>rapidly changing trends</b> have made baby essentials and fashion a thriving category on eBay.
 
@@ -177,7 +172,7 @@ reskin: true
 <h2>11. Pet Supplies
 </h2>
 
-<p>![](/assets/images/blog/2025/03/image8-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/03/image8-1024x538.png" alt="" /></p>
 
  In 2023, Americans spent <a href="https://petbusinessprofessor.com/petmarket/petmarketsegments/2023-pet-supplies-spending-was-23-02b-where-did-it-come-from/?utm_source=chatgpt.com">$23.023 billion</a> on pets’ supplies, showing how booming of a market the pet industry is for ecommerce.
 
@@ -190,7 +185,7 @@ reskin: true
 <h2>12. Smartphone Cables
 </h2>
 
-<p>![](/assets/images/blog/2025/03/image6-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/03/image6-1024x538.png" alt="" /></p>
 
  All smartphone accessories are <b>profitable on eBay</b> due to convenience, quality, and cost. However, cables in particular achieve the highest sales despite being easily accessible everywhere.
 

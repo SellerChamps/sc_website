@@ -10,8 +10,7 @@ description: Compare top multi-channel selling tools in one place. Discover feat
 reskin: true
 ---
 
-![](/assets/images/blog/2025/01/pexels-fauxels-3184360-scaled-e1737769319267.jpg)
-
+<p><img src="/assets/images/blog/2025/01/pexels-fauxels-3184360-scaled-e1737769319267.jpg" alt="" /></p>
 <table id="tablepress-46" class="tablepress tablepress-id-46 blogborder">
 <thead>
 <tr class="row-1">
@@ -89,8 +88,5 @@ reskin: true
 <h2>Request SellerChamp Demo
 </h2>
 
-<h5>Try SellerChamp for Yourself!
-</h5>
-
-<p><a href="https://app.sellerchamp.com/users/sign_up?_gl=1*1ukisxs*_gcl_au*MzY0MTA0ODQyLjE3NDU1ODAyNTA.*_ga*MTc1MDE5MTE4MS4xNzM3MDY4MTgx*_ga_F2WQV1CVLC*czE3NDY1NzM1MDEkbzQ0JGcxJHQxNzQ2NTczNjM5JGo2MCRsMCRoMzc1MDYxMTU4&_ga=2.158060536.318104915.1746573501-1750191181.1737068181"><b>Request your personalized demo today </b></a>and experience smarter inventory management in action.
-</p>
+{% capture demo_href %}{{ site.app.leads }}?utm_source=blog&utm_campaign=multi-channel-tools-comparison{% endcapture %}
+{% include post-demo-banner.html href=demo_href %}

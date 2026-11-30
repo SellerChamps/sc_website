@@ -6,8 +6,7 @@ description: Learn how to sell on TikTok Shop with this step-by-step seller guid
 reskin: true
 ---
 
-![](/assets/images/blog/2026/07/image1.jpg)
-
+<p><img src="/assets/images/blog/2026/07/image1.jpg" alt="" /></p>
  <i>Selling on TikTok Shop</i> gives businesses a simple way to reach new customers, showcase products, and turn engaging content into real sales. What started as a platform for viral videos is now a growing marketplace for brands of all sizes. In this guide, you’ll learn how to set up your TikTok Shop, add products, promote your store, and use smart strategies to increase sales.
 
 {% capture demo_href %}{{ site.app.leads }}?utm_source=blog&utm_campaign=how-to-sell-on-tiktok-shop-2{% endcapture %}
@@ -221,5 +220,5 @@ reskin: true
 <h5>Request a SellerChamp Demo
 </h5>
 
-<p><a style="color: #ffffff;" href="https://app.sellerchamp.com/users/sign_up?_gl=1*156jhzv*_gcl_au*NjcxNjA4MzIwLjE3NzU3ODgxNjI."><i>Request a SellerChamp demo today </i></a><i>and see how automated inventory, listings, orders, and fulfillment can help your business scale faster.</i>
+<p><a href="https://app.sellerchamp.com/users/sign_up?_gl=1*156jhzv*_gcl_au*NjcxNjA4MzIwLjE3NzU3ODgxNjI."><i>Request a SellerChamp demo today </i></a><i>and see how automated inventory, listings, orders, and fulfillment can help your business scale faster.</i>
 </p>

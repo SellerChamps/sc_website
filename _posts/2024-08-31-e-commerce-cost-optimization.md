@@ -6,8 +6,7 @@ description: Learn 10 ways to perform e-commerce cost optimization to easily man
 reskin: true
 ---
 
-![](/assets/images/blog/2024/08/image1-3-1024x1024.jpg)
-
+<p><img src="/assets/images/blog/2024/08/image1-3-1024x1024.jpg" alt="" /></p>
 <p><b>E-commerce cost optimization</b> isn’t just about cutting costs. It’s about making smarter decisions to increase profitability and stay competitive.
 </p>
 
@@ -167,7 +166,7 @@ reskin: true
 <h2>Perform E-Commerce Optimization With SellerChamp!
 </h2>
 
-<p>![](/assets/images/blog/2024/08/image2-4-768x516.png)</p>
+<p><img src="/assets/images/blog/2024/08/image2-4-768x516.png" alt="" /></p>
 
 <p><a href="/free-trial/"><b>Sign up for a FREE 14-day SellerChamp Demo </b></a><b>and discover how the fastest growing multi channel solution for ecommerce professionals can simplify your operations. </b>
 </p>

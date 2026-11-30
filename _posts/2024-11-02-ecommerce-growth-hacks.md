@@ -8,8 +8,7 @@ reskin: true
 
 <figure class="wp-caption">
 
-![](/assets/images/blog/2024/10/image1-2-1024x538.png)
-
+<p><img src="/assets/images/blog/2024/10/image1-2-1024x538.png" alt="" /></p>
  <figcaption class="widget-image-caption wp-caption-text">Source: Kampus Production</figcaption>
 </figure> It can be tough to stand out in eCommerce, but with the right strategies and some proven <b>eCommerce growth hacks</b>, you can attract more customers and increase sales. In this guide, we’ll go over the top 33 simple and effective growth hacks to help your business succeed.
 
@@ -39,8 +38,7 @@ reskin: true
 </h3>
 <figure class="wp-caption">
 
-![](/assets/images/blog/2024/10/image2-1-1024x538.png)
-
+<p><img src="/assets/images/blog/2024/10/image2-1-1024x538.png" alt="" /></p>
  <figcaption class="widget-image-caption wp-caption-text">Source: RDNE Stock project</figcaption>
 </figure> Unexpected shipping costs can turn customers away. Offering free shipping, either sitewide or with a minimum spend, is a <b>tried-and-tested growth hack </b> that encourages more purchases.
 
@@ -112,8 +110,7 @@ reskin: true
 </h3>
 <figure class="wp-caption">
 
-![](/assets/images/blog/2024/10/image3-1024x683.jpg)
-
+<p><img src="/assets/images/blog/2024/10/image3-1024x683.jpg" alt="" /></p>
  <figcaption class="widget-image-caption wp-caption-text">Source: Mikhail Nilov </figcaption>
 </figure> Live chat provides real-time customer support, helping to answer questions and resolve issues instantly. This <b>improves user experience</b> and increases the likelihood of making a sale.
 

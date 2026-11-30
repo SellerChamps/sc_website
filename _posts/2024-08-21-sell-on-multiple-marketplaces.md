@@ -6,8 +6,7 @@ description: Discover practical strategies to sell on multiple eCommerce marketp
 reskin: true
 ---
 
-![](/assets/images/blog/2024/08/13-Action-Plans-for-Selling-on-Multiple-Marketplaces-Successfully-700x441.png)
-
+<p><img src="/assets/images/blog/2024/08/13-Action-Plans-for-Selling-on-Multiple-Marketplaces-Successfully-700x441.png" alt="" /></p>
 <p>Selling on multiple marketplaces will let you tap into diverse customer base experiences worth a lot of potential revenue.
 </p>
 
@@ -54,8 +53,7 @@ reskin: true
 <p>On the other hand, a Forbes survey found that <a href="https://www.forbes.com/sites/kirimasters/2019/03/20/study-89-of-consumers-are-more-likely-to-buy-products-from-amazon-than-other-e-commerce-sites/#:~:text=Two%2Dthirds%20of%20respondents%20(66%25)%20typically%20start%20their%20search%20for%20new%20products%20on%20Amazon%2C%20compared%20with%20one%2Dfifth%20(20%25)%20who%20start%20on%20a%20search%20engine%20such%20as%20Google.">1 out of 4 people will first use a search engine looking for new products but the rest will go to Amazon</a>.
 </p>
 
-![](/assets/images/blog/2024/08/image4-700x441.png)
-
+<p><img src="/assets/images/blog/2024/08/image4-700x441.png" alt="" /></p>
 <p>For a luxury fashion buyer, <a href="https://www.zalando.co.uk/">Zalando</a> or <a href="https://www.amazon.co.uk/stores/luxurystores/page/AE6B2B43-74F4-4EF2-A183-28CA51D017AC">Amazon Luxury Stores</a> might be the only thing that appeals to you.
 </p>
 
@@ -128,8 +126,7 @@ reskin: true
 <p>However, if you must splash some cash, Google Ads Pay-Per-Click advertising, alongside <a href="https://ads.google.com/intl/en_uk/home/resources/articles/how-to-analyze-google-ads-successfully/">traffic analytics</a> and <a href="https://ads.google.com/intl/en_uk/home/tools/keyword-planner/">keyword planner</a> features is a huge bang for your buck.
 </p>
 
-![](/assets/images/blog/2024/08/image1.png)
-
+<p><img src="/assets/images/blog/2024/08/image1.png" alt="" /></p>
 <p><b><i>You Might Also Like: </i></b><a href="/blog/how-to-attract-online-customers/#:~:text=on%20Multiple%20Channels!-,Tip%201.%20Run%20Google%20Adword%20Campaigns,-One%20of%20the"><b><i>How to Attract Online Customers: 13 Tried and Tested Tips</i></b></a>
 </p>
 
@@ -142,8 +139,7 @@ reskin: true
 <p>Experts say your price is somewhere between the total cost of producing a single unit of a product (<a href="https://www.investopedia.com/terms/v/variablecost.asp">variable cost per unit</a>) and the perceived value to the customer.
 </p>
 
-![](/assets/images/blog/2024/08/image6-700x441.png)
-
+<p><img src="/assets/images/blog/2024/08/image6-700x441.png" alt="" /></p>
 <p>A great real-life example of right pricing is this emotional Shark Tank episode.
 </p>
 
@@ -159,13 +155,11 @@ reskin: true
 <p>The <a href="/features/#RePricer:~:text=integration%20with%20Shipstation-,RePricer,-Dynamic%20RePricer%20to">SellerChampTM Dynamic RePricer</a> enables you to take whatever market pricing strategy you’ve settled on, and automatically implement it many times over.
 </p>
 
-![](/assets/images/blog/2024/08/image3-1.png)
-
+<p><img src="/assets/images/blog/2024/08/image3-1.png" alt="" /></p>
 <p><i>RePricers</i> (price rise and fall conditions set by you) automate your prices based on factors like sales velocity, and can earn you coveted visibility perks like <a href="https://feedvisor.com/university/amazon-buy-box/">Amazon’s Buy Box</a>.
 </p>
 
-![](/assets/images/blog/2024/08/image9-1024x439.png)
-
+<p><img src="/assets/images/blog/2024/08/image9-1024x439.png" alt="" /></p>
 <p>See all item RePricer rules available to you <a href="http://kb.sellerchamp.com/en/articles/3544073-repricers-sales-based-item-repricer-rules">here</a>.
 </p>
 
@@ -181,12 +175,11 @@ reskin: true
 <p>We could consider this <a href="https://hbr.org/2017/06/a-refresher-on-ab-testing">A/B testing</a>, and it is common among marketers especially in ad campaigns.
 </p>
 
-![](/assets/images/blog/2024/08/image8.png)
-
+<p><img src="/assets/images/blog/2024/08/image8.png" alt="" /></p>
 <h3><b>9. Use Listing Software That Has SKU Flexibility</b>.
 </h3>
 
-<p>![](/assets/images/blog/2024/08/image2-2.png)</p>
+<p><img src="/assets/images/blog/2024/08/image2-2.png" alt="" /></p>
 
 <p>Why is <a href="https://www.investopedia.com/terms/s/stock-keeping-unit-sku.asp">SKU</a> flexibility in multi-channel online marketing important?
 </p>
@@ -197,8 +190,7 @@ reskin: true
 <p>However, with the <b>ALT SKU (Alternate SKU)</b> feature in <a href="/features/#inventory">SellerChampTM</a>, you can sync them immediately and avoid any potential overselling.
 </p>
 
-![](/assets/images/blog/2024/08/image11.png)
-
+<p><img src="/assets/images/blog/2024/08/image11.png" alt="" /></p>
 <h3><b>10. Check Your Manifest for Listing Errors</b>
 </h3>
 
@@ -214,16 +206,14 @@ reskin: true
 <p>In any of your SellerChampTM product manifests, errors across your marketplaces will be flagged and described under the “<i>INVALID</i>” tab.
 </p>
 
-![](/assets/images/blog/2024/08/image5-1024x436.png)
-
+<p><img src="/assets/images/blog/2024/08/image5-1024x436.png" alt="" /></p>
 <h3><b>11. Deliver Excellent Customer Service</b>
 </h3>
 
 <p>Delivering excellent customer service is another practical strategy to sell on multiple marketplaces effectively. The customer’s experience <b>will</b> directly influence your sales and brand through customer reviews and/or word-of-mouth.
 </p>
 
-![](/assets/images/blog/2024/08/image10-700x441.jpg)
-
+<p><img src="/assets/images/blog/2024/08/image10-700x441.jpg" alt="" /></p>
 <p>Research shows that word-of-mouth results in <a href="https://www.semrush.com/blog/word-of-mouth-stats/#:~:text=Word%2Dof%2Dmouth%20is%20even%20more%20effective%20than%20paid%20ads%2C%20resulting%20in%20five%20times%20more%20sales">five times more sales than paid ads</a> and is responsible for about <a href="https://www.semrush.com/blog/word-of-mouth-stats/#:~:text=word%2Dof%2Dmouth%20drives%20%246%20trillion%20in%20annual%20global%20spending">$6 trillion dollars in global spending</a>.
 </p>
 

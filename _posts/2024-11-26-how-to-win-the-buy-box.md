@@ -6,8 +6,7 @@ description: Want to know how to win the Buy Box? Discover easy tips on pricing,
 reskin: true
 ---
 
-![](/assets/images/blog/2025/02/How-to-Win-the-Buy-Box--1024x538.png)
-
+<p><img src="/assets/images/blog/2025/02/How-to-Win-the-Buy-Box--1024x538.png" alt="" /></p>
  Wondering <b>how to win the Buy Box</b> on Amazon, eBay, Shopify, or any e-commerce selling channel? This ultimate guide breaks down key tricks you need to secure this spot. From pricing tactics to fulfillment tips, discover everything that’ll put your product in front of eager buyers.
 
 {% capture demo_href %}{{ site.app.leads }}?utm_source=blog&utm_campaign=how-to-win-the-buy-box{% endcapture %}
@@ -175,8 +174,5 @@ reskin: true
 <h2>Request a SellerChamp Demo!
 </h2>
 
-<h5>Try SellerChamp for Yourself!
-</h5>
-
-<p>Want to win the Buy Box? Try SellerChamp’s demo now and see how our tools can help you win the buy box more often!
-</p>
+{% capture demo_href %}{{ site.app.leads }}?utm_source=blog&utm_campaign=how-to-win-the-buy-box{% endcapture %}
+{% include post-demo-banner.html href=demo_href %}

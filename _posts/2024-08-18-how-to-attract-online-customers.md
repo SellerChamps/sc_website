@@ -8,8 +8,7 @@ description: Learn 13 tricks to attract online customers, avoid common mistakes,
 reskin: true
 ---
 
-![](/assets/images/blog/2024/08/how-to-attract-online-customers2-700x441.png)
-
+<p><img src="/assets/images/blog/2024/08/how-to-attract-online-customers2-700x441.png" alt="" /></p>
 <p>To make decent sales on your e-commerce venture, you need to know <b>how to attract online customers</b> to your platform.
 </p>
 
@@ -161,7 +160,7 @@ reskin: true
 <h2>Tip 8. List Your Store on Free Advertising Sites
 </h2>
 
-<p>![](/assets/images/blog/elementor/thumbs/how-to-attract-online-customers1-r9q2sj36lradbm7dj9k5ko28p9ogeazxrzzy9vs6bw.png)</p>
+<p><img src="/assets/images/blog/elementor/thumbs/how-to-attract-online-customers1-r9q2sj36lradbm7dj9k5ko28p9ogeazxrzzy9vs6bw.png" alt="" /></p>
 
 <p>Advertising increases the odds of reaching your target customer. But you don’t need to invest cash into advertising to get started. Attract your target market by listing your online store on free advertising sites like
 </p>
@@ -181,7 +180,7 @@ reskin: true
 <h2>Tip 9. Run Retargeting Campaigns
 </h2>
 
-<p>![](/assets/images/blog/2024/08/how-to-attract-online-customers3.png)</p>
+<p><img src="/assets/images/blog/2024/08/how-to-attract-online-customers3.png" alt="" /></p>
 
 <p>The mean <a href="https://baymard.com/lists/cart-abandonment-rate">online shopping cart abandonment rate is a staggering 69%</a>.
 </p>
@@ -261,7 +260,7 @@ reskin: true
 <h2>Tip 12. Consistently Use Social Media Ads
 </h2>
 
-<p>![](/assets/images/blog/2024/08/how-to-attract-online-customers-700x441.png)</p>
+<p><img src="/assets/images/blog/2024/08/how-to-attract-online-customers-700x441.png" alt="" /></p>
 
 <p><a href="https://www.invespcro.com/blog/social-media-customer-support/">80% of consumers</a> now use social media to connect with brands. Social media platforms have a lot of information about users. Use this to your advantage.
 </p>
@@ -305,7 +304,7 @@ reskin: true
 <h2>Attract Online Customers With SellerChamp!
 </h2>
 
-<p>![](/assets/images/blog/2021/06/SellerChamp-Logo3-600-WHT.png)</p>
+<p><img src="/assets/images/blog/2021/06/SellerChamp-Logo3-600-WHT.png" alt="" /></p>
 
 <p>SellerChamp has helped countless e-commerce businesses scale and grow year over year.
 </p>

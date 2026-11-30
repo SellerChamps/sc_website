@@ -8,8 +8,7 @@ description: An automated Inventory Management boosts efficiency, reduces errors
 reskin: true
 ---
 
-![](/assets/images/blog/2024/09/Inventory-management-768x576.png)
-
+<p><img src="/assets/images/blog/2024/09/Inventory-management-768x576.png" alt="" /></p>
 <p><b>Automated inventory management</b> is the backbone of successful businesses. How?
 </p>
 
@@ -188,7 +187,7 @@ reskin: true
 <h2>Tired of having to juggle between your spreadsheets and stockout alerts?
 </h2>
 
-<p>![](/assets/images/blog/2024/08/image2-4-768x516.png)</p>
+<p><img src="/assets/images/blog/2024/08/image2-4-768x516.png" alt="" /></p>
 
 <p>It’s time to let your inventory manager do what it should be doing: <b>Automating everything.</b>
 </p>

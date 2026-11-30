@@ -6,8 +6,7 @@ description: In the highly competitive world of dropshipping, not automating you
 reskin: true
 ---
 
-![](/assets/images/blog/2024/08/image1-2-768x615.png)
-
+<p><img src="/assets/images/blog/2024/08/image1-2-768x615.png" alt="" /></p>
 <p>Understanding how to automate dropshipping has become key to staying competitive in the e-commerce sector today.
 </p>
 
@@ -32,7 +31,7 @@ reskin: true
 <h2>4 Reasons Why Dropshipping Automation is Essential for Growth!
 </h2>
 
-<p>![](/assets/images/blog/2024/08/image2-768x512.jpg)</p>
+<p><img src="/assets/images/blog/2024/08/image2-768x512.jpg" alt="" /></p>
 
 <p>Automation has found its place in almost all industries today, for all the right reasons.
 </p>
@@ -91,7 +90,7 @@ reskin: true
 <h2>How To Automate Dropshipping?
 </h2>
 
-<p>![](/assets/images/blog/2024/08/image3-768x432.jpg)</p>
+<p><img src="/assets/images/blog/2024/08/image3-768x432.jpg" alt="" /></p>
 
  Here’s how you can automate your dropshipping in 5 simple steps:
 

@@ -6,8 +6,7 @@ description: "Explore SellerChamp's latest updates, including customer CRM, paym
 reskin: true
 ---
 
-![](/assets/images/blog/2026/06/sellerchamp-may-2026-product-updates.png)
-
+<p><img src="/assets/images/blog/2026/06/sellerchamp-may-2026-product-updates.png" alt="" /></p>
  At SellerChamp, we’re focused on helping sellers simplify operations, improve efficiency, and grow across every sales channel.b This month brings one of our most significant updates yet, introducing customer management, built-in payment collection, inventory enhancements, and a wide range of improvements across Amazon, Walmart, Shopify, reporting, and fulfillment. Let’s dive into what’s new.
 
 <h2>Spotlight Feature
@@ -192,7 +191,7 @@ reskin: true
 <h3>Sell Everywhere That Matters
 </h3>
 
-<p>![](/assets/images/blog/2026/04/image3.png)</p>
+<p><img src="/assets/images/blog/2026/04/image3.png" alt="" /></p>
 
 <h2>Final Thoughts
 </h2>

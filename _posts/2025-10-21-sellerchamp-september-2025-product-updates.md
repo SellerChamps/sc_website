@@ -6,8 +6,7 @@ description: Explore new September product updates, including cleaner batch view
 reskin: true
 ---
 
-![](/assets/images/blog/2025/10/WhatsApp-Image-2025-10-21-at-21.02.05-1024x963.jpeg)
-
+<p><img src="/assets/images/blog/2025/10/WhatsApp-Image-2025-10-21-at-21.02.05-1024x963.jpeg" alt="" /></p>
  This month was all about <b> speed and efficiency</b>. We shipped upgrades that cut extra steps, reduce manual work, and help you move faster without losing control. These updates are simple, practical, and built to improve your daily workflow. Here is what is new.
 
 <h2>Top Feature
@@ -16,7 +15,7 @@ reskin: true
 <h3>Cleaner Batch View with Status Labels in the Header
 </h3>
 
-<p>![](/assets/images/blog/2025/10/image5-1024x653.png)</p>
+<p><img src="/assets/images/blog/2025/10/image5-1024x653.png" alt="" /></p>
 
  Work faster with a cleaner and more organized batch layout. <b>What is New:</b>
 <br> Batch status labels such as Submitted, Not Submitted, Active, and Inactive are now moved to the table header rather than displayed for each row. Status counts still remain visible and color-coded for clarity. <b>Why It Matters:</b>
@@ -28,7 +27,7 @@ reskin: true
 <h3>1. Download Orders Report by Date Range for Listings in a Batch
 </h3>
 
-<p>![](/assets/images/blog/2025/10/image2-1-1024x651.png)</p>
+<p><img src="/assets/images/blog/2025/10/image2-1-1024x651.png" alt="" /></p>
 
  Track sales connected to specific batches with precision. <b>What is New:</b>
 <br> You can now download an Orders Report for any batch and filter it by a specific date range. Reports include all order activity tied to listings within that batch. <b>Why It Matters:</b>
@@ -37,7 +36,7 @@ reskin: true
 <h3>2. New Sorting Options on the Products Page
 </h3>
 
-<p>![](/assets/images/blog/2025/10/image3-1-1024x680.png)</p>
+<p><img src="/assets/images/blog/2025/10/image3-1-1024x680.png" alt="" /></p>
 
  Customize your product view to match your workflow. <b>What is New:</b>
 <bR> You can now sort products by a wide range of attributes including Date Created, Title, SKU, Sales Rank, Selling Price, Quantity Available, and Quantity Sold. Sort preferences can be saved from the settings menu. <b>Why It Matters:</b>
@@ -46,7 +45,7 @@ reskin: true
 <h3>3. eBay Cancellation Requests Now Visible in SellerChamp
 </h3>
 
-<p>![](/assets/images/blog/2025/09/image3-1024x519.png)</p>
+<p><img src="/assets/images/blog/2025/09/image3-1024x519.png" alt="" /></p>
 
  Never miss a buyer’s cancellation again. <b>What is New:</b>
 <br> Any eBay order with a pending buyer-initiated cancellation now displays a Cancellation Requested badge directly inside SellerChamp. <b>Why It Matters:</b>
@@ -55,7 +54,7 @@ reskin: true
 <h3>4. Smarter Shipping Suggestions and Warnings
 </h3>
 
-<p>![](/assets/images/blog/2025/10/image4-1024x525.png)</p>
+<p><img src="/assets/images/blog/2025/10/image4-1024x525.png" alt="" /></p>
 
  Save money on labels without changing your workflow. <b>What is New:</b>
 <br> When selecting a shipping service, SellerChamp now alerts you if a lower-priced option with a similar delivery speed is available from another carrier. You can switch with a single click or keep your original choice. <b>Why It Matters:</b>
@@ -64,7 +63,7 @@ reskin: true
 <h3>5. Item Specifics Mapping from Amazon to eBay
 </h3>
 
-<p>![](/assets/images/blog/2025/10/image1-1-1024x587.png)</p>
+<p><img src="/assets/images/blog/2025/10/image1-1-1024x587.png" alt="" /></p>
 
  Improved listing quality during cross-channel publishing. <b>What is New:</b>
 <br> When copying listings from Amazon to eBay, SellerChamp now auto-maps item specifics such as Brand, Material, Artist, and more, but only if they are already valid within the selected eBay category. <b>Why It Matters:</b>

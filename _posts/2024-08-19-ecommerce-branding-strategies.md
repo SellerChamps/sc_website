@@ -6,8 +6,7 @@ description: Discover top e-commerce branding strategies to increase your online
 reskin: true
 ---
 
-![](/assets/images/blog/2024/08/image1-768x768.jpg)
-
+<p><img src="/assets/images/blog/2024/08/image1-768x768.jpg" alt="" /></p>
 <p><b>E-commerce branding strategies</b> are crucial to set your online business apart from the competition.
 </p>
 
@@ -176,7 +175,7 @@ reskin: true
 <h2>Try SellerChamp!
 </h2>
 
-<p>![](/assets/images/blog/2024/08/image2-768x516.png)</p>
+<p><img src="/assets/images/blog/2024/08/image2-768x516.png" alt="" /></p>
 
 <p>Grow your online store with smart strategies and tools. Our all-in-one platform simplifies listing products, managing inventory, and handling shipping.
 </p>

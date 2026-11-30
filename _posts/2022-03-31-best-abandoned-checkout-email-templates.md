@@ -8,4 +8,4 @@ reskin: true
 
 <p>
 
-![](/assets/images/blog/2022/03/Blog-12-Graphic-1.jpg)
+<p><img src="/assets/images/blog/2022/03/Blog-12-Graphic-1.jpg" alt="" /></p>

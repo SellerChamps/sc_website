@@ -6,14 +6,13 @@ description: SellerChamp November 2025 updates include UPC search, AI listing to
 reskin: true
 ---
 
-![](/assets/images/blog/2025/12/nOVEMBER-2025-PU-1024x962.webp)
-
+<p><img src="/assets/images/blog/2025/12/nOVEMBER-2025-PU-1024x962.webp" alt="" /></p>
  November’s updates are all about making your daily work easier. We’ve added small but helpful improvements that save time, reduce manual effort, and help you manage products, orders, listings, and shipping more smoothly. Here’s what’s new this month and why it matters.
 
 <h2>Find Deleted Products Faster with UPC Search
 </h2>
 
-<p>![](/assets/images/blog/2025/12/image4-1024x689.png)</p>
+<p><img src="/assets/images/blog/2025/12/image4-1024x689.png" alt="" /></p>
 
  Finding deleted products is often needed when reviewing old listings, fixing listing issues, or checking historical data. Earlier, searches for deleted products were limited and not always flexible.
 
@@ -30,7 +29,7 @@ reskin: true
 <h2>Easily Find Products with Missing Locations
 </h2>
 
-<p>![](/assets/images/blog/2025/11/image5-1024x651.png)</p>
+<p><img src="/assets/images/blog/2025/11/image5-1024x651.png" alt="" /></p>
 
  Products without assigned locations can slow down picking, packing, and inventory management, especially when order volume increases.
 
@@ -47,7 +46,7 @@ reskin: true
 <h2>AI-Powered Description Shortening for Marketplace Listings
 </h2>
 
-<p>![](/assets/images/blog/2025/12/image3-1024x609.png)</p>
+<p><img src="/assets/images/blog/2025/12/image3-1024x609.png" alt="" /></p>
 
  Marketplace character limits often force sellers to manually edit long product descriptions, which can be time-consuming and inconsistent.
 
@@ -64,7 +63,7 @@ reskin: true
 <h2>Set Default Channels During Pickset Creation
 </h2>
 
-<p>![](/assets/images/blog/2025/12/image5-1024x546.png)</p>
+<p><img src="/assets/images/blog/2025/12/image5-1024x546.png" alt="" /></p>
 
  Selecting the same channels every time you create a pickset adds unnecessary repetition to order processing.
 
@@ -81,7 +80,7 @@ reskin: true
 <h2>Bulk Assign Shipping Service by Carrier
 </h2>
 
-<p>![](/assets/images/blog/2025/12/image1-1024x543.png)</p>
+<p><img src="/assets/images/blog/2025/12/image1-1024x543.png" alt="" /></p>
 
  Managing shipping services one order at a time can slow down fulfillment during busy periods.
 

@@ -6,8 +6,7 @@ description: Learn how generative AI helps ecommerce businesses increase sales t
 reskin: true
 ---
 
-![](/assets/images/blog/2026/03/image2-2.png)
-
+<p><img src="/assets/images/blog/2026/03/image2-2.png" alt="" /></p>
  <i>How to boost e-commerce sales with generative AI</i> is top of mind for many online sellers right now, and for good reason. From creating better product content in less time to delivering more personalized shopping experiences, it gives ecommerce businesses a smarter way to increase conversions, save time, and grow without adding more complexity.
 
 <p><b>Did You Know? </b><i>According to </i><a href="https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier?hctky=9715496&hdpid=adf0b84c-70f3-4eb7-985b-6540ee649c74&hlkid=13ae1fd5d4c84f24885bc303be5e0efc&stcr=C9A75624B81C4A47AB66FFA090CEB42B&ut"><i>McKinsey,</i></a><i> generative AI could add between $2.6 trillion and $4.4 trillion in annual economic value, with marketing, sales, and customer operations among the biggest beneficiaries </i>
@@ -166,5 +165,5 @@ reskin: true
 <h5>Don't let operational complexity limit growth.
 </h5>
 
-<p><a style="color: #ffffff;" href="https://app.sellerchamp.com/users/sign_up?_gl=1*bl5lwv*_gcl_au*NjcxNjA4MzIwLjE3NzU3ODgxNjI."><i>Request a SellerChamp demo today </i></a><i>to see how smarter automation, centralized inventory management, and multichannel selling can help your business scale faster and sell more. </i>
+<p><a href="https://app.sellerchamp.com/users/sign_up?_gl=1*bl5lwv*_gcl_au*NjcxNjA4MzIwLjE3NzU3ODgxNjI."><i>Request a SellerChamp demo today </i></a><i>to see how smarter automation, centralized inventory management, and multichannel selling can help your business scale faster and sell more. </i>
 </p>

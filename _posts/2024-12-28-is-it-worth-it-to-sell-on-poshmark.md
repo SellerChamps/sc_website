@@ -6,8 +6,7 @@ description: Is it worth it to sell on Poshmark? Discover insider tips, key bene
 reskin: true
 ---
 
-![](/assets/images/blog/2024/12/image3-1024x538.png)
-
+<p><img src="/assets/images/blog/2024/12/image3-1024x538.png" alt="" /></p>
  <b>Is it worth it to sell on Poshmark?</b>
 <a href="https://poshmark.com/">Poshmark</a> is a popular platform for selling clothing, shoes, accessories, and even home goods. Whether you’re looking to start a side hustle or grow your small business, Poshmark offers an easy way to reach millions of buyers<i>.</i> But, is it really a profitable choice? Let’s take a closer look in this comprehensive guide.
 
@@ -37,7 +36,7 @@ reskin: true
 <h3>2. Shipping on Poshmark
 </h3>
 
-<p>![](/assets/images/blog/2025/01/logistics-freight-management-storage-supply-concept-scaled-e1736940067217-1024x683.jpg)</p>
+<p><img src="/assets/images/blog/2025/01/logistics-freight-management-storage-supply-concept-scaled-e1736940067217-1024x683.jpg" alt="" /></p>
 
  Shipping on Poshmark is simple. The<i> buyer pays for shipping,</i> which is automatically added to the price of the item. For items over $25, Poshmark offers a discounted shipping rate of $4.99. You won’t need to deal with packaging or shipping labels. Poshmark provides everything you need. This makes selling on the platform a lot easier, especially for beginners.
 
@@ -92,7 +91,7 @@ reskin: true
 <h3>6. Price Competitively
 </h3>
 
-<p>![](/assets/images/blog/2025/01/image9-1024x538.png)</p>
+<p><img src="/assets/images/blog/2025/01/image9-1024x538.png" alt="" /></p>
 
  Pricing is one of the most important aspects of selling online. If you price your items too high, buyers may look elsewhere. On the other hand, if you price too low, you may not make enough profit. Research similar items to see what others are charging and price accordingly. Offering <i>occasional discounts or bundle deals </i>can also help attract more buyers.
 

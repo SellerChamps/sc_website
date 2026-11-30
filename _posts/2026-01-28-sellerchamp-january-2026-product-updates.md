@@ -6,14 +6,13 @@ description: SellerChamp January 2026 updates include UPC search, Shopify and mu
 reskin: true
 ---
 
-![](/assets/images/blog/2026/01/IMG_9655-1024x962.webp)
-
+<p><img src="/assets/images/blog/2026/01/IMG_9655-1024x962.webp" alt="" /></p>
  January brings a fresh start and some exciting updates to SellerChamp. This month, we focused on improving workflows, making marketplace connections smoother, and adding features based on your feedback. These updates are designed to save you time, reduce manual work, and make managing your listings easier. Here’s what’s new this month and why it matters.
 
 <h2>Find Deleted Products Faster with UPC Search
 </h2>
 
-<p>![](/assets/images/blog/2025/12/image4-1024x689.png)</p>
+<p><img src="/assets/images/blog/2025/12/image4-1024x689.png" alt="" /></p>
 
  Sometimes you need to find deleted products when reviewing old listings or fixing issues. Earlier, searches on the Products page were limited to SKU only.
 
@@ -30,7 +29,7 @@ reskin: true
 <h2>Shopify Categories & Metafields Support
 </h2>
 
-<p>![](/assets/images/blog/2026/01/image5-1024x506.png)</p>
+<p><img src="/assets/images/blog/2026/01/image5-1024x506.png" alt="" /></p>
 
  Keeping your Shopify listings organized is key for smooth catalog management.
 
@@ -47,7 +46,7 @@ reskin: true
 <h2>Multi-Brand Search on the Products Page
 </h2>
 
-<p>![](/assets/images/blog/2026/01/image6-1024x482.png)</p>
+<p><img src="/assets/images/blog/2026/01/image6-1024x482.png" alt="" /></p>
 
  Filtering products one brand at a time can take a lot of time for large catalogs.
 
@@ -64,7 +63,7 @@ reskin: true
 <h2>Walmart Locations Sync Now Smoother
 </h2>
 
-<p>![](/assets/images/blog/2026/01/image4-1024x545.png)</p>
+<p><img src="/assets/images/blog/2026/01/image4-1024x545.png" alt="" /></p>
 
  Managing inventory across multiple Walmart locations can be tricky without smooth syncing.
 
@@ -81,7 +80,7 @@ reskin: true
 <h2>eBay Coupon Discounts on Orders
 </h2>
 
-<p>![](/assets/images/blog/2026/01/image1-1024x660.png)</p>
+<p><img src="/assets/images/blog/2026/01/image1-1024x660.png" alt="" /></p>
 
  Coupon discounts can sometimes make revenue tracking unclear.
 
@@ -98,7 +97,7 @@ reskin: true
 <h2>Shopify Archived Products Support
 </h2>
 
-<p>![](/assets/images/blog/2026/01/image3-1024x720.png)</p>
+<p><img src="/assets/images/blog/2026/01/image3-1024x720.png" alt="" /></p>
 
  Archived products may still be important, but were harder to track or include before.
 

@@ -6,14 +6,13 @@ description: Smarter imports, faster listings, better inventory control, and FBA
 reskin: true
 ---
 
-![](/assets/images/blog/2025/09/August-product-update-1024x963.webp)
-
+<p><img src="/assets/images/blog/2025/09/August-product-update-1024x963.webp" alt="" /></p>
  We know selling online can get messy, lots of listings, stock to track, and orders to ship. This month, we made SellerChamp <b>faster, smarter, and easier</b> to use. From cleaner batch uploads to better stock visibility and simpler error tracking, these updates save you time and keep your listings running smoothly. Here’s what’s new and why it matters:
 
 <h2>Top Feature
 </h2>
 
-<p>![](/assets/images/blog/2025/09/Top-feature-1024x573.webp)</p>
+<p><img src="/assets/images/blog/2025/09/Top-feature-1024x573.webp" alt="" /></p>
 
 <h3>Smarter Batch Submissions
 </h3>
@@ -28,7 +27,7 @@ reskin: true
 <h3>1. Picklist Upgrade: More Stock Visibility
 </h3>
 
-<p>![](/assets/images/blog/2025/09/image8-1024x549.png)</p>
+<p><img src="/assets/images/blog/2025/09/image8-1024x549.png" alt="" /></p>
 
  See exactly what’s available, right where you need it. <b>What’s New:</b>
 <br> Picklists now include <b>Qty on Hand</b> (Qty Available + Awaiting Pick) and <b>Location Qty on Hand</b>. <b>Why It Matters:</b>
@@ -37,7 +36,7 @@ reskin: true
 <h3>2. Refreshed Purchase Order Batches
 </h3>
 
-<p>![](/assets/images/blog/2025/09/image2-1024x534.png)</p>
+<p><img src="/assets/images/blog/2025/09/image2-1024x534.png" alt="" /></p>
 
  Track your POs faster and easier. <b>What’s New:</b>
 <br> The UI now organizes PO batches as <b>In Stock</b>, <b>Incoming</b>, and <b>Total Ordered</b> for clear, at-a-glance tracking. <b>Why It Matters:</b>
@@ -46,7 +45,7 @@ reskin: true
 <h3>3. Upload Files into Auto Feeds
 </h3>
 
-<p>![](/assets/images/blog/2025/09/image3-1024x519.png)</p>
+<p><img src="/assets/images/blog/2025/09/image3-1024x519.png" alt="" /></p>
 
  Bring your supplier files straight into SellerChamp. <b>What’s New:</b>
 <br> Along with API and FTP, you can now <b>upload files directly</b> whenever you run an Auto Feed. <b>Why It Matters:</b>
@@ -55,7 +54,7 @@ reskin: true
 <h3>4. Category-Specific CSV Templates for Amazon
 </h3>
 
-<p>![](/assets/images/blog/2025/09/image5-1024x581.png)</p>
+<p><img src="/assets/images/blog/2025/09/image5-1024x581.png" alt="" /></p>
 
  Bulk updates without the guesswork. <b>What’s New:</b>
 <br> Amazon now supports <b>category-specific CSV templates</b>, pre-filled with required item specifics. A feature already available for eBay. <b>Why It Matters:</b>
@@ -64,7 +63,7 @@ reskin: true
 <h3>5. Smarter Description Handling
 </h3>
 
-<p>![](/assets/images/blog/2025/09/image7-1024x677.png)</p>
+<p><img src="/assets/images/blog/2025/09/image7-1024x677.png" alt="" /></p>
 
  Stay compliant without extra work. <b>What’s New:</b>
 <br> Set rules for marketplace character limits:
@@ -79,7 +78,7 @@ reskin: true
 <h3>6. Easier Error Tracking in Listings
 </h3>
 
-<p>![](/assets/images/blog/2025/09/image6-1024x740.png)</p>
+<p><img src="/assets/images/blog/2025/09/image6-1024x740.png" alt="" /></p>
 
  Spot and fix problems faster. <b>What’s New:</b>
 <bR> Download filtered reports of all listings with errors directly from the <b>Search All Listings</b> page. <b>Why It Matters:</b>

@@ -6,8 +6,7 @@ description: "Check out SellerChamp's latest updates, improved FBA workflow, def
 reskin: true
 ---
 
-![](/assets/images/blog/2025/02/Product-update-january-1024x962.png)
-
+<p><img src="/assets/images/blog/2025/02/Product-update-january-1024x962.png" alt="" /></p>
  Happy New Year! We’ve been working on new updates to make SellerChamp even better. This month, we’re introducing features to help you save time, streamline workflows, and manage your business more efficiently. Here’s what’s new:
 
 <h2>Top Update: Enhanced Amazon FBA Workflow
@@ -29,7 +28,7 @@ reskin: true
 <h2>Set a Default “Ship From” Address
 </h2>
 
-<p>![](/assets/images/blog/2025/02/image2-1024x668.png)</p>
+<p><img src="/assets/images/blog/2025/02/image2-1024x668.png" alt="" /></p>
 
  We’ve added a new feature to make shipping even easier. You can now:
 
@@ -41,7 +40,7 @@ reskin: true
 <h2>New User Permissions
 </h2>
 
-<p>![](/assets/images/blog/2025/02/image1-1024x814.png)</p>
+<p><img src="/assets/images/blog/2025/02/image1-1024x814.png" alt="" /></p>
 
  Managing your team just got easier. With this update, you can now:
 
@@ -53,7 +52,7 @@ reskin: true
 <h2>Easier Walmart Listing Tracking
 </h2>
 
-<p>![](/assets/images/blog/2025/02/image3-1024x523.png)</p>
+<p><img src="/assets/images/blog/2025/02/image3-1024x523.png" alt="" /></p>
 
  We’ve improved your ability to track Walmart listings. With this update, you can now:
 

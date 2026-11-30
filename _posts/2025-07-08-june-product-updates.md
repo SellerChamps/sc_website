@@ -6,8 +6,7 @@ description: Smarter imports, faster listings, better inventory control, and FBA
 reskin: true
 ---
 
-![](/assets/images/blog/2025/07/IMG_5526-1024x962.jpeg)
-
+<p><img src="/assets/images/blog/2025/07/IMG_5526-1024x962.jpeg" alt="" /></p>
  Let’s skip the fluff. This month, we’re delivering major upgrades that speed up your workflow, protect your data, and give you more control across your entire operation. These aren’t just new features. They’re real solutions to the friction points that slow sellers down. Whether you’re scaling across Amazon, eBay, Walmart, or beyond, this update is built to help you move faster, stay leaner, and win more often. Here’s what’s new and why it matters.
 
 <h2>Top Feature
@@ -16,7 +15,7 @@ reskin: true
 <h3>Smarter Batch Scanning Now Lets You Skip Specific Fields
 </h3>
 
-<p>![](/assets/images/blog/2025/07/image5-1024x815.png)</p>
+<p><img src="/assets/images/blog/2025/07/image5-1024x815.png" alt="" /></p>
 
  Protect your custom product data while importing in bulk. <b>What’s New:<br></b><b>
 </b> When you toggle off “Import Full Product Data,” you’ll now see a new option, “Skip Attributes for Import.” This lets you choose which fields (like Title, Brand, or Description) SellerChamp should leave untouched during batch scanning. <b>Why It Matters:</b><b><br>
@@ -28,7 +27,7 @@ reskin: true
 <h3>Days of Supply Filtering for Sharper Inventory Moves
 </h3>
 
-<p>![](/assets/images/blog/2025/07/image4-1024x733.png)</p>
+<p><img src="/assets/images/blog/2025/07/image4-1024x733.png" alt="" /></p>
 
  See how long your stock will last, and act before it’s too late. <b>What’s New:</b><br><b>
 </b> You can now filter by <b>Days of Supply</b> directly from the Manage Products page, and see supply duration at the product level within the Edit Product modal. <b>Why It Matters:</b><br><b>
@@ -37,7 +36,7 @@ reskin: true
 <h3>Amazon Templates for Faster, Consistent Listings
 </h3>
 
-<p>![](/assets/images/blog/2025/07/image6-1024x735.png)</p>
+<p><img src="/assets/images/blog/2025/07/image6-1024x735.png" alt="" /></p>
 
  Skip the copy-paste chaos when listing similar products. <b>What’s New:</b><BR><b>
 </b> You can now create and reuse <b>Amazon Templates</b> for the Product Types you frequently list. These templates store pre-filled attribute values so you can instantly apply them to new SKUs. <b>Why It Matters:</b><BR><b>
@@ -46,7 +45,7 @@ reskin: true
 <h3>Set Default Item & Shipping Weights Per Batch
 </h3>
 
-<p>![](/assets/images/blog/2025/07/image3-1024x744.png)</p>
+<p><img src="/assets/images/blog/2025/07/image3-1024x744.png" alt="" /></p>
 
  Standard products? Set it once and move fast. <b>What’s New:</b><br><b>
 </b> You can now define a <b>default item weight and shipping weight</b> at the batch level. Every new product added or scanned into that batch will inherit those values automatically. <b>Why It Matters:</b><br><b>
@@ -55,7 +54,7 @@ reskin: true
 <h3>Deliver By Dates for Amazon Orders
 </h3>
 
-<p>![](/assets/images/blog/2025/07/image2-1024x764.png)</p>
+<p><img src="/assets/images/blog/2025/07/image2-1024x764.png" alt="" /></p>
 
  Prioritize fulfillment with full visibility on deadlines. <b>What’s New:</b><b><br>
 </b> You’ll now see the <b>Deliver By</b> date for Amazon orders right on the Orders page. <b>Why It Matters:</b><br><b>
@@ -64,7 +63,7 @@ reskin: true
 <h3>Cancel Amazon Orders Inside SellerChamp
 </h3>
 
-<p>![](/assets/images/blog/2025/07/image1-1024x585.png)</p>
+<p><img src="/assets/images/blog/2025/07/image1-1024x585.png" alt="" /></p>
 
  Cancel Amazon orders without ever leaving your dashboard. <b>What’s New:</b><b><br>
 </b> You can now cancel Amazon orders directly from the SellerChamp Orders page. No Seller Central login is required. <b>Why It Matters:</b><b><br>

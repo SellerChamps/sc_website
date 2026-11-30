@@ -6,8 +6,7 @@ description: "Discover December updates: faster Amazon FBA, smarter permissions,
 reskin: true
 ---
 
-![](/assets/images/blog/2025/05/december-product-update-1024x962.webp)
-
+<p><img src="/assets/images/blog/2025/05/december-product-update-1024x962.webp" alt="" /></p>
  Happy New Year! As we kick off 2025, we’re excited to share the highlights of December’s updates. Our team has been working hard to bring you tools and features that make managing your business simpler and more efficient. Let’s take a quick look at what’s new and how it can help you achieve your goals this year!
 
 <h2>Top Update: Enhanced Amazon FBA Workflow
@@ -27,7 +26,7 @@ reskin: true
 <h3>Update 1. Smarter User Permissions
 </h3>
 
-<p>![](/assets/images/blog/2025/05/image4-1-1024x814.png)</p>
+<p><img src="/assets/images/blog/2025/05/image4-1-1024x814.png" alt="" /></p>
 
  Take control of team access with our upgraded User Permissions feature.
 
@@ -39,7 +38,7 @@ reskin: true
 <h3>Update 2. Easier Walmart Shipping Templates
 </h3>
 
-<p>![](/assets/images/blog/2025/05/image2-1-1024x491.png)</p>
+<p><img src="/assets/images/blog/2025/05/image2-1-1024x491.png" alt="" /></p>
 
  Simplify your Walmart shipping settings with this handy new feature!
 
@@ -52,7 +51,7 @@ reskin: true
 <h3>Update 3. Save on Shipping Label Fees
 </h3>
 
-<p>![](/assets/images/blog/2025/05/image1-1-1024x473.png)</p>
+<p><img src="/assets/images/blog/2025/05/image1-1-1024x473.png" alt="" /></p>
 
  No one likes extra fees, right? That’s why we’ve added a new payment option for shipping labels!
 
@@ -64,7 +63,7 @@ reskin: true
 <h3>Update 4. Multi-Piece Shipments Made Easy
 </h3>
 
-<p>![](/assets/images/blog/2025/05/image3.gif)</p>
+<p><img src="/assets/images/blog/2025/05/image3.gif" alt="" /></p>
 
  Handle larger orders with ease!
 

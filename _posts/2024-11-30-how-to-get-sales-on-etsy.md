@@ -6,8 +6,7 @@ description: From ranking listings to retaining customers. Use these 8 strategie
 reskin: true
 ---
 
-![](/assets/images/blog/2024/12/image5-1024x538.png)
-
+<p><img src="/assets/images/blog/2024/12/image5-1024x538.png" alt="" /></p>
  Etsy’s <b>9 million active sellers</b> make ranking on the platform quite difficult. From implementing SEO to understanding data analytics, getting sales on Etsy is not an easy task. In this guide, we have detailed 8 strategies with specific actionable steps to help you get more sales on Etsy.
 
 <h2>1. Rank with Etsy SEO
@@ -41,7 +40,7 @@ reskin: true
 <h2>2. Promote with Etsy Ads
 </h2>
 
-<p>![](/assets/images/blog/2024/11/image3-3-1024x538.png)</p>
+<p><img src="/assets/images/blog/2024/11/image3-3-1024x538.png" alt="" /></p>
 
  With over <a href="https://investors.etsy.com/overview/key-figures/default.aspx">9 million sellers</a>, paid ads can seem like a total shot in the dark. However, Etsy offers an easy way to promote; this is via <b>targeted customers</b>. For these ads, Etsy only charges you if/when a customer clicks on your listing. Additionally, there is an option to <b>define a daily budget</b> too. <b>Actionable Tips</b>
 
@@ -72,7 +71,7 @@ reskin: true
 <h2>4. Offer Free Shipping
 </h2>
 
-<p>![](/assets/images/blog/2024/11/image2-4-1024x538.png)</p>
+<p><img src="/assets/images/blog/2024/11/image2-4-1024x538.png" alt="" /></p>
 
  Over 60% shoppers say that they <a href="https://www.shopify.com/blog/free-shipping-and-conversion">won’t buy</a> from a retailer who doesn’t offer free shipping. <a href="https://www.statista.com/statistics/1471891/consumers-expecting-increase-free-delivery-relevance-online-shopping/">Free shipping</a> is expected by most consumers today, and even when it’s not, it’s still a major factor driving purchasing choices.<a href="https://www.statista.com/statistics/1471891/consumers-expecting-increase-free-delivery-relevance-online-shopping/">
 </a> Whether you’re a new seller or an old one, offering free shipping will get you more Etsy sales. It will also reduce your cart abandonment rates and improve your profit margins and business memorability. <b>Actionable Tips</b>
@@ -133,7 +132,7 @@ reskin: true
 <h2>8. Keep Customers Coming Back
 </h2>
 
-<p>![](/assets/images/blog/2024/11/image4-2-1024x538.png)</p>
+<p><img src="/assets/images/blog/2024/11/image4-2-1024x538.png" alt="" /></p>
 
  Repeat customers spend about <a href="https://www.business.com/articles/returning-customers-spend-67-more-than-new-customers-keep-your-customers-coming-back-with-a-recurring-revenue-sales-model/">67% more </a>than new customers, and it is common knowledge that retaining current customers is easier than finding new ones. These customers not only bring you repeated sales but also leave <b>positive reviews and boost credibility.</b> Etsy’s <a href="https://www.contimod.com/etsy-statistics/">40.1% customer retention rate</a> is a positive sign, signifying a trend of repeat buying. Thus, to capitalize on it, you just have to sell good products and be efficient with order processing and customer service to <b> build customer loyalty.</b>
 <b>Actionable Tips</b>

@@ -6,8 +6,7 @@ description: Explore SellerChamp’s August 2026 updates, including smarter supp
 reskin: true
 ---
 
-![](/assets/images/blog/2026/08/Product-update-august-1024x963.webp)
-
+<p><img src="/assets/images/blog/2026/08/Product-update-august-1024x963.webp" alt="" /></p>
 SellerChamp’s August updates focus on one goal: <b>helping sellers automate more while maintaining control.</b>
 
 This month brings smarter supplier selection, stronger pricing safeguards, flexible fulfillment controls, and improvements across listings, catalogs, repricing, and orders.
@@ -20,7 +19,7 @@ Here’s what’s new.
 <h3>Multiple Suppliers, One Winner
 </h3>
 
-<p>![](/assets/images/blog/2026/08/image1-1-1024x565.png)</p>
+<p><img src="/assets/images/blog/2026/08/image1-1-1024x565.png" alt="" /></p>
 
 SellerChamp can now automatically choose the best in-stock supplier when the same product is available through multiple supplier feeds.
 
@@ -271,7 +270,7 @@ CSV-provided brand and feature data is now preserved when Amazon Populate fills 
 <h2>Supported Channels
 </h2>
 
-<p>![](/assets/images/blog/2026/07/image1.png)</p>
+<p><img src="/assets/images/blog/2026/07/image1.png" alt="" /></p>
 
 <h2>Final Thoughts
 </h2>
@@ -287,6 +286,5 @@ CSV-provided brand and feature data is now preserved when Amazon Populate fills 
 {% include post-demo-banner.html href=demo_href %}
 </div>
 
-![](/assets/images/blog/2024/08/image2-4-300x202.png)
-
+<p><img src="/assets/images/blog/2024/08/image2-4-300x202.png" alt="" /></p>
  Azmi
