@@ -8,6 +8,11 @@ eyebrow: Blog
 hero_title: Inventory & Fulfillment
 hero_sub: Stock sync, shipping, 3PLs, and warehouse workflows that scale.
 blog_section_id: inventory-fulfillment
+redirect_from:
+  # 4XX fix (2026-12-01): old WordPress-era tag/category URLs, still crawled by Google
+  - /blog/tag/inventory-management/
+  - /blog/category/inventory-management/
+  - /blog/category/inventory-management/page/2/
 ---
 
 {% include blog-section-archive.html %}
