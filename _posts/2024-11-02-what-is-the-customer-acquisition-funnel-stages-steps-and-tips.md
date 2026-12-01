@@ -4,6 +4,37 @@ date: 2024-11-02 12:00:00 +0000
 permalink: /blog/what-is-the-customer-acquisition-funnel-stages-steps-and-tips/
 description: A clear breakdown of all 5 funnel stages, awareness to retention, with the exact tactics to use at each one to convert more browsers into buyers.
 reskin: true
+redirect_from:
+  # 4XX fix (2026-12-01): old WordPress-era URLs still crawled by Google —
+  # broken blog archives and the post's dated permalink pattern. 301s generated
+  # by jekyll-redirect-from at build time.
+  - /blog/2024-11-02-what-is-the-customer-acquisition-funnel-stages-steps-and-tips/
+  - /blog/author/nizar/
+  - /blog/author/nizar/page/2/
+  - /blog/author/nizar/page/4/
+  - /blog/author/azmi/
+  - /blog/author/azmi/page/3/
+  - /blog/author/azmi/page/7/
+  - /blog/author/azmi/page/8/
+  - /blog/author/simran/page/4/
+  - /blog/author/simran/page/5/
+  - /blog/author/recacril/
+  - /blog/tag/ecommerce-growth-expansion/
+  - /blog/tag/tutorials/
+  - /blog/tag/inventory-management/
+  - /blog/tag/increasing-sales/
+  - /blog/tag/ecommerce-tips/
+  - /blog/tag/sell-on-etsy/
+  - /blog/category/2026/
+  - /blog/category/2026/page/2/
+  - /blog/category/ecommerce-tips/
+  - /blog/category/ecommerce-operations/
+  - /blog/category/inventory-management/
+  - /blog/category/inventory-management/page/2/
+  - /blog/category/sellerchamp-news/news/
+  - /blog/category/product-updates/
+  - /blog/page/8/
+  - /blog/page/9/
 ---
 
 <p><img src="/assets/images/blog/2024/10/image1-1.png" alt="" /></p>
