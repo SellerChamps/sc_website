@@ -5,7 +5,7 @@
   var events = ['scroll', 'click', 'touchstart', 'keydown'];
 
   function prefetchOrigins() {
-    ['https://www.googletagmanager.com', 'https://connect.facebook.net', 'https://r.wdfl.co', 'https://widget.intercom.io'].forEach(function (origin) {
+    ['https://www.googletagmanager.com', 'https://connect.facebook.net', 'https://widget.intercom.io'].forEach(function (origin) {
       var link = document.createElement('link');
       link.rel = 'dns-prefetch';
       link.href = origin;
@@ -25,20 +25,6 @@
       j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
       f.parentNode.insertBefore(j, f);
     })(window, document, 'script', 'dataLayer', '{{ site.tracking.gtm_id }}');
-    {% endif %}
-  }
-
-  function loadRewardful() {
-    {% if site.tracking.rewardful_id %}
-    (function (w, r) {
-      w._rwq = r;
-      w[r] = w[r] || function () { (w[r].q = w[r].q || []).push(arguments); };
-    })(window, 'rewardful');
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://r.wdfl.co/rw.js';
-    s.setAttribute('data-rewardful', '{{ site.tracking.rewardful_id }}');
-    document.head.appendChild(s);
     {% endif %}
   }
 
@@ -100,7 +86,6 @@
     loaded = true;
     prefetchOrigins();
     loadGtm();
-    loadRewardful();
     loadFacebook();
     loadIntercom();
   }

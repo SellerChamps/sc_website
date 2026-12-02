@@ -1,0 +1,7 @@
+{% comment %}
+  LinkJolt affiliate tracking. Public merchant id, safe to ship.
+  Loaded in <head> on every page (not deferred) so an affiliate click
+  (?tc=...&aff=...) is saved on landing, even if the visitor leaves fast.
+  The sign-up and checkout side lives in the app (app.sellerchamp.com).
+{% endcomment %}
+<script src="https://www.linkjolt.io/api/tracking.js?id={{ site.tracking.linkjolt_id }}" async></script>

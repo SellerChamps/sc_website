@@ -40,6 +40,7 @@
   {% if page.faq_schema and page.url != '/' and page.url != '/faq/' %}{% include json-ld-faq.html %}{% endif %}
   {% include json-ld-software-page.html %}
   {% include heycatch.html %}
+  {% include linkjolt.html %}
 </head>
 <body class="site-body{% if page.body_class %} {{ page.body_class }}{% endif %}">
   {% include tracking-body.html %}
