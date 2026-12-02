@@ -1,5 +1,6 @@
 ---
 permalink: /freedemo/
-redirect_to: https://app.sellerchamp.com/leads/new
+layout: redirect
+target: https://app.sellerchamp.com/leads/new
 sitemap: false
 ---

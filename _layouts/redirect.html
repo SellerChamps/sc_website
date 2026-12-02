@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <meta charset="utf-8">
+  <title>Redirecting&hellip;</title>
+  <link rel="canonical" href="{{ page.target }}">
+  <meta name="robots" content="noindex">
+  <script>
+    // Keep query string (UTMs, gclid, etc.) and hash when forwarding.
+    location.replace({{ page.target | jsonify }} + location.search + location.hash);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url={{ page.target }}"></noscript>
+  <h1>Redirecting&hellip;</h1>
+  <a href="{{ page.target }}">Click here if you are not redirected.</a>
+</html>

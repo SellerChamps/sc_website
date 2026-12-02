@@ -1,5 +1,6 @@
 ---
 permalink: /manifests/
-redirect_to: https://app.sellerchamp.com/manifests
+layout: redirect
+target: https://app.sellerchamp.com/manifests
 sitemap: false
 ---
