@@ -18,7 +18,7 @@ app:
   leads:   "https://app.sellerchamp.com/leads/new"
 
 # LinkJolt affiliate sign-up page. Empty hides the footer link.
-affiliate_signup_url: "https://www.linkjolt.io/programs/sellerchamp"
+affiliate_signup_url: "https://sellerchamp.linkjolt.io"
 
 # Marketing / analytics (matches live sellerchamp.com)
 tracking:
