@@ -17,9 +17,8 @@ app:
   signup:  "https://app.sellerchamp.com/users/sign_up?scenario=lister_trial"
   leads:   "https://app.sellerchamp.com/leads/new"
 
-# LinkJolt affiliate sign-up page. Paste the URL from LinkJolt (Campaigns) to show
-# the "Affiliate Program" link in the footer. Empty hides the link.
-affiliate_signup_url: ""
+# LinkJolt affiliate sign-up page. Empty hides the footer link.
+affiliate_signup_url: "https://www.linkjolt.io/programs/sellerchamp"
 
 # Marketing / analytics (matches live sellerchamp.com)
 tracking:
