@@ -1,6 +1,19 @@
-{%- assign page_url = page.url | replace: '/blog/', '/blog' | replace: '/integrations/', '/integrations/' -%}
+{%- comment -%}
+  Page <title> resolution order:
+  1. Per-page override in _data/meta_titles.yml (keyed by URL path, no trailing slash)
+  2. page.search_title from front matter
+  3. page.title from front matter
+  4. Site title alone
+{%- endcomment -%}
+{%- assign page_url = '' -%}
+{%- assign url_parts = page.url | split: '/' -%}
+{%- for part in url_parts -%}
+{%- if part != '' -%}
+{%- capture page_url -%}{{ page_url }}/{{ part }}{%- endcapture -%}
+{%- endif -%}
+{%- endfor -%}
 {%- assign override = site.data.meta_titles[page_url] -%}
-{%- if override.search_title -%}
+{%- if override and override.search_title -%}
 {{ override.search_title }} | {{ site.title }}
 {%- elsif page.search_title -%}
 {{ page.search_title }} | {{ site.title }}
