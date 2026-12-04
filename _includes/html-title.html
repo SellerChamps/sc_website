@@ -1,4 +1,8 @@
-{%- if page.search_title -%}
+{%- assign page_url = page.url | replace: '/blog/', '/blog' | replace: '/integrations/', '/integrations/' -%}
+{%- assign override = site.data.meta_titles[page_url] -%}
+{%- if override.search_title -%}
+{{ override.search_title }} | {{ site.title }}
+{%- elsif page.search_title -%}
 {{ page.search_title }} | {{ site.title }}
 {%- elsif page.title -%}
 {{ page.title }} | {{ site.title }}
