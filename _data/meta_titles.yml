@@ -1,0 +1,299 @@
+# Per-page SEO title overrides.
+#
+# The html-title include already prefers page.search_title over page.title.
+# This data file adds an override layer keyed by page URL path, so titles can
+# be tuned (e.g. capped at ~60 characters) without editing 150+ page files.
+#
+# Keys are Jekyll page.url values (path WITHOUT trailing slash, no fragment).
+# A slug mapping to null means: page is fine as-is, do not override.
+
+"":
+  search_title: "Multichannel Listing, Inventory & Order Management"
+/integrations/shopping-carts/shopify:
+  search_title: "Shopify Integration for Multichannel Sellers"
+/integrations/market-places/ebay:
+  search_title: "eBay Integration: Bulk Listing & Inventory Sync"
+/integrations/market-places/ebay-lister:
+  search_title: "eBay Lister Tool: Bulk Create & Manage Listings"
+/integrations/market-places/etsy:
+  search_title: "Etsy Integration for Multichannel Etsy Sellers"
+/integrations/market-places/fruugo:
+  search_title: "Fruugo Integration for Multichannel Sellers"
+/integrations/market-places/sell-on-walmart:
+  search_title: "Walmart Marketplace Listing Software"
+/integrations/market-places/valore:
+  search_title: "Valore Integration for Textbook Sellers"
+/integrations/market-places/sell-on-poshmark:
+  search_title: "Sell on Poshmark with Multichannel Sync"
+/integrations/market-places/temu:
+  search_title: "Temu Integration for Multichannel Sellers"
+/integrations/market-places/shein:
+  search_title: "SHEIN Integration for Multichannel Sellers"
+/integrations/market-places/tiktok-shop:
+  search_title: "TikTok Shop Integration for Multichannel Sellers"
+/integrations/market-places/newegg:
+  search_title: "Newegg Integration for Multichannel Sellers"
+/integrations/market-places/overstock:
+  search_title: "Overstock Integration for Multichannel Sellers"
+/integrations/market-places/bonanza:
+  search_title: "Bonanza Integration for Multichannel Sellers"
+/integrations/market-places/best-buy:
+  search_title: "Best Buy Marketplace Integration"
+/integrations/market-places/google-shopping:
+  search_title: "Google Shopping Integration & Product Feed"
+/integrations/market-places/macys:
+  search_title: "Macy's Marketplace Integration"
+/integrations/market-places/amazon-seller-software:
+  search_title: "Amazon Seller Software for Bulk Listing & Sync"
+/integrations/shopping-carts/bigcommerce:
+  search_title: "BigCommerce Integration for Multichannel"
+/integrations/shopping-carts/woocommerce:
+  search_title: "WooCommerce Integration for Multichannel"
+/integrations/service-integrations/walmart-wfs:
+  search_title: "Walmart WFS Integration"
+/integrations/service-integrations/shiprush:
+  search_title: "ShipRush Integration"
+/integrations/service-integrations/quickbooks:
+  search_title: "QuickBooks Integration for Ecommerce"
+/integrations/service-integrations/shipstation:
+  search_title: "ShipStation Integration for Faster Pick & Pack"
+/integrations/service-integrations/amazon-fba:
+  search_title: "Amazon FBA Integration & Multichannel Fulfillment"
+/integrations/service-integrations/informed:
+  search_title: "Informed Integration for Accurate Repricing"
+/integrations/service-integrations/flexport:
+  search_title: "Flexport Integration & Fast Shipping Badges"
+/integrations:
+  search_title: "Marketplaces, Carts & Shipping Integrations"
+/features:
+  search_title: "Features: Listing, Inventory, Orders & Repricing"
+/ebay-bulk-listing-tools:
+  search_title: "eBay Bulk Listing Tools: Upload, Scan & Edit"
+/repricer-software:
+  search_title: "AI-Powered RePricer Software"
+/blog/:
+  search_title: "SellerChamp Blog: Ecommerce Tips & Updates"
+/blog/your-ebay-listings-are-getting-no-views-7-reasons-why-this-might-be-happening:
+  search_title: "No Views on eBay? 7 Reasons Why"
+/blog/writing-the-perfect-product-listing-key-elements-to-drive-sales:
+  search_title: "Writing the Perfect Product Listing"
+/blog/how-to-sell-on-ebay-step-by-step-beginners-guide:
+  search_title: "How to Sell on eBay: Beginner's Guide"
+/blog/how-to-optimize-for-serp-features-ecommerce:
+  search_title: "How to Optimize for SERP Features"
+/blog/etsy-marketing-done-right-the-comprehensive-guide-for-more-sales:
+  search_title: "Etsy Marketing Done Right: The Complete Guide"
+/blog/best-things-to-sell-on-ebay:
+  search_title: "Best Things to Sell on eBay (27 Picks)"
+/blog/top-10-e-commerce-payment-gateways-for-your-online-store-empower-your-business-with-secure-and-seamless-transactions:
+  search_title: "Top 10 E-commerce Payment Gateways"
+/blog/how-to-list-on-ebay-faster-6-tips-and-tricks-to-make-selling-easier:
+  search_title: "How to List on eBay Faster: 6 Tips"
+/blog/automated-inventory-management:
+  search_title: "Automated Inventory Management: 9 Tips"
+/blog/multi-channel-inventory-sync-system-a-boon-for-liquidators-and-retailers:
+  search_title: "Multi-Channel Inventory Sync: A Boon"
+/blog/how-to-sell-on-multiple-platform:
+  search_title: "How to Sell on Multiple Platforms"
+/blog/what-is-the-customer-acquisition-funnel-stages-steps-and-tips:
+  search_title: "Customer Acquisition Funnel: 5 Stages"
+/blog/product-listing-optimization:
+  search_title: "Product Listing Optimization Across Channels"
+/blog/ecommerce-site-search:
+  search_title: "Ecommerce Site Search: 17 Best Practices"
+/blog/boosting-sales-by-listing-multiple-items-on-ebay:
+  search_title: "Boosting Sales by Listing Multiple Items on eBay"
+/blog/ecommerce-process-automation-tools:
+  search_title: "E-Commerce Process Automation: How + Tools"
+/blog/covid-19-reshaped-ecommerce-industry:
+  search_title: "How COVID-19 Reshaped E-Commerce"
+/blog/sellerchamp-and-poshmark-integration-a-comprehensive-guide:
+  search_title: "SellerChamp + Poshmark Integration Guide"
+/blog/unlock-your-online-stores-potential-a-fun-guide-to-selling-on-multiple-channels:
+  search_title: "Selling on Multiple Channels: A Fun Guide"
+/blog/top-rated-online-selling-sites-2026:
+  search_title: "25 Best Online Selling Sites (2026)"
+/blog/new-amazon-selling-partner-api:
+  search_title: "Why the New Amazon SP-API Upgrade Matters"
+/blog/what-is-cycle-counting-in-inventory-management:
+  search_title: "What Is Cycle Counting in Inventory?"
+/blog/repricing-strategies-ecommerce-profitability:
+  search_title: "10 Repricing Strategies for Profitability"
+/blog/order-processing-definition-key-steps:
+  search_title: "What Is Order Processing? 6 Key Steps"
+/blog/how-to-find-top-selling-items:
+  search_title: "How to Find Top-Selling Items"
+/blog/automate-multi-channel-ecommerce-operations:
+  search_title: "How to Automate Multi-Channel Ecommerce"
+/blog/the-best-ebay-listing-tools-2020:
+  search_title: "Best eBay Listing Tools (6 Picks)"
+/blog/walmart-seo-mastering-keyword-optimization-for-top-rankings:
+  search_title: "Walmart SEO: Keyword Optimization"
+/blog/ebay-templates-with-sellerchamp-how-to-add-and-modify:
+  search_title: "eBay Templates: How to Add & Modify"
+/blog/what-is-multi-channel-fulfillment-and-how-does-it-work:
+  search_title: "What Is Multi-Channel Fulfillment?"
+/blog/discounted-online-shipping-label-sellerchamp:
+  search_title: "Discounted Online Shipping Labels"
+/blog/etsy-inventory-management:
+  search_title: "Etsy Inventory Management: Prevent Overselling"
+/blog/top-5-multi-channel-listing-tools-and-their-comparison:
+  search_title: "Top 5 Multi-Channel Listing Tools"
+/blog/shopify-product-listing-services:
+  search_title: "10 Best Shopify Product Listing Services"
+/blog/exciting-new-features-in-sellerchamps-mobile-app:
+  search_title: "What's New in the SellerChamp Mobile App"
+/blog/how-to-assign-upc-codes-for-new-marketplace-listings:
+  search_title: "How to Assign UPC Codes for Listings"
+/blog/effective-ebay-inventory-management-tips:
+  search_title: "10 eBay Inventory Management Tips"
+/blog/build-a-successful-online-business-in-2020-with-dropshipping:
+  search_title: "Build a Successful Dropshipping Business"
+/blog/how-to-list-in-bulk-on-ebay-four-digital-tools-to-boost-your-sales-through-bulk-listing:
+  search_title: "How to Bulk List on eBay: 4 Tools"
+/blog/how-to-bulk-list-on-ebay:
+  search_title: "How to Bulk List on eBay: Tips & Solutions"
+/blog/ecommerce-product-catalog-management-guide:
+  search_title: "Ecommerce Product Catalog Management"
+/blog/best-ecommerce-product-listing-services:
+  search_title: "Best Ecommerce Product Listing Services"
+/blog/ecommerce-marketing-strategies:
+  search_title: "Ecommerce Marketing Strategies for 2025"
+/blog/how-to-batch-print-packing-slips-for-multichannel-order-fulfillment:
+  search_title: "How to Batch Print Packing Slips"
+/blog/buying-liquidation-inventory-best-websites-and-platforms-to-choose-from:
+  search_title: "Where to Buy Liquidation Inventory"
+/blog/e-commerce-cost-optimization:
+  search_title: "10 Ecommerce Cost Optimization Tips"
+/blog/how-to-sell-on-newegg:
+  search_title: "How to Sell on Newegg: Step-by-Step"
+/blog/flipping-on-ebay:
+  search_title: "Flipping on eBay for Profit"
+/blog/how-to-prevent-fraudulent-returns-to-your-ecommerce-store:
+  search_title: "Preventing Fraudulent Ecommerce Returns"
+/blog/how-to-manage-split-shipments-across-multiple-marketplaces:
+  search_title: "Managing Split Shipments Across Marketplaces"
+/blog/automate-product-listings:
+  search_title: "How to Automate Product Listings"
+/blog/reasons-sellers-should-use-multi-channel-listing-tools:
+  search_title: "Why Use Multi-Channel Listing Tools"
+/blog/retail-arbitrage-with-amazon-fba-can-it-make-you-money:
+  search_title: "Retail Arbitrage with Amazon FBA"
+/blog/multichannel-vs-omnichannel-growth:
+  search_title: "Multichannel vs Omnichannel"
+/blog/shopify-vs-etsy-comparison:
+  search_title: "Shopify vs Etsy: Which Fits You?"
+/blog/how-to-sell-on-tiktok-shop-2:
+  search_title: "How to Sell on TikTok Shop"
+/blog/how-to-attract-online-customers:
+  search_title: "13 Ways to Attract Online Customers"
+/blog/top-tools-for-multi-channel-e-commerce:
+  search_title: "Top 5 Multi-Channel Ecommerce Tools"
+/blog/how-can-a-multi-listing-tool-help-your-business-scale-up-grow-faster:
+  search_title: "How a Multi-Listing Tool Helps You Scale"
+/blog/google-shopping-cost-guide:
+  search_title: "Google Shopping Cost Guide"
+/blog/selling-on-amazon-vs-ebay-what-will-get-you-to-6-figures-faster:
+  search_title: "Amazon vs eBay: Path to 6 Figures"
+/blog/temu-vs-aliexpress:
+  search_title: "Temu vs AliExpress for Sellers"
+/blog/ultimate-guide-to-sell-on-amazon:
+  search_title: "The Ultimate Guide to Selling on Amazon"
+/blog/top-10-amazon-seller-tools-to-accelerate-your-business-growth:
+  search_title: "Top 10 Amazon Seller Tools"
+/blog/etsy-inventory-management-software:
+  search_title: "Best Etsy Inventory Management Software"
+/blog/sellerchamp-vs-sellercloud:
+  search_title: "SellerChamp vs SellerCloud"
+/blog/how-to-win-the-buy-box:
+  search_title: "How to Win the Buy Box"
+/blog/ebay-account-suspended-heres-what-you-do-next-instead-of-panicking:
+  search_title: "eBay Account Suspended: What to Do Next"
+/blog/removing-ebay-duplicate-listing-step-by-step-procedure:
+  search_title: "Removing eBay Duplicate Listings"
+/blog/common-shipping-challenges-for-sellers-and-how-to-overcome-them:
+  search_title: "Shipping Challenges: How to Overcome Them"
+/blog/how-to-get-more-views-on-ebay:
+  search_title: "How to Get More Views on eBay"
+/blog/how-to-reconcile-marketplace-payouts-with-accounting-records:
+  search_title: "Reconciling Marketplace Payouts"
+/blog/ecommerce-growth-strategy:
+  search_title: "5 Proven Ecommerce Growth Strategies"
+/blog/how-to-get-sales-on-etsy:
+  search_title: "How to Get Sales on Etsy"
+/blog/surprising-things-sell-well-ebay:
+  search_title: "12 Surprising Things That Sell on eBay"
+/blog/challenges-to-starting-an-ebay-store-how-to-overcome-them:
+  search_title: "Starting an eBay Store: Challenges & Fixes"
+/blog/important-marketplace-stats-you-should-know-as-sellers:
+  search_title: "Marketplace Stats Sellers Should Know"
+/blog/how-to-sell-on-overstock-marketplace:
+  search_title: "How to Sell on Overstock"
+/blog/trending-products-to-sell-on-ecomemrce:
+  search_title: "35 Trending Products to Sell"
+/blog/how-to-handle-marketplace-policy-violations-and-listing-removals:
+  search_title: "Handling Policy Violations & Removals"
+/blog/how-to-manage-vendor-scorecards-for-multichannel-sellers:
+  search_title: "Managing Vendor Scorecards"
+/blog/how-to-boost-ecommerce-sales-with-generative-ai:
+  search_title: "Boosting Ecommerce Sales with AI"
+/blog/inventory-source-alternatives:
+  search_title: "Best Inventory Source Alternatives"
+/blog/e-commerce-conversion-rate-optimization-7-things-to-focus-on:
+  search_title: "Ecommerce CRO: 7 Things to Focus On"
+/blog/how-to-manage-ecommerce-inventory:
+  search_title: "How to Manage Ecommerce Inventory"
+/blog/how-to-build-a-successful-dropshipping-business:
+  search_title: "Building a Dropshipping Business"
+/blog/block-ebay-buyer-all-you-need-to-know-to-manage-your-account-better:
+  search_title: "How to Block an eBay Buyer"
+/blog/best-ecommerce-automation-platform-tools-2025:
+  search_title: "Best Ecommerce Automation Platforms"
+/blog/how-to-manage-inventory-during-high-order-holiday-seasons:
+  search_title: "Holiday Inventory Management"
+/blog/cancel-a-return-on-amazon:
+  search_title: "How to Cancel an Amazon Return"
+/blog/how-to-automate-markdowns-for-slow-moving-multichannel-inventory:
+  search_title: "Automating Markdowns for Slow Movers"
+/blog/7-abandoned-cart-email-best-practices-to-win-back-customers:
+  search_title: "7 Abandoned Cart Email Best Practices"
+/blog/ecommerce-growth-hacks:
+  search_title: "33 Proven Ecommerce Growth Hacks"
+/blog/sourcing-inventory-for-ebay-store-top-15-places-to-get-stuff-to-sell:
+  search_title: "Where to Source eBay Inventory (15 Places)"
+/blog/how-can-ecommerce-players-increase-profit-margin:
+  search_title: "Increasing Contribution Margin"
+/blog/best-cross-listing-software-for-poshmark-and-ebay-resellers:
+  search_title: "Best Cross-Listing Software for Resellers"
+/blog/how-to-rank-on-walmart:
+  search_title: "How to Rank on Walmart: 13 Tips"
+/blog/inventory-forecasting:
+  search_title: "Inventory Forecasting & Demand Prediction"
+/blog/ebay-lister-tool:
+  search_title: "eBay Lister Tool: Create & Optimize Listings"
+/blog/amazon-vs-walmart-choosing-the-ideal-platform-for-maximum-sales-and-profits:
+  search_title: "Amazon vs Walmart: Which Platform Wins?"
+/blog/advantages-to-penetrate-on-shopify:
+  search_title: "7 Competitive Advantages on Shopify"
+/blog/where-to-buy-amazon-liquidation-pallets:
+  search_title: "Where to Buy Amazon Liquidation Pallets"
+/blog/how-to-perform-amazon-automation:
+  search_title: "How to Automate Amazon Selling"
+/blog/how-to-calculate-profit-margins:
+  search_title: "Calculating Profit Margins Across Marketplaces"
+/blog/sell-on-multiple-marketplaces:
+  search_title: "13 Ways to Sell on Multiple Marketplaces"
+/blog/how-to-sell-on-facebook-marketplace:
+  search_title: "How to Sell on Facebook Marketplace"
+/blog/amazon-listing-examples-and-templates-that-can-help-you-rank-higher:
+  search_title: "Amazon Listing Examples & Templates"
+/blog/product-data-feed-optimization:
+  search_title: "Product Data Feed Optimization"
+/blog/how-to-sell-on-multiple-platforms:
+  search_title: "Selling on Multiple Platforms, Streamlined"
+/blog/how-to-sell-on-temu:
+  search_title: "How to Sell on Temu in 2026"
+/blog/running-a-successful-e-commerce-business-using-liquidation-inventory:
+  search_title: "Running a Liquidation Inventory Business"
+/blog/how-to-track-chargebacks-and-disputes-across-multiple-marketplaces:
+  search_title: "Tracking Chargebacks & Disputes"
