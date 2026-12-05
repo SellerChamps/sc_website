@@ -54,7 +54,6 @@ module Jekyll
       end
       twins
     end
-    # nothing special: Site#process hooks below
 
     def rewrite_document(doc)
       output = doc.output
