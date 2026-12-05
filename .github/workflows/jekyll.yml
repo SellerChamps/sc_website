@@ -37,6 +37,8 @@ jobs:
         run: npm ci && npm run build:heycatch
       - name: Sync Ryze articles to _posts
         run: node scripts/ryze-convert.mjs
+      - name: Convert images to WebP
+        run: npm install --no-save sharp && node scripts/webp-convert.mjs
       - name: Build with Jekyll
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
