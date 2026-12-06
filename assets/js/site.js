@@ -292,3 +292,41 @@
 
   for (var j = 0; j < nodes.length; j++) io.observe(nodes[j]);
 })();
+
+/* Pricing page: monthly / yearly billing toggle */
+(function () {
+  "use strict";
+
+  var root = document.querySelector("[data-pricing-billing]");
+  if (!root) return;
+
+  var buttons = root.querySelectorAll(".pricing-billing__btn[data-billing]");
+  var priceNodes = document.querySelectorAll("[data-price-monthly][data-price-yearly]");
+
+  function setBilling(period) {
+    var yearly = period === "yearly";
+    root.setAttribute("data-billing", period);
+
+    buttons.forEach(function (btn) {
+      var active = btn.getAttribute("data-billing") === period;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+
+    priceNodes.forEach(function (node) {
+      var amount = yearly
+        ? node.getAttribute("data-price-yearly")
+        : node.getAttribute("data-price-monthly");
+      if (!amount) return;
+      node.innerHTML = "$" + amount + "<span>/mo</span>";
+    });
+  }
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      setBilling(btn.getAttribute("data-billing"));
+    });
+  });
+
+  setBilling(root.getAttribute("data-billing") || "yearly");
+})();

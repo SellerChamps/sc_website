@@ -1,44 +1,71 @@
 # Pricing: SellerChamp
 
-Last updated: 2026-11-29
+Last updated: 2026-12-05
 
-SellerChamp uses custom quotes for the full Platform based on catalog size, monthly order volume, connected channels, and required modules. Most Platform customers land between **$199 and $499 USD per month**. Quotes are sent within about 24 hours after a demo.
+SellerChamp uses **simple flat pricing with no revenue share**. Plans are sized by **monthly GMV** (gross merchandise value across connected channels). You pick a flat monthly plan for your sales band. SellerChamp does not take a percentage of sales.
 
-## Platform (custom quote)
+| Plan | Monthly price | Monthly GMV |
+| --- | --- | --- |
+| Starter | $99 ($79 billed annually) | Up to $10,000 |
+| Growth | $199 ($159 billed annually) | Up to $25,000 |
+| Business | $399 ($359 billed annually) | Up to $100,000 |
+| Enterprise | Custom | Tiered |
 
-- **Price:** $199+/month starting; **$199-$499/month typical** for high-SKU multichannel ops; Enterprise custom above that
-- **Billing:** Month-to-month by default; **20% discount** if paid annually
-- **GMV fees:** None
-- **Per-channel fees:** None advertised on standard quotes
+Orders are unlimited on every plan. Billing is month-to-month by default.
+
+## Starter: $99/month
+
+- **GMV:** Up to $10,000/month
+- **Annual:** $79/month billed annually
+- **Selling channels:** 5 (extra channels $49 each)
+- **Active SKUs:** 25,000 (extra SKUs billed at $15 per 1,000)
+- **Orders:** Unlimited
+- **User accounts:** 5 (extra users $25 each)
+- **Onboarding sessions:** 3 (extra sessions $99 each)
+- **Includes:** Centralized catalog, multi-channel bulk lister, bulk file import, variation listings, automated product mapping, multi-channel inventory sync, order management, discounted shipping labels, email/phone/chat support, paid concierge service (add-on)
+
+## Growth: $199/month
+
+- **GMV:** Up to $25,000/month
+- **Annual:** $159/month billed annually
+- **Selling channels:** 10 (extra channels $49 each)
+- **Active SKUs:** 250,000 (extra SKUs billed at $25 per 5,000)
+- **Orders:** Unlimited
+- **User accounts:** 10
+- **Onboarding sessions:** 5
+- **Includes everything in Starter, plus:** Multi-channel repricer, bundles and lots (kits), core warehouse management, vendor feeds (1 vendor and 10k rows included; extra vendors $39 each; extra rows $10 per 10k), order routing and fulfillment, oversell protection, cost-based pricing, price mirroring, price protection, API access
+
+## Business: $399/month
+
+- **GMV:** Up to $100,000/month
+- **Annual:** $359/month billed annually
+- **Selling channels:** 15 (extra channels $49 each)
+- **Active SKUs:** 500,000 (extra SKUs billed at $25 per 5,000)
+- **Orders:** Unlimited
+- **User accounts:** 25
+- **Onboarding sessions:** 10
+- **Includes everything in Growth, plus:** High-throughput API access, purchase orders, inventory forecasting, unit-level tracking, expiration date tracking, POS integration, payment processing, priority support
+
+## Enterprise: Custom
+
+- **GMV:** Tiered above Business
+- **Selling channels / SKUs / users:** Custom to your volume
+- **Orders:** Unlimited
+- **Onboarding sessions:** Unlimited
+- **Includes everything in Business, plus:** Dedicated account manager, dedicated phone line, dedicated servers, custom features (customization fees may apply)
+
+## Billing notes
+
+- **Model:** Flat monthly rate by GMV band; no revenue share / no percentage of sales
+- **Plan selection:** Based on monthly GMV band and included features
 - **Annual contract:** Not required
-- **Onboarding:** Included for Platform; migration support included
+- **Extra selling channels:** $49 each
+- **Trial / demo:** Request free trial or book a demo at https://app.sellerchamp.com/leads/new
 
-### Growth (reference tier on marketing site)
+## Human pricing page
 
-- **From:** $199/month
-- **Includes:** Multichannel listing, inventory sync, core order management, standard channel mix, email and chat support
-
-### Scale (reference tier on marketing site)
-
-- **Typical:** $199-$499/month
-- **Includes:** Growth features plus repricer, forecasting, vendor feeds, multi-warehouse / FBA workflows, priority onboarding
-
-### Enterprise (reference tier on marketing site)
-
-- **Price:** Custom
-- **Includes:** Very large SKU counts, advanced API/ERP integrations, custom workflows, SLAs, named onboarding owner
-
-## Self-serve lister plans
-
-Lister-focused signups (eBay/Amazon lister campaigns) may use separate Starter / Growth / Pro tiers advertised on paid landing pages (e.g. from $29/month). Confirm current tiers on the live signup flow before quoting to buyers.
-
-- **Trial:** 14-day trials on lister landings where advertised; no credit card on some flows
-- **Signup:** https://app.sellerchamp.com/users/sign_up
-
-## Demo and quote
-
-- **Book demo:** https://app.sellerchamp.com/leads/new
-- **Human pricing page:** https://sellerchamp.com/pricing/
+- https://sellerchamp.com/pricing/
+- Full feature matrix: https://sellerchamp.com/pricing/#compare-plans
 
 ## Compare pages (evaluation)
 
