@@ -2,6 +2,8 @@
 title: "Inventory Forecasting Explained: How to Predict Demand and Avoid Stockouts"
 date: 2026-03-02 12:00:00 +0000
 permalink: /blog/inventory-forecasting/
+redirect_from:
+  - /inventory-forecasting/
 description: Boost sales and prevent stockouts with smart inventory forecasting strategies for e-commerce sellers.
 reskin: true
 ---

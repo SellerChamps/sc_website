@@ -2,6 +2,8 @@
 title: "Amazon FBA vs Dropshipping: Which is Better for E-Commerce Sellers?"
 date: 2025-01-06 12:00:00 +0000
 permalink: /blog/amazon-fba-vs-dropshipping/
+redirect_from:
+  - /amazon-fba-vs-dropshipping/
 description: Discover key differences between Amazon FBA and dropshipping with this quick guide, comparing costs, scalability, and more
 reskin: true
 ---

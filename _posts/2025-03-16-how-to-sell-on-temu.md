@@ -2,6 +2,8 @@
 title: "How to Sell on Temu in 2026: Step-by-Step Seller Guide"
 date: 2025-03-16 12:00:00 +0000
 permalink: /blog/how-to-sell-on-temu/
+redirect_from:
+  - /how-to-sell-on-temu/
 description: Set up your Temu seller account, write listings that convert, and avoid the 4 mistakes that tank new sellers' sales. A complete 2026 guide.
 reskin: true
 ---

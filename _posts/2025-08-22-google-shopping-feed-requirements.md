@@ -2,6 +2,8 @@
 title: What are Google Shopping Feed Requirements?
 date: 2025-08-22 12:00:00 +0000
 permalink: /blog/google-shopping-feed-requirements/
+redirect_from:
+  - /google-shopping-feed-requirements/
 reskin: true
 ---
 

@@ -2,6 +2,8 @@
 title: "How to assign UPC codes for new marketplace listings"
 date: 2026-11-27 08:29:14 +0000
 permalink: /blog/how-to-assign-upc-codes-for-new-marketplace-listings/
+redirect_from:
+  - /how-to-assign-upc-codes-for-new-marketplace-listings/
 description: "Learn how to assign UPC codes for marketplace listings in 2026. Get GS1 codes right, avoid Amazon merges, and fix rejected Walmart feeds fast."
 image: "https://media.get-ryze.ai/workspace-article-images-public/f53bd094-481a-4065-a68a-6c274b588656/featured.jpg"
 reskin: true

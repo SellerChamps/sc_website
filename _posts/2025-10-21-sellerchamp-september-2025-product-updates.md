@@ -2,6 +2,8 @@
 title: SellerChamp September 2025 Product Updates
 date: 2025-10-21 12:00:00 +0000
 permalink: /blog/sellerchamp-september-2025-product-updates/
+redirect_from:
+  - /sellerchamp-september-2025-product-updates/
 description: Explore new September product updates, including cleaner batch views, smarter shipping suggestions, eBay cancellation visibility, faster bulk uploads, and more.
 reskin: true
 ---

@@ -3,6 +3,7 @@ title: Multi-Channel Tools Comparison
 date: 2024-11-26 12:00:00 +0000
 permalink: /blog/multi-channel-tools-comparison/
 redirect_from:
+  - /multi-channel-tools-comparison/
   - /3101-2/
   - /multichannel-comparison-2026/
   - /multichannel-comparison-landing/

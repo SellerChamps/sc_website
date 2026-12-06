@@ -2,6 +2,8 @@
 title: "E-Commerce Process Automation: How to Do It + Key Tools"
 date: 2024-11-26 12:00:00 +0000
 permalink: /blog/ecommerce-process-automation-tools/
+redirect_from:
+  - /ecommerce-process-automation-tools/
 description: Discover how e-commerce process automation can save time, reduce costs, and scale your online business.
 reskin: true
 ---

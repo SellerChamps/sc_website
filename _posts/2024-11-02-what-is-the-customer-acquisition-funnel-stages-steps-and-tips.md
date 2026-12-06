@@ -5,6 +5,7 @@ permalink: /blog/what-is-the-customer-acquisition-funnel-stages-steps-and-tips/
 description: A clear breakdown of all 5 funnel stages, awareness to retention, with the exact tactics to use at each one to convert more browsers into buyers.
 reskin: true
 redirect_from:
+  - /what-is-the-customer-acquisition-funnel-stages-steps-and-tips/
   # 4XX fix (2026-12-01): the post's old WordPress-era dated URL, still crawled by Google
   - /blog/2024-11-02-what-is-the-customer-acquisition-funnel-stages-steps-and-tips/
 ---

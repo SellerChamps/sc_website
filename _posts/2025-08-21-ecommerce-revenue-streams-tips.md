@@ -2,6 +2,8 @@
 title: 7 Profitable E-Commerce Revenue Streams and Tips
 date: 2025-08-21 12:00:00 +0000
 permalink: /blog/ecommerce-revenue-streams-tips/
+redirect_from:
+  - /ecommerce-revenue-streams-tips/
 reskin: true
 ---
 

@@ -2,6 +2,8 @@
 title: How to Sell on Multiple Platforms? E-Commerce Guide to Multi-Channel Listing
 date: 2025-04-28 12:00:00 +0000
 permalink: /blog/how-to-sell-on-multiple-platform/
+redirect_from:
+  - /how-to-sell-on-multiple-platform/
 description: Interested in scaling your business? Learn how to sell on multiple platforms, covering everything from finding the right marketplaces to streamlining orders.
 reskin: true
 ---

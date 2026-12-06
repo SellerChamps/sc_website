@@ -2,6 +2,8 @@
 title: Discounted Online Shipping Label for Businesses With SellerChamp
 date: 2025-10-10 12:00:00 +0000
 permalink: /blog/discounted-online-shipping-label-sellerchamp/
+redirect_from:
+  - /discounted-online-shipping-label-sellerchamp/
 description: "Get a discounted online shipping label with SellerChamp and cut your shipping costs by up to 85%."
 reskin: true
 ---

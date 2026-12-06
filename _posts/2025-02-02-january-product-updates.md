@@ -2,6 +2,8 @@
 title: SellerChamp January Product Updates
 date: 2025-02-02 12:00:00 +0000
 permalink: /blog/january-product-updates/
+redirect_from:
+  - /january-product-updates/
 description: "Check out SellerChamp's latest updates, improved FBA workflow, default shipping address, user permissions, and Walmart listing tracking."
 reskin: true
 ---

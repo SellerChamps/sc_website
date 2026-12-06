@@ -2,6 +2,8 @@
 title: "How to Bulk List on eBay? Tips, Tricks & Solutions"
 date: 2024-11-02 12:00:00 +0000
 permalink: /blog/how-to-bulk-list-on-ebay/
+redirect_from:
+  - /how-to-bulk-list-on-ebay/
 description: Learn how to bulk list on eBay with helpful tips, tricks, and solutions to save time managing multiple listings efficiently.
 reskin: true
 ---

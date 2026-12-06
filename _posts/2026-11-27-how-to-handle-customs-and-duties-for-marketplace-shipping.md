@@ -2,6 +2,8 @@
 title: "How to handle customs and duties for marketplace shipping"
 date: 2026-11-27 08:31:53 +0000
 permalink: /blog/how-to-handle-customs-and-duties-for-marketplace-shipping/
+redirect_from:
+  - /how-to-handle-customs-and-duties-for-marketplace-shipping/
 description: "Learn how to handle customs duties marketplace shipping in 2026: HS codes, DDP checkout, de minimis thresholds, and fixes for held or refused packages."
 image: "https://media.get-ryze.ai/workspace-article-images-public/fe17255c-40ae-45f0-9586-69235b83ca4e/featured.jpg"
 reskin: true

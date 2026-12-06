@@ -2,6 +2,8 @@
 title: "How to Sell on Facebook Marketplace: Step-by-Step Guide"
 date: 2026-07-29 12:00:00 +0000
 permalink: /blog/how-to-sell-on-facebook-marketplace/
+redirect_from:
+  - /how-to-sell-on-facebook-marketplace/
 description: Learn how to sell on Facebook Marketplace with simple steps to create listings, attract buyers, and increase successful sales.
 reskin: true
 ---

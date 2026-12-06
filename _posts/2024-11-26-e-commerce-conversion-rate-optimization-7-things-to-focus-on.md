@@ -2,6 +2,8 @@
 title: "E-Commerce Conversion Rate Optimization: 7 Things To Focus On"
 date: 2024-11-26 12:00:00 +0000
 permalink: /blog/e-commerce-conversion-rate-optimization-7-things-to-focus-on/
+redirect_from:
+  - /e-commerce-conversion-rate-optimization-7-things-to-focus-on/
 description: Discover 7 simple e-commerce conversion rate optimization tips to get more sales and happy customers from your store.
 reskin: true
 ---

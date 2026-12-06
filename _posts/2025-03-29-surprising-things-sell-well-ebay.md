@@ -2,6 +2,8 @@
 title: 12 Surprising Things That Sell Very Well on eBay
 date: 2025-03-29 12:00:00 +0000
 permalink: /blog/surprising-things-sell-well-ebay/
+redirect_from:
+  - /surprising-things-sell-well-ebay/
 description: "Think only big-ticket items are profitable? You're mistaken. Skyrocket your sales with our list of 12 surprising things that sell very well on eBay."
 reskin: true
 ---

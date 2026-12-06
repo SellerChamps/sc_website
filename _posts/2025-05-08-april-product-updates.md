@@ -2,6 +2,8 @@
 title: "SellerChamp March & April Product Updates"
 date: 2025-05-08 12:00:00 +0000
 permalink: /blog/april-product-updates/
+redirect_from:
+  - /april-product-updates/
 description: "Discover SellerChamp's April updates: smarter insights, faster shipping label emails, SKU-level data, new marketplaces & more!"
 reskin: true
 ---

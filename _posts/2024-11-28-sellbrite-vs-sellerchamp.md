@@ -2,6 +2,8 @@
 title: "Sellbrite vs SellerChamp: Comparison"
 date: 2024-11-28 12:00:00 +0000
 permalink: /blog/sellbrite-vs-sellerchamp/
+redirect_from:
+  - /sellbrite-vs-sellerchamp/
 description: An in-depth comparison of Sellbrite vs SellerChamp. Discover features, services, integrations, and the right fit for you.
 reskin: true
 ---

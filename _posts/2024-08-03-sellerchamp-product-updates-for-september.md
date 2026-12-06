@@ -2,6 +2,8 @@
 title: September SellerChamp Product Updates
 date: 2024-08-03 12:00:00 +0000
 permalink: /blog/sellerchamp-product-updates-for-september/
+redirect_from:
+  - /sellerchamp-product-updates-for-september/
 description: "Improve e-commerce operations with new updates: AI descriptions, top-seller insights, delay alerts, bulk order updates, and shipping codes."
 reskin: true
 ---

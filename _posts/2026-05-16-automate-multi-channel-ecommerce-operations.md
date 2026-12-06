@@ -2,6 +2,8 @@
 title: How to Automate Multi-Channel E-Commerce Operations
 date: 2026-05-16 12:00:00 +0000
 permalink: /blog/automate-multi-channel-ecommerce-operations/
+redirect_from:
+  - /automate-multi-channel-ecommerce-operations/
 description: Learn how to automate multi-channel e-commerce operations with inventory sync, order routing, listing automation, and fulfillment workflows for faster growth.
 reskin: true
 ---

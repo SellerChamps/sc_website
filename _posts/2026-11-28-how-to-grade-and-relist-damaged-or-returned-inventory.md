@@ -2,6 +2,8 @@
 title: "How to grade and relist damaged or returned inventory"
 date: 2026-11-28 22:27:18 +0000
 permalink: /blog/how-to-grade-and-relist-damaged-or-returned-inventory/
+redirect_from:
+  - /how-to-grade-and-relist-damaged-or-returned-inventory/
 description: "Learn how to relist damaged returned inventory in 2026: a 4-tier grading system, pricing rules, and cross-channel relisting steps that recover lost margin."
 image: "https://media.get-ryze.ai/workspace-article-images-public/81e0b294-b8ad-423a-bb19-80268c24a12f/featured.jpg"
 reskin: true

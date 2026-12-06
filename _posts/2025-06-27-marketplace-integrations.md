@@ -2,6 +2,8 @@
 title: How to Utilize Marketplace Integrations to Boost E-Commerce Growth
 date: 2025-06-27 12:00:00 +0000
 permalink: /blog/marketplace-integrations/
+redirect_from:
+  - /marketplace-integrations/
 description: Discover 6 applications of marketplace integrations to boost e-commerce growth via automation and centralized control
 reskin: true
 ---

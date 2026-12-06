@@ -2,6 +2,8 @@
 title: How to Get More Views on eBay? 7 Game-changing Tips
 date: 2024-11-15 12:00:00 +0000
 permalink: /blog/how-to-get-more-views-on-ebay/
+redirect_from:
+  - /how-to-get-more-views-on-ebay/
 description: Learn how to get more views on ebay using these 7 proven tips to attract buyers to your listings.
 reskin: true
 ---

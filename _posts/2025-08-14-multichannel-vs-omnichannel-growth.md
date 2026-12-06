@@ -2,6 +2,8 @@
 title: "Multichannel vs Omnichannel: Which is Right for You?"
 date: 2025-08-14 12:00:00 +0000
 permalink: /blog/multichannel-vs-omnichannel-growth/
+redirect_from:
+  - /multichannel-vs-omnichannel-growth/
 reskin: true
 ---
 

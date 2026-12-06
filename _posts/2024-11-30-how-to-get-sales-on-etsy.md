@@ -2,6 +2,8 @@
 title: How to Get Sales on Etsy? Proven Tips, Tricks, and Strategies
 date: 2024-11-30 12:00:00 +0000
 permalink: /blog/how-to-get-sales-on-etsy/
+redirect_from:
+  - /how-to-get-sales-on-etsy/
 description: From ranking listings to retaining customers. Use these 8 strategies with actionable tips to get sales on Etsy and build a successful business
 reskin: true
 ---

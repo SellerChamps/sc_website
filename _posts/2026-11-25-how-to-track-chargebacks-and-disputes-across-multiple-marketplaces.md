@@ -2,6 +2,8 @@
 title: "How to track chargebacks and disputes across multiple marketplaces"
 date: 2026-11-25 20:04:35 +0000
 permalink: /blog/how-to-track-chargebacks-and-disputes-across-multiple-marketplaces/
+redirect_from:
+  - /how-to-track-chargebacks-and-disputes-across-multiple-marketplaces/
 description: "How to track chargebacks marketplace disputes in 2026: centralize alerts, log deadlines by reason code, and cut missed-response losses across channels."
 image: "https://media.get-ryze.ai/workspace-article-images-public/ae2f05ce-9f0d-477f-9d1a-92dce36605bd/featured.jpg"
 reskin: true

@@ -2,6 +2,8 @@
 title: "How to onboard a new employee to a multichannel fulfillment workflow"
 date: 2026-11-26 20:43:14 +0000
 permalink: /blog/how-to-onboard-a-new-employee-to-a-multichannel-fulfillment-workflow/
+redirect_from:
+  - /how-to-onboard-a-new-employee-to-a-multichannel-fulfillment-workflow/
 description: "Step-by-step 2026 guide to onboard employee multichannel fulfillment workflows: permissions, order shadowing, inventory sync, and bulk processing training."
 image: "https://media.get-ryze.ai/workspace-article-images-public/543858c5-1983-43db-9ddc-2d51255d4cde/featured.jpg"
 reskin: true

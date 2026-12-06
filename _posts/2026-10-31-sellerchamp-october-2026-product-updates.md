@@ -2,6 +2,8 @@
 title: SellerChamp October 2026 Product Updates
 date: 2026-10-31 12:00:00 +0000
 permalink: /blog/sellerchamp-october-2026-product-updates/
+redirect_from:
+  - /sellerchamp-october-2026-product-updates/
 description: SellerChamp October 2026 updates add median-price repricing on Amazon and Walmart, auto-assign catalog SKUs, Shopify metafield import filters, and more.
 reskin: true
 ---

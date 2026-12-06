@@ -2,6 +2,8 @@
 title: Best AI Tools to Streamline and Automate E-Commerce
 date: 2025-06-23 12:00:00 +0000
 permalink: /blog/ai-tools-for-e-commerce/
+redirect_from:
+  - /ai-tools-for-e-commerce/
 description: Streamline your e-commerce workflow with automation. Check out our top 7 AI tools for e-commerce operations, marketing, expansion, and more.
 reskin: true
 ---

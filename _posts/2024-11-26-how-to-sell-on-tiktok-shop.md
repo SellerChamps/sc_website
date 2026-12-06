@@ -2,6 +2,8 @@
 title: "How to Sell on TikTok Shop [2025 Updated Guide]"
 date: 2024-11-26 12:00:00 +0000
 permalink: /blog/how-to-sell-on-tiktok-shop/
+redirect_from:
+  - /how-to-sell-on-tiktok-shop/
 description: "Learn how to sell on TikTok Shop in 2025! Explore strategies to boost sales, optimize listings, and master the app’s algorithm for your e-commerce success."
 reskin: true
 ---

@@ -2,6 +2,8 @@
 title: "27 Best (Most Profitable) Things to Sell on eBay This Year!"
 date: 2024-09-13 12:00:00 +0000
 permalink: /blog/best-things-to-sell-on-ebay/
+redirect_from:
+  - /best-things-to-sell-on-ebay/
 description: Find the best things to sell on eBay with this list of trending, profitable items and categories.
 reskin: true
 ---

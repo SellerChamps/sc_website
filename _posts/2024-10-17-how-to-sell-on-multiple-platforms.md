@@ -2,6 +2,8 @@
 title: How to Sell on Multiple Platforms and Streamline E-Commerce
 date: 2024-10-17 12:00:00 +0000
 permalink: /blog/how-to-sell-on-multiple-platforms/
+redirect_from:
+  - /how-to-sell-on-multiple-platforms/
 description: "Follow our simple guide and learn how to sell on multiple platforms without ending up in the violations’ jail or crumbling under the competition!"
 reskin: true
 ---

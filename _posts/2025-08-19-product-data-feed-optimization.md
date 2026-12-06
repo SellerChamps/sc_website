@@ -2,6 +2,8 @@
 title: "Product Data Feed Optimization: Key to Boosting Sales on Google, Meta, and TikTok"
 date: 2025-08-19 12:00:00 +0000
 permalink: /blog/product-data-feed-optimization/
+redirect_from:
+  - /product-data-feed-optimization/
 reskin: true
 ---
 

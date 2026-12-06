@@ -2,6 +2,8 @@
 title: "E-Commerce Marketing Strategies: How to Market Your E-Commerce Store in 2025"
 date: 2024-11-26 12:00:00 +0000
 permalink: /blog/ecommerce-marketing-strategies/
+redirect_from:
+  - /ecommerce-marketing-strategies/
 description: "Learn how to market your ecommerce store with proven strategies for 2025. Increase traffic, 10x sales, and grow your business effectively!"
 reskin: true
 ---

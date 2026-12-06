@@ -2,6 +2,8 @@
 title: "How to forecast seasonal demand across multiple sales channels"
 date: 2026-11-26 20:42:59 +0000
 permalink: /blog/how-to-forecast-seasonal-demand-across-multiple-sales-channels/
+redirect_from:
+  - /how-to-forecast-seasonal-demand-across-multiple-sales-channels/
 description: "Learn how to forecast seasonal demand across sales channels in 2026: map channel curves, weight demand, set reorder points, and sync inventory in real time."
 image: "https://media.get-ryze.ai/workspace-article-images-public/9f572753-5b80-4e17-a301-85b4fcff5c84/featured.jpg"
 reskin: true

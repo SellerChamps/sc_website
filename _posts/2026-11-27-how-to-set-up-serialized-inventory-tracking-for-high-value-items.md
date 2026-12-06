@@ -2,6 +2,8 @@
 title: "How to set up serialized inventory tracking for high-value items"
 date: 2026-11-27 08:29:28 +0000
 permalink: /blog/how-to-set-up-serialized-inventory-tracking-for-high-value-items/
+redirect_from:
+  - /how-to-set-up-serialized-inventory-tracking-for-high-value-items/
 description: "Learn how to set up serialized inventory tracking for high-value items in 2026, steps, tools, common mistakes, and fixes for multichannel sellers today."
 image: "https://media.get-ryze.ai/workspace-article-images-public/4b844086-d19c-4def-a246-c1cc642625f5/featured.jpg"
 reskin: true

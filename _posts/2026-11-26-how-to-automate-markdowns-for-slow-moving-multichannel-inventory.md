@@ -2,6 +2,8 @@
 title: "How to automate markdowns for slow-moving multichannel inventory"
 date: 2026-11-26 20:43:12 +0000
 permalink: /blog/how-to-automate-markdowns-for-slow-moving-multichannel-inventory/
+redirect_from:
+  - /how-to-automate-markdowns-for-slow-moving-multichannel-inventory/
 description: "Learn how to automate markdowns for slow-moving multichannel inventory in 2026 with a three-tier cadence synced across Amazon, Walmart, eBay, Shopify, and Etsy."
 image: "https://media.get-ryze.ai/workspace-article-images-public/8661bc8a-4a56-41c5-b118-16f7d1668e74/featured.jpg"
 reskin: true

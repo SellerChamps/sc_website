@@ -2,6 +2,8 @@
 title: SellerChamp May 2026 Product Updates
 date: 2026-06-15 12:00:00 +0000
 permalink: /blog/sellerchamp-may-2026-product-updates/
+redirect_from:
+  - /sellerchamp-may-2026-product-updates/
 description: "Explore SellerChamp's latest updates, including customer CRM, payment collection, inventory controls, fulfillment improvements, and more."
 reskin: true
 ---

@@ -3,6 +3,8 @@ title: Is It Worth Selling on Poshmark? Insider Tips
 search_title: "What Is Poshmark? How the Marketplace Works for Sellers (2026)"
 date: 2024-12-28 12:00:00 +0000
 permalink: /blog/is-it-worth-it-to-sell-on-poshmark/
+redirect_from:
+  - /is-it-worth-it-to-sell-on-poshmark/
 description: "Poshmark is a social marketplace for new and secondhand fashion. How it works, the $2.95 / 20% fees, and whether selling there is worth it for you."
 reskin: true
 ---

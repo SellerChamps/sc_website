@@ -2,6 +2,8 @@
 title: SellerChamp January 2026 Product Updates
 date: 2026-01-28 12:00:00 +0000
 permalink: /blog/sellerchamp-january-2026-product-updates/
+redirect_from:
+  - /sellerchamp-january-2026-product-updates/
 description: SellerChamp January 2026 updates include UPC search, Shopify and multi-brand improvements, Walmart sync, eBay coupons, archived products.
 reskin: true
 ---

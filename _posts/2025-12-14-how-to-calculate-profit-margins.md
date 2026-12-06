@@ -2,6 +2,8 @@
 title: How to Calculate Profit Margins When Selling on Multiple Marketplaces
 date: 2025-12-14 12:00:00 +0000
 permalink: /blog/how-to-calculate-profit-margins/
+redirect_from:
+  - /how-to-calculate-profit-margins/
 description: "Most multichannel sellers don't know their true profit margin. Learn how to fix that channel by channel and fee by fee."
 reskin: true
 ---

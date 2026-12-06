@@ -2,6 +2,8 @@
 title: "How to reconcile marketplace payouts with accounting records"
 date: 2026-11-25 20:02:06 +0000
 permalink: /blog/how-to-reconcile-marketplace-payouts-with-accounting-records/
+redirect_from:
+  - /how-to-reconcile-marketplace-payouts-with-accounting-records/
 description: "Learn how to reconcile marketplace payouts with accounting records in 2026: itemized reports, fee tracking, reserves, and the exact 7-step process."
 image: "https://media.get-ryze.ai/workspace-article-images-public/514df759-8605-4730-88cb-90e801b9c476/featured.jpg"
 reskin: true

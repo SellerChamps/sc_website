@@ -2,6 +2,8 @@
 title: SellerChamp August 2026 Product Updates
 date: 2026-08-28 12:00:00 +0000
 permalink: /blog/sellerchamp-august-2026-product-updates/
+redirect_from:
+  - /sellerchamp-august-2026-product-updates/
 description: Explore SellerChamp’s August 2026 updates, including smarter supplier selection, price protection, MAP enforcement, fulfillment controls, and more.
 reskin: true
 ---

@@ -2,6 +2,8 @@
 title: 10 Repricing Strategies E-Commerce Giants Use to Maximize Profitability
 date: 2024-11-26 12:00:00 +0000
 permalink: /blog/repricing-strategies-ecommerce-profitability/
+redirect_from:
+  - /repricing-strategies-ecommerce-profitability/
 description: Explore 10 effective repricing strategies used by e-commerce giants to stay competitive, increase sales, and improve profitability. Learn how to apply them today.
 reskin: true
 ---

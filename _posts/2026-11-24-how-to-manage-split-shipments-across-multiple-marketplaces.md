@@ -2,6 +2,8 @@
 title: "How to manage split shipments across multiple marketplaces"
 date: 2026-11-24 23:14:38 +0000
 permalink: /blog/how-to-manage-split-shipments-across-multiple-marketplaces/
+redirect_from:
+  - /how-to-manage-split-shipments-across-multiple-marketplaces/
 description: "Learn how to manage split shipments across marketplaces in 2026 with step-by-step rules for Amazon, Walmart, eBay, and Shopify tracking and inventory sync."
 image: "https://media.get-ryze.ai/workspace-article-images-public/8cb05eec-bda5-4d71-9387-e953022ea583/featured.jpg"
 reskin: true

@@ -2,6 +2,8 @@
 title: How to Boost E-Commerce Sales With Generative AI
 date: 2026-05-16 12:00:00 +0000
 permalink: /blog/how-to-boost-ecommerce-sales-with-generative-ai/
+redirect_from:
+  - /how-to-boost-ecommerce-sales-with-generative-ai/
 description: Learn how generative AI helps ecommerce businesses increase sales through personalization, content creation, customer support, and automation.
 reskin: true
 ---

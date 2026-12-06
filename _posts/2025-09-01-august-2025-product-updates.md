@@ -2,6 +2,8 @@
 title: SellerChamp August 2025 Product Updates
 date: 2025-09-01 12:00:00 +0000
 permalink: /blog/august-2025-product-updates/
+redirect_from:
+  - /august-2025-product-updates/
 description: Smarter imports, faster listings, better inventory control, and FBA recovery with June updates to streamline your SellerChamp workflow.
 reskin: true
 ---

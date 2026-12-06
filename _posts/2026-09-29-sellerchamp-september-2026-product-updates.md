@@ -2,6 +2,8 @@
 title: SellerChamp September 2026 Product Updates
 date: 2026-09-29 12:00:00 +0000
 permalink: /blog/sellerchamp-september-2026-product-updates/
+redirect_from:
+  - /sellerchamp-september-2026-product-updates/
 description: SellerChamp September 2026 updates add TikTok Shop and Back Market, catalog batch imports, supplier and channel exclusion lists, and multi-supplier order routing.
 reskin: true
 ---

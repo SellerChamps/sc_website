@@ -2,6 +2,8 @@
 title: "How to set up team permissions for multichannel selling"
 date: 2026-11-28 22:27:20 +0000
 permalink: /blog/how-to-set-up-team-permissions-for-multichannel-selling/
+redirect_from:
+  - /how-to-set-up-team-permissions-for-multichannel-selling/
 description: "Set up team permissions for multichannel selling in 2026: assign roles by marketplace, separate order from listing access, and cut costly errors fast."
 image: "https://media.get-ryze.ai/workspace-article-images-public/0c53c4b4-7f2a-4e09-8f05-29d4218bbd24/featured.jpg"
 reskin: true

@@ -2,6 +2,8 @@
 title: 17 Ecommerce Site Search Best Practices and Tactics
 date: 2024-11-26 12:00:00 +0000
 permalink: /blog/ecommerce-site-search/
+redirect_from:
+  - /ecommerce-site-search/
 description: Optimize your ecommerce site search with 17 expert tips. Increase revenue, improve user experience, and reduce zero-result frustrations today.
 reskin: true
 ---

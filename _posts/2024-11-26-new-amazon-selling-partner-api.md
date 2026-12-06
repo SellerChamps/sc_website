@@ -2,6 +2,8 @@
 title: Why Upgrading to the New Amazon Selling Partner API Is Critical
 date: 2024-11-26 12:00:00 +0000
 permalink: /blog/new-amazon-selling-partner-api/
+redirect_from:
+  - /new-amazon-selling-partner-api/
 description: Avoid suspension and future-proof your store, here’s why the Amazon API upgrade to the Selling Partner API is essential in 2025. Learn the risks, benefits, and steps to switch.
 reskin: true
 ---

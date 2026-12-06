@@ -2,6 +2,8 @@
 title: "How to Sell on Newegg: A Simple Step-by-Step Guide"
 date: 2024-11-26 12:00:00 +0000
 permalink: /blog/how-to-sell-on-newegg/
+redirect_from:
+  - /how-to-sell-on-newegg/
 description: This easy step-by-step guide teaches how to sell on Newegg. Discover tips, strategies, and tools for success.
 reskin: true
 ---

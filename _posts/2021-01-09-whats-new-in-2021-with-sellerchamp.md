@@ -2,6 +2,8 @@
 title: What’s New With SellerChamp™ in 2021?
 date: 2021-01-09 12:00:00 +0000
 permalink: /blog/whats-new-in-2021-with-sellerchamp/
+redirect_from:
+  - /whats-new-in-2021-with-sellerchamp/
 description: "What's New with Us? All the product improvements based on your feedback and our commitment to continuously provide the best experience to our customers."
 reskin: true
 ---

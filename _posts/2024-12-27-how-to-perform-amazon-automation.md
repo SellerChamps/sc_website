@@ -2,6 +2,8 @@
 title: How to Perform Amazon Automation? Steps and Tips to Automate E-Commerce
 date: 2024-12-27 12:00:00 +0000
 permalink: /blog/how-to-perform-amazon-automation/
+redirect_from:
+  - /how-to-perform-amazon-automation/
 description: Learn Amazon automation with simple steps to save time, reduce errors, and grow your e-commerce business efficiently.
 reskin: true
 ---

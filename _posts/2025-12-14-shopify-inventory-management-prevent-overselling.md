@@ -2,6 +2,8 @@
 title: "Shopify Inventory Management Explained: How to Prevent Overselling Across Channels"
 date: 2025-12-14 12:00:00 +0000
 permalink: /blog/shopify-inventory-management-prevent-overselling/
+redirect_from:
+  - /shopify-inventory-management-prevent-overselling/
 description: Shopify inventory management made simple. Learn how to prevent overselling across channels using real-time sync, locations, and automation.
 reskin: true
 ---

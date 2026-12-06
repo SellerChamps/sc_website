@@ -2,6 +2,8 @@
 title: SellerChamp June Product Update
 date: 2025-07-08 12:00:00 +0000
 permalink: /blog/june-product-updates/
+redirect_from:
+  - /june-product-updates/
 description: Smarter imports, faster listings, better inventory control, and FBA recovery with June updates to streamline your SellerChamp workflow.
 reskin: true
 ---

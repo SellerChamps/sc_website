@@ -2,6 +2,8 @@
 title: SellerChamp November Product Updates
 date: 2024-12-08 12:00:00 +0000
 permalink: /blog/november-product-updates/
+redirect_from:
+  - /november-product-updates/
 reskin: true
 ---
 

@@ -2,6 +2,8 @@
 title: "How to handle backorders across multiple sales channels"
 date: 2026-11-28 22:27:04 +0000
 permalink: /blog/how-to-handle-backorders-across-multiple-sales-channels/
+redirect_from:
+  - /how-to-handle-backorders-across-multiple-sales-channels/
 description: "Learn how to handle backorders across multiple sales channels in 2026 with a step-by-step sync process, thresholds, and tools that stop overselling."
 image: "https://media.get-ryze.ai/workspace-article-images-public/93690812-4976-4e5f-b9c4-86dde528ff5c/featured.jpg"
 reskin: true

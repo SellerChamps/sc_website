@@ -2,6 +2,8 @@
 title: How to Sell on eBay and Amazon in 2024
 date: 2024-09-09 12:00:00 +0000
 permalink: /blog/how-to-sell-on-ebay-and-amazon/
+redirect_from:
+  - /how-to-sell-on-ebay-and-amazon/
 description: Learn the basics of selling on eBay and Amazon including connecting your channels, copying your listings, and fulfilling eBay orders on Amazon.
 reskin: true
 ---

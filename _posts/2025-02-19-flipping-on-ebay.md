@@ -2,6 +2,8 @@
 title: Guide to Flipping on eBay and Making Significant Profits
 date: 2025-02-19 12:00:00 +0000
 permalink: /blog/flipping-on-ebay/
+redirect_from:
+  - /flipping-on-ebay/
 description: Learn how to start flipping on eBay, find profitable items, and sell smartly to maximize profits with this step-by-step guide.
 reskin: true
 ---

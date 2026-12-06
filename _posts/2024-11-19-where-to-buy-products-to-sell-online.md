@@ -2,6 +2,8 @@
 title: "Product Sourcing Guide: Where to Buy Products to Sell Online?"
 date: 2024-11-19 12:00:00 +0000
 permalink: /blog/where-to-buy-products-to-sell-online/
+redirect_from:
+  - /where-to-buy-products-to-sell-online/
 description: From identifying the right supplier to sourcing tips, follow this guide to learn everything you need to know about where to buy products to sell online
 reskin: true
 ---

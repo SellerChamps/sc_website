@@ -3,6 +3,7 @@ title: "How to Build a Mini POS Inside Your Inventory Management Software"
 date: 2026-11-29 12:00:00 +0000
 permalink: /blog/mini-pos-inside-inventory-management-software/
 redirect_from:
+  - /mini-pos-inside-inventory-management-software/
   - /blog/sellerchamp-customer-crm-payments-marketplace-enhancements/
 description: "Learn how to build a mini POS inside your inventory management software, and how SellerChamp handles customers, local orders, and payments in one place."
 reskin: true

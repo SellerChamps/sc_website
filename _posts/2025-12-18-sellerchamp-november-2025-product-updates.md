@@ -2,6 +2,8 @@
 title: SellerChamp November 2025 Product Updates
 date: 2025-12-18 12:00:00 +0000
 permalink: /blog/sellerchamp-november-2025-product-updates/
+redirect_from:
+  - /sellerchamp-november-2025-product-updates/
 description: SellerChamp November 2025 updates include UPC search, AI listing tools, bulk shipping, smarter mapping, and new marketplace support.
 reskin: true
 ---

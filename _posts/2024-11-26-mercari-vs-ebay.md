@@ -2,6 +2,8 @@
 title: "Mercari vs Ebay: Which One is Better for You"
 date: 2024-11-26 12:00:00 +0000
 permalink: /blog/mercari-vs-ebay/
+redirect_from:
+  - /mercari-vs-ebay/
 description: Wondering whether Mercari or eBay is better for selling online? Compare fees, reach, tools, and more to pick the right platform for you.
 reskin: true
 ---

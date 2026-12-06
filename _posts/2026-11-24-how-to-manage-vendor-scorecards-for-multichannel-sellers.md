@@ -2,6 +2,8 @@
 title: "How to manage vendor scorecards for multichannel sellers"
 date: 2026-11-24 23:17:34 +0000
 permalink: /blog/how-to-manage-vendor-scorecards-for-multichannel-sellers/
+redirect_from:
+  - /how-to-manage-vendor-scorecards-for-multichannel-sellers/
 description: "Learn how to manage vendor scorecards for multichannel sellers in 2026: KPIs, thresholds, monthly reviews, and fixes for common scoring problems."
 image: "https://media.get-ryze.ai/workspace-article-images-public/6271b1c5-9ada-46e5-bc50-9d95b8397047/featured.jpg"
 reskin: true
