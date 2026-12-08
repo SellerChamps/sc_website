@@ -16,6 +16,9 @@ app:
   signin:  "https://app.sellerchamp.com/users/sign_in"
   signup:  "https://app.sellerchamp.com/users/sign_up?scenario=lister_trial"
   leads:   "https://app.sellerchamp.com/leads/new"
+  # Free trial: product is set by URL (not a form field). Anything except lister → platform.
+  free_trial: "https://app.sellerchamp.com/leads/new?variant=free_trial&product=platform"
+  free_trial_lister: "https://app.sellerchamp.com/leads/new?variant=free_trial&product=lister"
 
 # LinkJolt affiliate sign-up page. Empty hides the footer link.
 affiliate_signup_url: "https://sellerchamp.linkjolt.io"
