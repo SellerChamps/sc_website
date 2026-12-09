@@ -14,16 +14,19 @@
       if (labelM) labelM.classList.toggle("on", !annual);
       if (labelA) labelA.classList.toggle("on", annual);
       prices.forEach(function (el) {
-        var m = parseInt(el.getAttribute("data-monthly"), 10);
+        var m = parseFloat(el.getAttribute("data-monthly"));
         if (isNaN(m)) return;
-        var annualMo = parseInt(el.getAttribute("data-annual-mo"), 10);
+        var annualMo = parseFloat(el.getAttribute("data-annual-mo"));
         var shown = annual && !isNaN(annualMo) ? annualMo : m;
+        var shownStr = shown % 1 !== 0 ? shown.toFixed(2) : String(shown);
         var num = el.querySelector(".price-num");
-        if (num) num.textContent = "$" + shown;
+        if (num) num.textContent = "$" + shownStr;
         var bill = el.querySelector("[data-bill]");
         if (bill) {
+          var yearly = shown * 12;
+          var yearlyStr = yearly % 1 !== 0 ? yearly.toFixed(2) : String(yearly);
           bill.textContent = annual
-            ? "Billed annually · $" + (shown * 12) + "/yr"
+            ? "Billed annually · $" + yearlyStr + "/yr"
             : "Billed monthly";
         }
       });

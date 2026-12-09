@@ -489,7 +489,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .tier--platform .btn--primary:hover { background: var(--plat-navy-mid); }
 .tier h3 { font-size: 22px; font-weight: 800; }
-.tier__desc { font-size: 14px; color: var(--muted); margin: 8px 0 18px; min-height: 40px; }
+.tier__desc { font-size: 14px; color: var(--muted); margin: 8px 0 18px; min-height: 64px; }
 .price { font-family: var(--display); font-weight: 900; font-size: 40px; color: var(--ink); }
 .price small { font-size: 16px; font-weight: 600; color: var(--muted); }
 .tier__bill { font-size: 13px; color: var(--muted); margin: 6px 0 20px; }
@@ -498,6 +498,55 @@ ul { margin: 0; padding: 0; list-style: none; }
 .tier__feats { display: grid; gap: 10px; }
 .tier__feats li { position: relative; padding-left: 26px; font-size: 14.5px; color: var(--body); }
 .tier__feats li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--teal); font-weight: 800; }
+
+.pricing-tip { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; }
+.pricing-tip__label { font-weight: inherit; }
+.pricing-tip__btn {
+  position: relative;
+  flex: 0 0 auto;
+  width: 17px;
+  height: 17px;
+  padding: 0;
+  border: 1px solid rgba(0, 29, 82, 0.28);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: help;
+}
+.pricing-tip__btn:hover,
+.pricing-tip__btn:focus-visible { border-color: var(--teal); color: var(--navy); outline: none; }
+.pricing-tip__text {
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 7px);
+  z-index: 30;
+  width: max-content;
+  max-width: min(280px, 70vw);
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--navy);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.45;
+  text-align: left;
+  white-space: normal;
+  box-shadow: 0 8px 24px rgba(0, 26, 74, 0.22);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateX(-50%) translateY(-4px);
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+}
+.pricing-tip__btn:hover .pricing-tip__text,
+.pricing-tip__btn:focus-visible .pricing-tip__text {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
 
 /* add-ons */
 .addons { margin-top: 40px; border: 1px dashed var(--line); border-radius: var(--radius); padding: 22px; background: #fff; }

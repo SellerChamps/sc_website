@@ -1,6 +1,39 @@
 /* SellerChamp site chrome + marketing page extensions
    Builds on multichannel_landing.css tokens/components. */
 
+/* Site-wide typography refinement (Montserrat runs wide/heavy) */
+body {
+  font-size: 14.5px;
+  font-weight: 400;
+  color: #2c3548;
+  -webkit-font-smoothing: antialiased;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+  font-weight: 600;
+}
+
+h2 {
+  font-size: clamp(1.45rem, 1.05rem + 1.2vw, 2rem);
+  font-weight: 600;
+}
+
+h3,
+.rcard h3 {
+  font-size: 15.5px;
+  font-weight: 600;
+}
+
+.section-lead {
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
 /* Full site nav */
 .site-nav {
   position: sticky;
@@ -413,7 +446,8 @@
 
 .page-hero h1 {
   color: #fff;
-  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-size: clamp(1.75rem, 3.2vw, 2.3rem);
+  font-weight: 600;
   margin-top: 0.35rem;
   margin-bottom: 0.85rem;
 }
@@ -421,9 +455,9 @@
 .page-hero-sub,
 .post-meta {
   color: rgba(255, 255, 255, 0.78);
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 300;
-  line-height: 1.7;
+  line-height: 1.65;
   max-width: 640px;
   margin: 0;
 }
@@ -462,6 +496,14 @@ section.site-section {
 
 section.site-section.section-alt {
   background: var(--light2);
+}
+
+section.site-section.section-compact {
+  padding: 2rem 2rem 1.25rem;
+}
+
+section.site-section.section-compact + section.site-section {
+  padding-top: 2rem;
 }
 
 .section-lead {
@@ -979,8 +1021,8 @@ section.site-section.section-alt {
 .proof-num {
   display: block;
   color: var(--navy);
-  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
-  font-weight: 800;
+  font-size: 1.15rem;
+  font-weight: 200;
   letter-spacing: -0.02em;
   line-height: 1.15;
 }
@@ -1326,7 +1368,7 @@ footer.site-footer .ftop--mega,
   align-items: center;
   justify-content: center;
   gap: 0.75rem 1rem;
-  margin: 1.75rem 0 0;
+  margin: 3rem 0 0;
 }
 
 .pricing-billing__toggle {
