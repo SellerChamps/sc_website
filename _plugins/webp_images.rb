@@ -20,7 +20,7 @@
 
 module Jekyll
   class WebpImages
-    LEGACY_SRC = %r{(/assets/images/[^"'\s>]+?)\.(png|jpe?g)(?=["'\s>])}i.freeze
+    LEGACY_SRC = %r{(/assets/images/[^"'\s>]+?)\.(png|jpe?g)(?=["'\s>]|$)}i.freeze
 
     IGNORED_TAGS = %w(script style pre code).freeze
 
