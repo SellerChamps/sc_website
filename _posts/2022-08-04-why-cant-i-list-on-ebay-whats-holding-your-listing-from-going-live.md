@@ -4,7 +4,7 @@ date: 2022-08-04 12:00:00 +0000
 permalink: /blog/why-cant-i-list-on-ebay-whats-holding-your-listing-from-going-live/
 redirect_from:
   - /why-cant-i-list-on-ebay-whats-holding-your-listing-from-going-live/
-description: "One of the most common questions sellers ask is \"Why Can't I List On eBay\". Check out this guide to understand possible reasons why."
+description: "Why your eBay listing is stuck: the 7 most common listing errors that hold items from going live, and how to fix each one fast."
 reskin: true
 ---
 
