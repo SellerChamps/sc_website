@@ -8,14 +8,14 @@ Annual billing lowers the monthly rate. Starter is $59/month when billed annuall
 
 | Plan | Monthly price | Billed annually | Monthly GMV |
 | --- | --- | --- | --- |
-| Starter | $69 | $59 | Up to $10,000 |
+| Starter | $79 | $59 | Up to $10,000 |
 | Growth | $249 | $199 | Up to $50,000 |
 | Business | $499 | $399 | Up to $150,000 |
 | Enterprise | Custom | Custom | Above $150,000 |
 
 Orders are unlimited on every plan. Billing is month-to-month by default.
 
-## Starter: $69/month
+## Starter: $79/month
 
 - **GMV:** Up to $10,000/month
 - **Annual:** $59/month billed annually
