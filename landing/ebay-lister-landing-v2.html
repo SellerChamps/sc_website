@@ -33,7 +33,7 @@ lcp_preload: /assets/images/hero-scan-visual-640.webp
     </nav>
     <div class="nav__cta">
       <a class="login" href="{{ site.app.signin }}">Login</a>
-      <a class="btn btn--primary" href="{{ site.app.signup }}">Start Free Trial</a>
+      <a class="btn btn--primary" href="{{ site.app.free_trial_lister }}">Start Free Trial</a>
       <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
     </div>
   </div>
@@ -53,7 +53,7 @@ lcp_preload: /assets/images/hero-scan-visual-640.webp
         </p>
         {% include marketplace-partner-badge.html marketplace="ebay" %}
         <div class="hero__actions">
-          <a class="btn btn--primary btn--lg" href="{{ site.app.signup }}">Start Free Trial</a>
+          <a class="btn btn--primary btn--lg" href="{{ site.app.free_trial_lister }}">Start Free Trial</a>
           <a class="btn btn--ghost btn--lg" href="#pricing-grid">See pricing</a>
         </div>
         <div class="hero__assure">
@@ -241,10 +241,11 @@ lcp_preload: /assets/images/hero-scan-visual-640.webp
         <p class="tier__desc">For new sellers up to $10k/month GMV getting their listings live with AI.</p>
         <div class="price"><span class="price-num">$29</span> <small>/mo</small></div>
         <div class="tier__bill" data-bill>Billed monthly</div>
-        <a class="btn btn--ghost btn--block" href="{{ site.app.signup }}&plan=starter">Start Free Trial</a>
+        <a class="btn btn--ghost btn--block" href="{{ site.app.free_trial_lister }}&plan=starter">Start Free Trial</a>
         <div class="tier__feats-label">Includes</div>
         <ul class="tier__feats">
           <li>Up to $10,000 monthly GMV</li>
+          <li>25,000 active SKUs</li>
           <li>Unlimited orders</li>
           <li>1 store (eBay, Amazon, or Walmart)</li>
           <li>1 team member</li>
@@ -265,10 +266,11 @@ lcp_preload: /assets/images/hero-scan-visual-640.webp
         <p class="tier__desc">For active sellers up to $50k/month GMV expanding to multi-channel.</p>
         <div class="price"><span class="price-num">$99</span> <small>/mo</small></div>
         <div class="tier__bill" data-bill>Billed monthly</div>
-        <a class="btn btn--primary btn--block" href="{{ site.app.signup }}&plan=growth">Start Free Trial</a>
+        <a class="btn btn--primary btn--block" href="{{ site.app.free_trial_lister }}&plan=growth">Start Free Trial</a>
         <div class="tier__feats-label">Everything in Starter, plus</div>
         <ul class="tier__feats">
           <li>Up to $50,000 monthly GMV</li>
+          <li>250,000 active SKUs</li>
           <li>Unlimited orders</li>
           <li>5 channels (pick any from 14+)</li>
           <li>5 team members</li>
@@ -287,10 +289,11 @@ lcp_preload: /assets/images/hero-scan-visual-640.webp
         <p class="tier__desc">For power sellers up to $150k/month GMV managing catalogs across channels.</p>
         <div class="price"><span class="price-num">$199</span> <small>/mo</small></div>
         <div class="tier__bill" data-bill>Billed monthly</div>
-        <a class="btn btn--ghost btn--block" href="{{ site.app.signup }}&plan=pro">Start Free Trial</a>
+        <a class="btn btn--ghost btn--block" href="{{ site.app.free_trial_lister }}&plan=pro">Start Free Trial</a>
         <div class="tier__feats-label">Everything in Growth, plus</div>
         <ul class="tier__feats">
           <li>Up to $150,000 monthly GMV</li>
+          <li>500,000 active SKUs</li>
           <li>Unlimited orders</li>
           <li>15 channels (pick any from 14+)</li>
           <li>15 team members</li>
@@ -314,6 +317,7 @@ lcp_preload: /assets/images/hero-scan-visual-640.webp
         <div class="tier__feats-label">Everything in Pro, plus</div>
         <ul class="tier__feats">
           <li>Monthly GMV above $150,000</li>
+          <li>Custom active SKUs</li>
           <li>Unlimited orders</li>
           <li>Custom channels, stores & users</li>
           <li>Real-time inventory sync</li>
@@ -360,6 +364,7 @@ lcp_preload: /assets/images/hero-scan-visual-640.webp
           </thead>
           <tbody>
             <tr><td>Monthly GMV</td><td>Up to $10,000</td><td class="us">Up to $50,000</td><td>Up to $150,000</td><td>Above $150,000</td></tr>
+            <tr><td>Active SKUs</td><td>25,000</td><td class="us">250,000</td><td>500,000</td><td>Custom</td></tr>
             <tr><td>Orders</td><td>Unlimited</td><td class="us">Unlimited</td><td>Unlimited</td><td>Unlimited</td></tr>
             <tr><td>Selling channels</td><td>1</td><td class="us">5</td><td>15</td><td>Custom</td></tr>
             <tr><td>Team members</td><td>1</td><td class="us">5</td><td>15</td><td>Custom</td></tr>
@@ -522,7 +527,7 @@ lcp_preload: /assets/images/hero-scan-visual-640.webp
     <h2>Start listing across every channel in the next 10 minutes.</h2>
     <p>14-day free trial on every plan. No credit card required. Cancel anytime. Live human support from day one.</p>
     <div class="final__actions">
-      <a class="btn btn--primary btn--lg" href="{{ site.app.signup }}">Start Free Trial</a>
+      <a class="btn btn--primary btn--lg" href="{{ site.app.free_trial_lister }}">Start Free Trial</a>
       <a class="btn btn--ghost btn--lg" href="{{ site.app.leads }}">Book Free Demo</a>
     </div>
     <p class="final__contact">

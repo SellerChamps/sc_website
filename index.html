@@ -33,9 +33,9 @@ redirect_from:
       </div>
       <div class="hero-btns">
         <a href="{{ site.app.leads }}" class="btn-hero-primary">Book Free Demo →</a>
-        <a href="#overview-video" class="btn-hero-outline">Watch overview</a>
+        <a href="{{ site.app.free_trial }}" class="btn-hero-outline">Start Free Trial</a>
       </div>
-      <p class="hero-cta-fine">Customized to your catalog · Month-to-month · No GMV fees</p>
+      <p class="hero-cta-fine">Customized to your catalog · Month-to-month · No GMV fees · <a href="#overview-video" class="hero-watch-link">Watch overview</a></p>
       <div class="hero-trust">
         <span class="trust-item trust-item--star">4.5/5 on Capterra</span>
         <span class="trust-item">1,000+ sellers</span>
@@ -149,7 +149,10 @@ redirect_from:
         <p class="scx-card__body">Compete for the Buy Box on Amazon and Walmart without a separate repricer or margin freefall.</p>
       </div>
     </div>
-    <p class="section-cta-row"><a href="{{ site.app.leads }}" class="btn-hero-primary" style="font-size:14px;padding:12px 22px;">Book Free Demo →</a></p>
+    <div class="section-cta-row section-cta-row--dual">
+      <a href="{{ site.app.leads }}" class="btn-hero-primary" style="font-size:14px;padding:12px 22px;">Book Free Demo →</a>
+      <a href="{{ site.app.free_trial }}" class="btn-outline-navy" style="font-size:14px;padding:11px 22px;">Start Free Trial</a>
+    </div>
   </div>
 </section>
 
