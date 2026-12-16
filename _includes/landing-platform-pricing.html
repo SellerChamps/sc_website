@@ -1,0 +1,94 @@
+<section class="landing-platform-pricing{% if include.section_class %} {{ include.section_class }}{% endif %}" id="pricing" data-landing-platform-pricing>
+  <div class="lp-inner">
+    <p class="lp-eyebrow">Transparent pricing</p>
+    <h2 class="lp-heading">{% if include.heading %}{{ include.heading }}{% else %}Platform plans sized by GMV{% endif %}</h2>
+    <p class="lp-lead">
+      {% if include.lead %}{{ include.lead }}{% else %}Flat monthly rate for your GMV band. No revenue share. Unlimited orders on every plan. Month-to-month.{% endif %}
+    </p>
+
+    <div class="pricing-toggle-wrap">
+      <div class="pricing-pill" role="group" aria-label="Billing period">
+        <button type="button" class="pricing-pill-btn active" data-mc-billing="monthly" aria-pressed="true">Monthly</button>
+        <button type="button" class="pricing-pill-btn" data-mc-billing="yearly" aria-pressed="false">
+          Annual
+          <span class="pricing-save-badge">Save 20%</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <p class="pricing-gmv">Up to $10k GMV / mo</p>
+        <h3 class="pricing-name">Starter</h3>
+        <div class="pricing-price">
+          <span class="pricing-amount" data-mc-price-monthly="79" data-mc-price-yearly="59">$79</span>
+          <span class="pricing-per">/mo</span>
+        </div>
+        <p class="pricing-desc">For sellers on a few channels who need listing, sync, and orders in one place.</p>
+        <a href="{{ site.app.free_trial }}" class="pricing-btn">Start free trial</a>
+        <ul class="pricing-features">
+          <li><span class="pf-check">✓</span> 5 selling channels</li>
+          <li><span class="pf-check">✓</span> 25,000 active SKUs</li>
+          <li><span class="pf-check">✓</span> Unlimited orders</li>
+          <li><span class="pf-check">✓</span> Catalog, bulk listing, inventory sync</li>
+        </ul>
+      </div>
+
+      <div class="pricing-card">
+        <p class="pricing-gmv">Up to $50k GMV / mo</p>
+        <h3 class="pricing-name">Growth</h3>
+        <div class="pricing-price">
+          <span class="pricing-amount" data-mc-price-monthly="249" data-mc-price-yearly="199">$249</span>
+          <span class="pricing-per">/mo</span>
+        </div>
+        <p class="pricing-desc">When warehouse work, vendor feeds, or repricing are part of daily ops.</p>
+        <a href="{{ site.app.free_trial }}" class="pricing-btn">Start free trial</a>
+        <ul class="pricing-features">
+          <li><span class="pf-check">✓</span> 10 selling channels</li>
+          <li><span class="pf-check">✓</span> 250,000 active SKUs</li>
+          <li><span class="pf-check">✓</span> Repricer included</li>
+          <li><span class="pf-check">✓</span> Vendor feeds and API access</li>
+        </ul>
+      </div>
+
+      <div class="pricing-card pricing-card--featured">
+        <span class="pricing-popular">Most popular</span>
+        <p class="pricing-gmv">Up to $150k GMV / mo</p>
+        <h3 class="pricing-name">Business</h3>
+        <div class="pricing-price">
+          <span class="pricing-amount" data-mc-price-monthly="499" data-mc-price-yearly="399">$499</span>
+          <span class="pricing-per">/mo</span>
+        </div>
+        <p class="pricing-desc">Higher-volume ops with forecasting, deeper controls, and priority support.</p>
+        <a href="{{ site.app.free_trial }}" class="pricing-btn pricing-btn--teal">Start free trial</a>
+        <ul class="pricing-features">
+          <li><span class="pf-check">✓</span> 15 selling channels</li>
+          <li><span class="pf-check">✓</span> 500,000 active SKUs</li>
+          <li><span class="pf-check">✓</span> Forecasting and POS</li>
+          <li><span class="pf-check">✓</span> Priority support</li>
+        </ul>
+      </div>
+
+      <div class="pricing-card">
+        <p class="pricing-gmv">Above $150k GMV / mo</p>
+        <h3 class="pricing-name">Enterprise</h3>
+        <div class="pricing-price">
+          <span class="pricing-amount">Custom</span>
+        </div>
+        <p class="pricing-desc">Dedicated onboarding, custom channels and SKUs, and a named account team.</p>
+        <a href="{{ site.app.leads }}" class="pricing-btn pricing-btn--teal">Book free demo</a>
+        <ul class="pricing-features">
+          <li><span class="pf-check">✓</span> Custom channels, SKUs, users</li>
+          <li><span class="pf-check">✓</span> Real-time sync at scale</li>
+          <li><span class="pf-check">✓</span> Dedicated phone line</li>
+          <li><span class="pf-check">✓</span> SAML / SSO available</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="pricing-footnote">
+      Extra channels $39 each. Repricer add-on $99/mo on Starter only (included from Growth).
+      <a href="{{ '/pricing/' | relative_url }}">Full pricing and FAQs →</a>
+    </p>
+  </div>
+</section>

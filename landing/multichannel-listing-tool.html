@@ -10,35 +10,16 @@ canonical: https://sellerchamp.com/multichannel-listing-tool/
 robots: noindex, follow
 sitemap: false
 image: /assets/images/sellerchamp-logo-dk.png
+site_nav: true
 ---
-
-<!-- UTIL BAR -->
-<div class="util-bar">
-  <span>📞 Call Us Today! <a href="tel:{{ site.phone_raw }}">{{ site.phone }}</a></span>
-  <div>
-    <a href="https://sellerchamp.com/support/">Support</a>
-    <a href="https://sellerchamp.com/faq/">FAQ</a>
-  </div>
-</div>
-
-<!-- NAV -->
-<nav class="">
-  <a class="nav-logo" href="https://sellerchamp.com/">
-    <img class="site-logo" decoding="async" fetchpriority="high" src="{{ '/assets/images/sellerchamp-logo-dk.png' | relative_url }}" alt="SellerChamp" width="500" height="121">
-  </a>
-  <div class="nav-right">
-    <a class="btn-login" href="{{ site.app.signin }}">Login</a>
-    <a class="btn-demo" href="{{ site.app.leads }}">Book Free Demo</a>
-  </div>
-</nav><div class="sc-nav-spacer"></div>
 
 <!-- HERO -->
 <div class="hero">
   <div class="hero-in">
     <div class="hero-left">
-      <div class="hero-badge">Cross listing app for resellers</div>
+      <div class="hero-badge">Cross listing app for resellers &amp; brands</div>
       <h1>Multichannel listing tool to cross-list on Amazon, eBay, Walmart & more</h1>
-      <p class="hero-sub">SellerChamp is a cross listing app for resellers. Import a product once, publish it to Amazon, eBay, Walmart, Shopify & more and keep inventory in sync the moment it sells.</p>
+      <p class="hero-sub">SellerChamp is a cross listing app for resellers and brands. Import a product once, publish it to Amazon, eBay, Walmart, Shopify &amp; more, and keep inventory in sync the moment it sells.</p>
       <div class="hero-btns">
         <a href="{{ site.app.leads }}" class="btn-hero-primary">Book Free Demo →</a>
       </div>
@@ -347,6 +328,8 @@ image: /assets/images/sellerchamp-logo-dk.png
   </div>
 </section>
 
+{% include landing-platform-pricing.html heading="Platform plans for cross-listing at scale" section_class="" %}
+
 <!-- FAQ, questions match the ad group queries -->
 <section class="section-alt" id="faq">
   <div class="wrap">
@@ -359,8 +342,8 @@ image: /assets/images/sellerchamp-logo-dk.png
         <div class="faq-a"><p>A multichannel listing tool lets you create a product once and publish it to more than one marketplace. SellerChamp lists to Amazon, eBay, Walmart, Shopify, and 20+ other channels from the same catalog, and updates quantity when an item sells.</p></div>
       </details>
       <details class="faq-item">
-        <summary class="faq-q">Is SellerChamp a cross listing app for resellers?<span class="faq-icon">+</span></summary>
-        <div class="faq-a"><p>Yes. Resellers use it as a cross listing app: import or scan a product, cross-list it to the marketplaces they sell on, and keep stock aligned so the same unit is not sold twice. It is built for catalogs, not for listing one item by hand.</p></div>
+        <summary class="faq-q">Is SellerChamp a cross listing app for resellers and brands?<span class="faq-icon">+</span></summary>
+        <div class="faq-a"><p>Yes. Resellers and brands use it as a cross listing app: import or scan a product, cross-list it to the marketplaces you sell on, and keep stock aligned so the same unit is not sold twice. It is built for catalogs, not for listing one item by hand.</p></div>
       </details>
       <details class="faq-item">
         <summary class="faq-q">How do cross listing apps publish to Amazon, eBay, and Walmart?<span class="faq-icon">+</span></summary>
@@ -373,6 +356,22 @@ image: /assets/images/sellerchamp-logo-dk.png
       <details class="faq-item">
         <summary class="faq-q">How long does it take to start cross-listing?<span class="faq-icon">+</span></summary>
         <div class="faq-a"><p>Most sellers connect their channels and import a catalog within a few business days. There is no annual contract. Plans start at $79 a month and are sized by monthly GMV.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">How is SellerChamp different from Vendoo, List Perfectly, or Listing Mirror?<span class="faq-icon">+</span></summary>
+        <div class="faq-a"><p>Those tools focus on cross-listing and light inventory sync. SellerChamp does that too, and it scales into full platform ops when you need it: bulk listing at high SKU count, real-time inventory across warehouses and FBA, orders, repricing, and supplier feeds. Many sellers start on SellerChamp Lister for self-serve cross-listing, then move to Platform when GMV and channel count grow.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Should I book a demo or start a free trial?<span class="faq-icon">+</span></summary>
+        <div class="faq-a"><p>If you want to cross-list on your own quickly, start a <a href="{{ site.app.free_trial_lister }}">14-day Lister trial</a> (no credit card). No call required. If you run a larger catalog, need Platform features like real-time sync across warehouses, or want a walkthrough on your channels, <a href="{{ site.app.leads }}">book a free demo</a>. We will show live listing and inventory sync on your setup.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">How does pricing work?<span class="faq-icon">+</span></summary>
+        <div class="faq-a"><p>Flat monthly plans by GMV band, not a cut of your sales. SellerChamp Lister starts at $29/month for smaller sellers. Platform plans start at $79/month for multichannel ops at higher GMV. Enterprise is custom above $150k/month GMV. See <a href="#pricing">plans on this page</a> or the full <a href="{{ '/pricing/' | relative_url }}">pricing page</a>. Month-to-month, no annual contract required.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Can I migrate existing listings without starting over?<span class="faq-icon">+</span></summary>
+        <div class="faq-a"><p>Yes. We import listings, photos, templates, and item specifics from your current tool or channel exports. Your live listings stay up while we map your catalog into SellerChamp and verify sync. On Lister trials, book a migration call from the app and most catalogs import in under 24 hours. On Platform, your onboarding manager runs the cutover with you.</p></div>
       </details>
     </div>
   </div>
@@ -397,7 +396,7 @@ image: /assets/images/sellerchamp-logo-dk.png
       <div class="flogo">
         <img decoding="async" src="{{ '/assets/images/sellerchamp-logo-dk.png' | relative_url }}" alt="SellerChamp" style="height:36px;width:auto;">
       </div>
-      <p>Multichannel listing tool and cross listing app for resellers selling on Amazon, eBay, Walmart, and Shopify.</p>
+      <p>Multichannel listing tool and cross listing app for resellers and brands selling on Amazon, eBay, Walmart, and Shopify.</p>
     </div>
     <div class="fcol"><h4>Support</h4><a href="http://kb.sellerchamp.com/en/">Help Docs</a><a href="https://community.sellerchamp.com/">Community</a><a href="https://sellerchamp.com/faq/">FAQ</a></div>
     <div class="fcol"><h4>Product</h4><a href="https://sellerchamp.com/features/">Features</a><a href="https://sellerchamp.com/pricing/">Pricing</a><a href="https://sellerchamp.com/integrations/">Integrations</a><a href="https://sellerchamp.com/our-customers/">Customers</a></div>
@@ -424,10 +423,10 @@ image: /assets/images/sellerchamp-logo-dk.png
     },
     {
       "@type": "Question",
-      "name": "Is SellerChamp a cross listing app for resellers?",
+      "name": "Is SellerChamp a cross listing app for resellers and brands?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Resellers use it as a cross listing app: import or scan a product, cross-list it to the marketplaces they sell on, and keep stock aligned so the same unit is not sold twice."
+        "text": "Yes. Resellers and brands use it as a cross listing app: import or scan a product, cross-list it to the marketplaces you sell on, and keep stock aligned so the same unit is not sold twice."
       }
     },
     {
@@ -452,6 +451,38 @@ image: /assets/images/sellerchamp-logo-dk.png
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Most sellers connect their channels and import a catalog within a few business days. Plans start at $79 a month."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is SellerChamp different from Vendoo, List Perfectly, or Listing Mirror?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Those tools focus on cross-listing and light inventory sync. SellerChamp does that too, and scales into full platform ops: bulk listing at high SKU count, real-time inventory across warehouses and FBA, orders, repricing, and supplier feeds. Many sellers start on SellerChamp Lister, then move to Platform when GMV and channel count grow."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I book a demo or start a free trial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For fast self-serve cross-listing, start a 14-day Lister trial with no credit card. For larger catalogs, Platform features like real-time warehouse sync, or a walkthrough on your channels, book a free demo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does pricing work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Flat monthly plans by GMV band, not a percentage of sales. Lister starts at $29/month. Platform starts at $79/month. Enterprise is custom above $150k/month GMV. Month-to-month billing with no required annual contract."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I migrate existing listings without starting over?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. SellerChamp imports listings, photos, templates, and item specifics from your current tool or exports. Live listings stay up during import and verification. Most Lister migrations finish in under 24 hours after a migration call."
       }
     }
   ]

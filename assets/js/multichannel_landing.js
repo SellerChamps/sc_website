@@ -5,7 +5,7 @@
   /* Sticky nav after util bar scrolls away */
   (function () {
     var utilBar = document.querySelector(".util-bar");
-    var nav = document.querySelector("nav");
+    var nav = document.querySelector("nav:not(.site-nav)");
     if (!utilBar || !nav) return;
     var spacer = document.querySelector(".sc-nav-spacer");
     if (!spacer) {
@@ -97,5 +97,42 @@
         playVideoFrame(frame);
       });
     });
+  })();
+
+  /* Platform pricing: monthly / annual toggle */
+  (function () {
+    var root = document.querySelector("[data-landing-platform-pricing]");
+    if (!root) return;
+
+    var buttons = root.querySelectorAll(".pricing-pill-btn[data-mc-billing]");
+    var amounts = root.querySelectorAll("[data-mc-price-monthly][data-mc-price-yearly]");
+    if (!buttons.length || !amounts.length) return;
+
+    var mode = "monthly";
+
+    function render() {
+      for (var i = 0; i < amounts.length; i++) {
+        var node = amounts[i];
+        var val =
+          mode === "yearly"
+            ? node.getAttribute("data-mc-price-yearly")
+            : node.getAttribute("data-mc-price-monthly");
+        if (val) node.textContent = "$" + val;
+      }
+      for (var j = 0; j < buttons.length; j++) {
+        var btn = buttons[j];
+        var on = btn.getAttribute("data-mc-billing") === mode;
+        btn.classList.toggle("active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      }
+    }
+
+    for (var k = 0; k < buttons.length; k++) {
+      buttons[k].addEventListener("click", function () {
+        mode = this.getAttribute("data-mc-billing") === "yearly" ? "yearly" : "monthly";
+        render();
+      });
+    }
+    render();
   })();
 })();

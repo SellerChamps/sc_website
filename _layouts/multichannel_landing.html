@@ -25,17 +25,28 @@
 
   <link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/multichannel_landing.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/landing-platform-pricing.css' | relative_url }}">
+  {% if page.site_nav %}
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  {% endif %}
 
   {% seo title=false %}
   {% include heycatch.html %}
   {% include linkjolt.html %}
   <script src="https://px.get-ryze.ai/px.js?key=rz_pk_3ed2c820620c0cf976dc9d3e7eec9fa2"></script>
 </head>
-<body>
+<body{% if page.site_nav %} class="site-body has-site-nav"{% endif %}>
   {% include tracking-body.html %}
   {% include sc-lead-cookie.html %}
+  {% if page.site_nav %}
+    {% include util-bar.html %}
+    {% include nav.html %}
+  {% endif %}
   {{ content }}
   {% include tracking-deferred.html %}
   <script src="{{ '/assets/js/multichannel_landing.js' | relative_url }}" defer></script>
+  {% if page.site_nav %}
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+  {% endif %}
 </body>
 </html>

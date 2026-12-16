@@ -25,6 +25,7 @@ image: /assets/images/hero-devices.png
     </a>
     <nav class="nav__links" id="nav-links">
       <a href="#features">Features</a>
+      <a href="#pricing-grid">Pricing</a>
       <a href="#repricing">Repricing</a>
       <a href="#steps">How it works</a>
       <a href="#reviews">Customers</a>
@@ -32,7 +33,7 @@ image: /assets/images/hero-devices.png
     </nav>
     <div class="nav__cta">
       <a class="login" href="{{ site.app.signin }}">Login</a>
-      <a class="btn btn--primary" href="{{ site.app.leads }}">Book Your Demo</a>
+      <a class="btn btn--primary" href="{{ site.app.free_trial_lister }}">Start Free Trial</a>
       <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
     </div>
   </div>
@@ -52,8 +53,8 @@ image: /assets/images/hero-devices.png
         </p>
         {% include marketplace-partner-badge.html marketplace="amazon" %}
         <div class="hero__actions">
-          <a class="btn btn--primary btn--lg" href="{{ site.app.leads }}">Book Your Demo</a>
-          <a class="btn btn--ghost btn--lg" href="#features">See how it works</a>
+          <a class="btn btn--primary btn--lg" href="{{ site.app.free_trial_lister }}">Start Free Trial</a>
+          <a class="btn btn--ghost btn--lg" href="#pricing-grid">See pricing</a>
         </div>
         <div class="hero__assure">
           <span>14-day free trial</span>
@@ -368,10 +369,12 @@ image: /assets/images/hero-devices.png
       <p>Automate ASIN creation, cross-listing, and category mapping, and grow sales faster. 14-day free trial, no credit card, cancel anytime, setup support included.</p>
     </div>
     <div class="band__cta">
-      <a class="btn btn--primary btn--lg" href="{{ site.app.leads }}">Book Your Demo</a>
+      <a class="btn btn--primary btn--lg" href="{{ site.app.free_trial_lister }}">Start Free Trial</a>
     </div>
   </div>
 </div>
+
+{% include landing-lister-pricing.html %}
 
 <!-- ════ FAQ ════ -->
 <section class="section" id="faq">
@@ -425,10 +428,10 @@ image: /assets/images/hero-devices.png
 <section class="section final">
   <div class="wrap">
     <h2>Ready to sell everywhere, smarter?</h2>
-    <p>We’ve helped ecommerce businesses scale year over year. Book a demo and see how to automate Amazon listings, grow your catalog, and expand to more channels.</p>
+    <p>Start your 14-day Lister trial in minutes, or book a demo if you want a live walkthrough first.</p>
     <div class="final__actions">
-      <a class="btn btn--primary btn--lg" href="{{ site.app.leads }}">Book Your Demo</a>
-      <a class="btn btn--ghost btn--lg" href="{{ site.app.free_trial_lister }}">Start Free Trial</a>
+      <a class="btn btn--primary btn--lg" href="{{ site.app.free_trial_lister }}">Start Free Trial</a>
+      <a class="btn btn--ghost btn--lg" href="{{ site.app.leads }}">Book Free Demo</a>
     </div>
     <p class="final__contact">
       Questions? Call <a href="tel:{{ site.phone_raw }}">{{ site.phone }}</a>

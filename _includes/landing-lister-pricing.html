@@ -1,0 +1,90 @@
+<!-- Lister self-serve pricing (Starter / Growth / Pro + Platform CTA) -->
+<section class="section" id="pricing-grid">
+  <div class="wrap">
+    <div class="section__head">
+      <div class="eyebrow">Pricing</div>
+      <h2>Simple, self-serve plans.</h2>
+      <p>14-day free trial on every Lister plan. No credit card required.</p>
+    </div>
+
+    <div class="toggle">
+      <span class="on" data-label-monthly>Monthly</span>
+      <button class="toggle__btn" data-price-toggle role="switch" aria-checked="false" aria-label="Toggle annual pricing"></button>
+      <span data-label-annual>Annual</span>
+      <span class="toggle__save">Save 20%</span>
+    </div>
+
+    <div class="tiers">
+      <div class="tier" data-monthly="29" data-annual-mo="24">
+        <h3>Starter</h3>
+        <p class="tier__desc">For new sellers up to $10k/month GMV getting listings live with AI.</p>
+        <div class="price"><span class="price-num">$29</span> <small>/mo</small></div>
+        <div class="tier__bill" data-bill>Billed monthly</div>
+        <a class="btn btn--ghost btn--block" href="{{ site.app.free_trial_lister }}&plan=starter">Start Free Trial</a>
+        <div class="tier__feats-label">Includes</div>
+        <ul class="tier__feats">
+          <li>Up to $10,000 monthly GMV</li>
+          <li>25,000 active SKUs</li>
+          <li>1 store (Amazon, eBay, or Walmart)</li>
+          <li>AI titles, photo-to-listing, mobile app</li>
+          <li>Bulk listing via CSV, barcode, or URL</li>
+          <li>Discounted shipping labels</li>
+        </ul>
+      </div>
+
+      <div class="tier tier--featured" data-monthly="99" data-annual-mo="79">
+        <span class="tier__flag">Most popular</span>
+        <h3>Growth</h3>
+        <p class="tier__desc">For active sellers up to $50k/month GMV expanding to multi-channel.</p>
+        <div class="price"><span class="price-num">$99</span> <small>/mo</small></div>
+        <div class="tier__bill" data-bill>Billed monthly</div>
+        <a class="btn btn--primary btn--block" href="{{ site.app.free_trial_lister }}&plan=growth">Start Free Trial</a>
+        <div class="tier__feats-label">Everything in Starter, plus</div>
+        <ul class="tier__feats">
+          <li>Up to $50,000 monthly GMV</li>
+          <li>250,000 active SKUs</li>
+          <li>5 channels (pick any from 14+)</li>
+          <li>Product variations and auto-relist</li>
+          <li>Email + chat support</li>
+        </ul>
+      </div>
+
+      <div class="tier" data-monthly="199" data-annual-mo="159">
+        <h3>Pro</h3>
+        <p class="tier__desc">For power sellers up to $150k/month GMV across channels.</p>
+        <div class="price"><span class="price-num">$199</span> <small>/mo</small></div>
+        <div class="tier__bill" data-bill>Billed monthly</div>
+        <a class="btn btn--ghost btn--block" href="{{ site.app.free_trial_lister }}&plan=pro">Start Free Trial</a>
+        <div class="tier__feats-label">Everything in Growth, plus</div>
+        <ul class="tier__feats">
+          <li>Up to $150,000 monthly GMV</li>
+          <li>500,000 active SKUs</li>
+          <li>15 channels</li>
+          <li>Amazon FBA integration and API access</li>
+          <li>Bundles, supplier feeds, priority support</li>
+        </ul>
+      </div>
+
+      <div class="tier tier--platform">
+        <span class="tier__flag">Full ops</span>
+        <h3>Platform</h3>
+        <p class="tier__desc">Above $150k/month GMV: real-time sync, PIM, repricing, and fulfillment.</p>
+        <div class="price">Custom</div>
+        <div class="tier__bill">Quote for your operation</div>
+        <a class="btn btn--primary btn--block" href="{{ site.app.leads }}">Book Free Demo</a>
+        <div class="tier__feats-label">Everything in Pro, plus</div>
+        <ul class="tier__feats">
+          <li>Real-time inventory sync</li>
+          <li>Order management and 3PL routing</li>
+          <li>Repricer and forecasting</li>
+          <li>ERP, POS, and accounting integrations</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="section__foot" style="margin-top:1.5rem;text-align:center;font-size:14px;color:var(--muted);">
+      Need the full comparison? <a href="{{ '/pricing/' | relative_url }}">Platform pricing</a>
+      or <a href="/ebay-lister-landing-v2/#compare-plans">Lister feature matrix</a>.
+    </p>
+  </div>
+</section>
