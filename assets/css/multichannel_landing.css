@@ -25,7 +25,7 @@
 
 
      /* Sticky nav override (JS-driven for WP compat) */
-     nav:not(.site-nav).sc-nav-fixed {
+     nav:not(.site-nav):not(.blog-section-nav).sc-nav-fixed {
        position: fixed !important;
        top: 0;
        left: 0;
@@ -44,8 +44,8 @@
      .util-bar a { color: rgba(255,255,255,0.65); text-decoration: none; margin-left: 1.25rem; transition: color 0.15s; }
      .util-bar a:hover { color: #fff; }
 
-     /* NAV (landing mini-nav only; full chrome uses .site-nav from site.css) */
-     nav:not(.site-nav) { position: sticky; top: 0; z-index: 100; background: var(--navy2); border-bottom: 1px solid rgba(255,255,255,0.08); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 70px; box-shadow: 0 2px 16px rgba(0,0,0,0.25); }
+     /* NAV (landing mini-nav only; full chrome uses .site-nav from site.css; blog uses .blog-section-nav) */
+     nav:not(.site-nav):not(.blog-section-nav) { position: sticky; top: 0; z-index: 100; background: var(--navy2); border-bottom: 1px solid rgba(255,255,255,0.08); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 70px; box-shadow: 0 2px 16px rgba(0,0,0,0.25); }
      .nav-logo img { height: 40px; width: auto; }
      .nav-links { display: flex; align-items: center; }
      .nav-links a { color: rgba(255,255,255,0.6); font-size: 13px; font-weight: 500; text-decoration: none; padding: 6px 13px; border-radius: 6px; transition: color 0.15s, background 0.15s; }

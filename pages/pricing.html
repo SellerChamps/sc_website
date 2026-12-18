@@ -90,7 +90,7 @@ redirect_from:
           <li>10 selling channels</li>
           <li>250,000 active SKUs</li>
           <li>Unlimited orders</li>
-          <li>Repricer, vendor feeds, API access</li>
+          <li>Repricer, vendor feeds ($49/mo per vendor), API access</li>
         </ul>
         <a href="{{ site.app.free_trial }}" class="btn-hero-primary" style="text-align:center;font-size:14px;padding:12px 18px;">Request Free Trial</a>
       </div>
@@ -220,7 +220,7 @@ redirect_from:
     <div class="slabel">Compare</div>
     <h2>Every limit and module, side by side</h2>
     <span class="h2-line"></span>
-    <p class="section-lead">GMV comes first. Then channels, SKUs, and modules. Extra selling channels are $39 each. Extra users are $25 each. Extra onboarding sessions are $99 each.</p>
+    <p class="section-lead">GMV comes first. Then channels, SKUs, and modules. Extra selling channels are $39 each. Vendor feeds are $49 per vendor per month. Extra users are $25 each. Extra onboarding sessions are $99 each.</p>
 
     <div class="compare-table-scroll pricing-compare-scroll" role="region" aria-label="SellerChamp plan comparison" tabindex="0">
       <table class="compare-table pricing-compare-table">
@@ -368,11 +368,11 @@ redirect_from:
             <td class="pricing-check">Yes</td>
           </tr>
           <tr>
-            <th scope="row">{% include pricing-tip.html label="Vendor feeds" tip="Connect one or more supplier or vendor feeds for automated product ingestion and updates via FTP or API. One vendor included. Additional vendors billed at $39 each. 10k rows included. Additional rows billed at $10 per 10K rows." %}</th>
+            <th scope="row">{% include pricing-vendor-feeds-tip.html label="Vendor feeds" %}</th>
             <td class="pricing-no">No</td>
-            <td class="pricing-check">Yes</td>
-            <td class="compare-table__us pricing-check">Yes</td>
-            <td class="pricing-check">Yes</td>
+            <td>$49/mo per vendor</td>
+            <td class="compare-table__us">$49/mo per vendor</td>
+            <td>$49/mo per vendor</td>
           </tr>
           <tr>
             <th scope="row">{% include pricing-tip.html label="Order routing &amp; fulfillment" tip="Route orders based on standard inventory locations and fulfillment rules." %}</th>

@@ -2044,7 +2044,8 @@ a.int-logo:hover {
   padding-top: 2.5rem;
 }
 
-.blog-section-nav {
+/* nav.blog-section-nav beats multichannel_landing.css nav:not(.site-nav) (fixed 70px bar) */
+nav.blog-section-nav {
   position: static;
   top: auto;
   z-index: auto;
@@ -2063,7 +2064,7 @@ a.int-logo:hover {
   box-shadow: none;
 }
 
-.blog-section-nav a {
+nav.blog-section-nav a {
   color: var(--navy);
   text-decoration: none;
   font-size: 0.82rem;
@@ -2075,8 +2076,8 @@ a.int-logo:hover {
   transition: border-color 0.15s, color 0.15s, background 0.15s, box-shadow 0.15s;
 }
 
-.blog-section-nav a:hover,
-.blog-section-nav a.is-active {
+nav.blog-section-nav a:hover,
+nav.blog-section-nav a.is-active {
   border-color: var(--teal);
   color: var(--teal2);
   background: rgba(0, 207, 167, 0.08);

@@ -1,6 +1,6 @@
 # Pricing: SellerChamp
 
-Last updated: 2026-12-06
+Last updated: 2026-12-18
 
 SellerChamp uses **simple flat pricing with no revenue share**. Plans are sized by **monthly GMV** (gross merchandise value across connected channels). You pick a flat monthly plan for your sales band. SellerChamp does not take a percentage of sales.
 
@@ -36,7 +36,7 @@ Orders are unlimited on every plan. Billing is month-to-month by default.
 - **Orders:** Unlimited
 - **User accounts:** 10 (extra users $25 each)
 - **Onboarding sessions:** 5 (extra sessions $99 each)
-- **Includes everything in Starter, plus:** Multi-channel repricer, bundles and lots (kits), core warehouse management, vendor feeds, order routing and fulfillment, oversell protection, cost-based pricing, price mirroring, price protection, API access
+- **Includes everything in Starter, plus:** Multi-channel repricer, bundles and lots (kits), core warehouse management, vendor feed module (feeds billed per vendor), order routing and fulfillment, oversell protection, cost-based pricing, price mirroring, price protection, API access
 
 ## Business: $499/month
 
@@ -64,6 +64,7 @@ Orders are unlimited on every plan. Billing is month-to-month by default.
 - **Plan selection:** Based on monthly GMV band and included features
 - **Annual contract:** Not required. Annual billing lowers the monthly rate.
 - **Extra selling channels:** $39 each
+- **Vendor feeds:** $49 per vendor per month (10k rows included per vendor; additional rows $10 per 10K rows)
 - **Extra users:** $25 each
 - **Extra onboarding sessions:** $99 each
 - **Trial / demo:** Request a free trial or book a demo at https://app.sellerchamp.com/leads/new

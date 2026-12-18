@@ -5,7 +5,7 @@
   /* Sticky nav after util bar scrolls away */
   (function () {
     var utilBar = document.querySelector(".util-bar");
-    var nav = document.querySelector("nav:not(.site-nav)");
+    var nav = document.querySelector("nav:not(.site-nav):not(.blog-section-nav)");
     if (!utilBar || !nav) return;
     var spacer = document.querySelector(".sc-nav-spacer");
     if (!spacer) {
