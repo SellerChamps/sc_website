@@ -36,7 +36,7 @@
 
 /* ---------- Section shell ------------------------------------------------ */
 
-.scx-section { padding: 84px 0; position: relative; }
+.scx-section { padding: 50px 0; position: relative; }
 .scx-section--tint { background: var(--scx-surface-2); }
 
 /* The channel rail: a hairline that reads as the sync line between channels.
@@ -66,7 +66,7 @@
 
 .scx-h2 {
   font-family: "Montserrat", system-ui, sans-serif;
-  font-size: clamp(1.7rem, 1.15rem + 1.7vw, 2.5rem);
+  font-size: clamp(1.6rem, 1.05rem + 1.45vw, 2rem);
   line-height: 1.15; letter-spacing: -.02em; font-weight: 700;
   margin: 0 0 14px; color: var(--scx-ink);
   -webkit-font-smoothing: antialiased;
@@ -126,10 +126,10 @@ a.scx-card:hover::after, a.scx-card:focus-visible::after { transform: scaleX(1);
   text-transform: uppercase; color: var(--scx-brand); margin: 0 0 10px;
 }
 .scx-card__title {
-  font-size: 1.06rem; font-weight: 700; line-height: 1.3;
+  font-size: 0.98rem; font-weight: 700; line-height: 1.3;
   margin: 0 0 8px; letter-spacing: -.01em;
 }
-.scx-card__body { font-size: .93rem; line-height: 1.55; color: var(--scx-ink-2); margin: 0; }
+.scx-card__body { font-size: .88rem; line-height: 1.55; color: var(--scx-ink-2); margin: 0; }
 .scx-card__more {
   margin-top: 14px; font-size: .88rem; font-weight: 600; color: var(--scx-brand);
   display: inline-flex; align-items: center; gap: 5px;
@@ -363,4 +363,48 @@ a.scx-post:hover .scx-post__media img { transform: scale(1.04); }
   .scx-cmp tbody th { width: 150px; min-width: 150px; }
   .scx-int__grouphead a { margin-left: 0; width: 100%; }
   .scx-int__grouphead { flex-wrap: wrap; }
+}
+
+/* Homepage founder note (short letter) */
+.home-note .slabel,
+.home-note .scx-h2 {
+  text-align: center;
+}
+
+.home-note .h2-line {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.home-note .slabel {
+  font-size: 0.95rem;
+  letter-spacing: 0.14em;
+}
+
+.home-note .scx-h2 {
+  max-width: 18em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.home-note__letter {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.4rem;
+  background: var(--light2, #f4f7fd);
+  border-left: 3px solid var(--teal, #00cfa7);
+  border-radius: 0 12px 12px 0;
+}
+
+.home-note__letter p {
+  margin: 0 0 1rem;
+  color: var(--scx-ink-2, #46586f);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.home-note__sign {
+  font-weight: 700;
+  color: var(--scx-ink, #002855);
+  margin-bottom: 0;
 }

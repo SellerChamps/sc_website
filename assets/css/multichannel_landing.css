@@ -271,7 +271,7 @@
      .alert-in p strong { color: var(--text); font-weight: 600; }
 
      /* TRUSTED BY — badges */
-     .trusted-section { background: var(--white); border-bottom: 1px solid var(--border); padding: 3rem 2rem; text-align: center; }
+     .trusted-section { background: var(--white); border-bottom: 1px solid var(--border); padding: 0rem 2rem 3rem 2rem; text-align: center; }
      .trusted-inner { max-width: 1060px; margin: 0 auto; }
      .trusted-label { font-family: "Montserrat", system-ui, sans-serif; font-size: 20px; font-weight: 700; color: var(--navy); margin-bottom: 0.35rem; }
      .trusted-sub { font-size: 13px; color: var(--muted); margin-bottom: 2rem; font-weight: 300; }
